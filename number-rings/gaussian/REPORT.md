@@ -7,7 +7,7 @@
 >   (Q = {1+i, 2+7i, 6+11i}) is, up to units, his smallest Gaussian cycle. Existence over these rings is his result.
 > - Correction: the "Z[w] smallest" example in the counts paragraph lists the wrong P. The exactly verified Z[ω] solution is
 >   Q = {1+2ω, 2ω, 4+7ω}, P = {−2−3ω, −3−2ω, 1−3ω} (ω² = −1 − ω), as re-checked by the referee script in
->   `../rings/REVIEW/ref_verify.py`. The P printed below does not give product 1 under any choice of associates.
+>   `../../reviews/number-rings/ref_verify.py`. The P printed below does not give product 1 under any choice of associates.
 Code: ring.py (exact int-pair arithmetic), search.py (filter search), brute.py (independent brute force cross-check), out_*.txt (raw runs). No prior Gaussian/Eisenstein mention in SPRINT.md / LEDGER.md / sprint IDEAS; web search found nothing on "Erdos 307 Gaussian".
 
 ## 1. Problem set-up

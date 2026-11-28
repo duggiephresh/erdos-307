@@ -1,6 +1,6 @@
 # #307 across imaginary quadratic rings (2026-11-27), summary saved by main session (full text in the session transcript)
 
-> **Notes added for publication (2026-11-28).** Read with `REVIEW/REVIEW.md` and the "Referee corrections" below,
+> **Notes added for publication (2026-11-28).** Read with `../../reviews/number-rings/REVIEW.md` and the "Referee corrections" below,
 > which are binding. Bonfioli's paper (ElVec1o/erdos307) already treats #307 over Z[i], Z[√−2], Z[ω] and real
 > quadratic rings: existence of solutions there, the descent of conjugation-stable cycles to Z, the unit-rank
 > dichotomy, and "cycles do not breed" are his. The Z[i] and Z[√−2] bases below are, up to units, cycles he lists.
@@ -18,7 +18,7 @@ OPEN anomaly: no hits for d=−19, −43, −67, −163 where the rate predicts 
 Prior-art note: T2 overlaps our earlier no-polynomial-family results for the coprime variant (sprint/fable-ideas/IDEAS2.md Lead 3; Lean no_unbounded_family_coprime307). The extension theorem and the ring results look new; no #307 over number rings found in the literature.
 Code: ring.py, extend.py, family*.py, famcert.py, cs2.c, verify.py, brute.py, runs/.
 
-## Referee corrections (2026-11-28, REVIEW/REVIEW.md), binding for any write-up
+## Referee corrections (2026-11-28, ../../reviews/number-rings/REVIEW.md), binding for any write-up
 
 - Lemma 0, T1: VERIFIED. The converse needs P0∪P1 and Q0∪Q1 pairwise non-associate (stated hypothesis). Fix: the 2+2 case is z² + κw² = … with κ = ε0²η; it is a factorisation (z−w)(z+w) only when −κ is a unit square. extend.py searched only κ = −1, so 'exactly the factorisations' is too strong (other κ are norm-form equations).
 

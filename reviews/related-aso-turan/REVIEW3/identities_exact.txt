@@ -1,0 +1,2 @@
+G' - closed form (exact): 0
+-G'' - closed form (exact): 0

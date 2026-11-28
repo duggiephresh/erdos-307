@@ -1,0 +1,5 @@
+X 1000000000 sieve L 1267100611
+theta 0.55: m>1 observed 225742215  predicted 225743285.2  diff -1070.2  rel -4.74e-06  base(#sqfree n, P+>X^th, m>1) 335291246  obs/X 0.2257  h=1 lower bnd/X 0.1254
+theta 0.6: m>1 observed 188441028  predicted 188441214.5  diff -186.5  rel -9.90e-07  base(#sqfree n, P+>X^th, m>1) 282430348  obs/X 0.1884  h=1 lower bnd/X 0.1056
+theta 0.7: m>1 observed 122648007  predicted 122648310.1  diff -303.1  rel -2.47e-06  base(#sqfree n, P+>X^th, m>1) 188778184  obs/X 0.1226  h=1 lower bnd/X 0.0706
+nice -n 10 ../../../.venv/bin/python referee_check.py 1e9  7.45s user 0.20s system 99% cpu 7.664 total

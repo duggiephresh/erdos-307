@@ -1,0 +1,2 @@
+max |Delta_formula - direct| over random vectors: 5.4053993496904564747546209511671569517158541703245e-47
+Robin Hood: all 4801 start vectors (n<=14, 2<=k<=n+2, zeros allowed) reach Turan; min step Delta = 1.20333927203846558754940842698

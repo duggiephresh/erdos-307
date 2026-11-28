@@ -1,0 +1,3 @@
+partition: certified 4198 infeasible 366
+all infeasible boxes exactly infeasible
+K=4: mpmath.iv re-certified 4198/4198 boxes (NEAR ok 1942, FAR ok 2954); fails 0; 0.9s

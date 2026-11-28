@@ -1,0 +1,7 @@
+n 2 graphs 2 tests so far 0 bad 0 min gain None 
+n 3 graphs 4 tests so far 1 bad 0 min gain 1.527864045 ('BW', 0, 1)
+n 4 graphs 11 tests so far 19 bad 0 min gain 1.527864045 ('BW', 0, 1)
+n 5 graphs 34 tests so far 147 bad 0 min gain 1.527864045 ('BW', 0, 1)
+n 6 graphs 156 tests so far 1169 bad 0 min gain 1.527864045 ('BW', 0, 1)
+n 7 graphs 1044 tests so far 11549 bad 0 min gain 1.527864045 ('BW', 0, 1)
+n 8 graphs 12346 tests so far 181089 bad 0 min gain 1.527864045 ('G?B@ps', 0, 1)

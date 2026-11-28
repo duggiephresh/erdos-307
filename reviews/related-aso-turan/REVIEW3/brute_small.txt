@@ -1,0 +1,16 @@
+n=3: 3 graphs (no K2 comp), Turan unique max for all k=2..3
+n=4: 9 graphs (no K2 comp), Turan unique max for all k=2..4
+n=5: 30 graphs (no K2 comp), Turan unique max for all k=2..5
+n=6: 145 graphs (no K2 comp), Turan unique max for all k=2..6
+n=7: 1010 graphs (no K2 comp), Turan unique max for all k=2..7
+n=3: all vectors k=2..3 strictly below Turan; random subgraphs ok
+n=4: all vectors k=2..4 strictly below Turan; random subgraphs ok
+n=5: all vectors k=2..5 strictly below Turan; random subgraphs ok
+n=6: all vectors k=2..6 strictly below Turan; random subgraphs ok
+n=7: all vectors k=2..7 strictly below Turan; random subgraphs ok
+n=8: all vectors k=2..8 strictly below Turan; random subgraphs ok
+n=9: all vectors k=2..9 strictly below Turan; random subgraphs ok
+n=10: all vectors k=2..10 strictly below Turan; random subgraphs ok
+n=11: all vectors k=2..11 strictly below Turan; random subgraphs ok
+n=12: all vectors k=2..12 strictly below Turan; random subgraphs ok
+TOTAL FAILURES: 0

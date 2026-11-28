@@ -1,0 +1,5 @@
+(10, 3, 4) true Delta 19.3959806456  doc formula 18.6039381934  t-weighted 19.3959806456
+(9, 2, 5, 5) true Delta 29.4690162254  doc formula 24.9664657302  t-weighted 29.4690162254
+(20, 5, 1, 1, 7) true Delta 66.2513219798  doc formula 63.3433331233  t-weighted 66.2513219798
+n<=80: doc-E negatives 0 ; Estar=R*cross+pair negatives 0 worst None
+exhaustive n<=40,k<=8: conjecture failures 0 ; min Robin-Hood step Delta 1.203339272 (6, (4, 2), 0, 1)

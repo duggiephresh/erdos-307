@@ -1,0 +1,4 @@
+partition: certified 4198 infeasible 366
+all infeasible boxes exactly infeasible
+coverage: 1487 instances, 0 not covered by a certified box; nonpositive E*: 0
+negative control (pair dropped): 4154/4198 boxes fail to certify (must be > 0)

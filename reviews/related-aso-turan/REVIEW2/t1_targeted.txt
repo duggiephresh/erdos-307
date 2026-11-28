@@ -1,0 +1,15 @@
+worst abstract margin (x,y<=40): 1.527864045 (1, 1)
+ x 1 max single loss 0.23606798 at z 2  x*loss 0.236068  sqrt(x/6) 0.408248
+ x 2 max single loss 0.082993568 at z 15  x*loss 0.165987  sqrt(x/6) 0.57735
+ x 3 max single loss 0.065643135 at z 24  x*loss 0.196929  sqrt(x/6) 0.707107
+ x 5 max single loss 0.049768254 at z 42  x*loss 0.248841  sqrt(x/6) 0.912871
+ x 10 max single loss 0.034690332 at z 86  x*loss 0.346903  sqrt(x/6) 1.29099
+ x 20 max single loss 0.024366466 at z 174  x*loss 0.487329  sqrt(x/6) 1.82574
+ x 40 max single loss 0.01717417 at z 350  x*loss 0.686967  sqrt(x/6) 2.58199
+ construction gain 1.717618318 leaf-leaf in star K1,5
+ construction gain 1.717618318 leaf-leaf in star K1,5
+ construction gain 1.717618318 leaf-leaf in star K1,5
+ construction gain 1.717618318 leaf-leaf in star K1,5
+ construction gain 1.717618318 leaf-leaf in star K1,5
+ construction gain 1.717618318 leaf-leaf in star K1,5
+constructions tested 105 min gain 1.717618318
