@@ -4,6 +4,8 @@ Versions follow `VERSION`. Every change of a claim's status is listed here with 
 
 ## Unreleased (2026-11-28)
 
+- `CLAIMS.md`: C63 now states Theorem E′ (REFEREED, computational, with an independent recompute): N(10^100) ≤ 10^{96.29}, N(10^200) ≤ 10^{192.59}, and values at 10^60, 10^80, 10^150, 10^300; the Theorem E values at 10^500, 10^1000 and 10^5000 are kept. Without Brun–Titchmarsh: 10^{97.14} and 10^{193.29}.
+- New evidence: `two-cycles/EFFECTIVE.md`, `effective2.py`, `psirec.py`, `test_psirec.py`, `t3.py`, `effective2.out`; new review: `reviews/two-cycles-effective/`.
 - `CLAIMS.md`: added C42–C51 (derivative frame): Theorem U (upper density, bracket [0.2968, 0.4282]), partial results and a heuristic
   for prime values of n′ (prior art: Ufnarovski–Åhlander, Conjecture 9 and Theorem 10), the 2-adic lemma, the triple-density
   heuristic, the falsity of the naive collision hypothesis, a conditional reduction from a dyadic collision bound, Theorem R, and a

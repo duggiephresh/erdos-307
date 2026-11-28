@@ -1,0 +1,27 @@
+  f = np.where(sqf, 1.0 / (np.arange(n + 1) * np.maximum(phi, 1)), 0.0); f[0] = 0
+Theorem E' evaluated.  log10 of each term; total = log10 of the bound on N(x).
+ log10x | X      | t0  t0a  th    ph    ca   cb  | SmB     SmA     Count1  Count2  patch   | bound    | decades saved | Theorem E bound | peak P,R | uncovered
+  [k=60] M tables 9s
+  [k=60] smooth terms 11s
+  [k=60] optimised 56s
+     60 | 1.8931 |  47  37 0.170 0.560  0.0  0.0 |   56.27   56.80   55.72   57.74   56.25 |   58.119 |   1.881 |        - | 2^50,2^50 | 3  (56s)
+  [k=80] M tables 15s
+  [k=80] smooth terms 20s
+  [k=80] optimised 89s
+     80 | 1.9440 |  51  41 0.170 0.560  0.0  0.0 |   75.16   75.42   74.84   76.82   74.52 |   77.151 |   2.849 |        - | 2^62,2^62 | 1  (89s)
+  [k=100] M tables 18s
+  [k=100] smooth terms 23s
+  [k=100] optimised 53s
+    100 | 1.9797 |  60  36 0.200 0.560 -1.5  0.0 |   94.75   91.46   93.93   95.96     nan |   96.292 |   3.708 |   99.982 | 2^67,2^67 | 0  (53s)
+  [k=150] M tables 29s
+  [k=150] smooth terms 38s
+  [k=150] optimised 88s
+    150 | 2.0458 |  46  46 0.210 0.560 -1.5  2.0 |  137.08  138.97  142.01  143.99  135.91 |  144.296 |   5.704 |        - | 2^88,2^88 | 385  (88s)
+  [k=200] M tables 44s
+  [k=200] smooth terms 57s
+  [k=200] optimised 107s
+    200 | 2.0906 |  55  51 0.190 0.560  0.0  2.0 |  185.01  185.31  190.27  192.28     nan |  192.589 |   7.411 |  197.984 | 2^105,2^105 | 0  (108s)
+  [k=300] M tables 90s
+  [k=300] smooth terms 112s
+  [k=300] optimised 184s
+    300 | 2.1511 |  69  69 0.190 0.560  0.0  2.0 |  280.90  282.87  287.31  289.35     nan |  289.653 |  10.347 |        - | 2^135,2^135 | 0  (184s)

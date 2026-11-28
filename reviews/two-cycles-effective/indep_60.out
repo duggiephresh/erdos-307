@@ -1,0 +1,13 @@
+C1 check: prod < 1.9435966210838107
+  M tables 9s
+  smooth terms 10s
+  coverage 10s: {'W1': 4921, 'W2': 3749, 'W3': 16419}, uncovered 3
+x=10^60 params t0=47 t0a=37 th=0.17 ph=0.56 ca=0.0 cb=0.0 divisor=loose
+  X = 1.893131637017076
+  log10 SmB  <= 56.2668
+  log10 SmA  <= 56.7980
+  log10 C1   <= 55.7149
+  log10 C2   <= 57.7361
+  log10 patch <= 56.2392
+  uncovered pairs: 3   peaks (i,log10): ((50, 54.401648097858505), (50, 56.30090661659765))
+  LOG10 BOUND ON N(x) <= 58.112945   (outward: 58.12)   [10s]
