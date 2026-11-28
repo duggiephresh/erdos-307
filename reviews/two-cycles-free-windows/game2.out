@@ -1,0 +1,8 @@
+[A] one-prime value of V at its minimiser: 0.6706797130 at lam = 2.20003923, mu = 1.31321716
+    grid check (step 0.01, box [0.05,12]^2): min 0.670761 at (2.22, 1.33)
+[A] k-prime   value of V at its minimiser: 0.7762518018 at lam = 1.61185802, mu = 1.14580724
+    grid check (step 0.01, box [0.05,12]^2): min 0.776456 at (1.58, 1.12)
+[D] one-prime: V(point) = 0.67067971 (upper bound for c*); outside the 0.05-box: min >= 0.670201; inside: min >= 0.6706419
+    => certified  0.670201 <= c* <= 0.67067971
+[D] k-prime: V(point) = 0.77625180 (upper bound for c*); outside the 0.05-box: min >= 0.775944; inside: min >= 0.7762140
+    => certified  0.775944 <= c* <= 0.77625180

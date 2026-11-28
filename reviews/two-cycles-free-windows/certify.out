@@ -1,0 +1,12 @@
+kind 1: lam=2.2000392308 mu=1.3132171540 closed-form value=0.6706797130; terms=[0.22726867, 0.38074434, 0.67067971, 0.38074434, 0.67067971]
+   exact upper bound V(rational pt) = 0.6706797130; outside-box reduction ok: True
+   certify V >= 0.6705797130 on [0.6,12]^2: True (12613 boxes)
+   certify V >= 0.6706697130 on [0.6,12]^2: True (42091 boxes)
+   certify V >= 0.6706787130 on [0.6,12]^2: True (137055 boxes)
+   certify V >= 0.6706796130 on [0.6,12]^2: True (433045 boxes)
+kind 2: lam=1.6118580189 mu=1.1458072361 closed-form value=0.7762518018; terms=[0.31020102, 0.43637358, 0.7762518, 0.43637358, 0.7762518]
+   exact upper bound V(rational pt) = 0.7762518018; outside-box reduction ok: True
+   certify V >= 0.7761518018 on [0.6,12]^2: True (8787 boxes)
+   certify V >= 0.7762418018 on [0.6,12]^2: True (28817 boxes)
+   certify V >= 0.7762508018 on [0.6,12]^2: True (91123 boxes)
+   certify V >= 0.7762517018 on [0.6,12]^2: True (291747 boxes)
