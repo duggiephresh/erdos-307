@@ -1,0 +1,58 @@
+# Lean coverage
+
+Every claim with status LEAN in `CLAIMS.md`, mapped to the declaration that carries it. "What is checked" is the
+Lean statement: read it before relying on the prose. All axiom prints below were produced by `scripts/axioms.sh`
+on 2026-11-28 (Lean `v4.36.0`, Mathlib `v4.36.0`); the full output is `scripts/axioms_output.txt`.
+
+**Trust boundary.** Every declaration listed depends only on `propext`, `Classical.choice`, `Quot.sound`: no
+`sorryAx`, no `native_decide` / `ofReduceBool`. `#print axioms` cannot see vacuous hypotheses; for the existence
+claim (C1) the statement is an existential with no hypotheses, and for the others the hypotheses are the ones
+written in the claim.
+
+## This repository (`lean/`)
+
+Build: `cd lean && lake exe cache get && lake build`, then `lake env lean Axioms.lean`.
+
+| Claim | Declaration | File |
+|---|---|---|
+| C2 | `Erdos307.forcing`, `Erdos307.disjoint_of_solution` | `lean/Erdos307/Forcing.lean` (vendored from unit-fraction-solutions@29ba6dd, unchanged) |
+| C4 | `Erdos307.no_unbounded_family_coprime307` | `lean/Erdos307/Antichain.lean` (statement and proof copied verbatim from the working development) |
+| C38 | `Erdos307.K1.recip_sum_rule`, `recip_sum_rule'`, `recip_one`, `recip_neg_one`, `recip_sq` | `lean/K1/Basic.lean` |
+| C39 | `Erdos307.K1.card_mod8_general`, `value_card_pos`, `value_card_neg`, `giugaSequence_odd_card`, `znam_value_odd_card` | `lean/K1/Corollaries.lean` |
+| C40 | `Erdos307.K1.erdos307_all_odd_laws`, `erdos307_all_odd_card_mod8`, `erdos307_all_odd_mod16` | `lean/K1/Corollaries.lean`, `lean/K1/Mod16.lean` |
+| C41 | `Erdos307.K1.odd_giugaNumber_card`, `giugaNumber_eq`, `odd_ppn_card` | `lean/K1/Corollaries.lean` |
+
+The commit is the one that contains this file (the K1 and antichain sources were added in the first commit of
+version 0.1.0).
+
+## Other repositories
+
+| Claim | Declaration | Repository @ commit | File |
+|---|---|---|---|
+| C1 | `Erdos307.coprime_one_notMem_solved` | [unit-fraction-solutions@29ba6dd](https://github.com/duggiephresh/unit-fraction-solutions/tree/29ba6dd3a62d41e2be8b26329a8117e5c8bee79d) | `lean/Erdos307/CoprimeSolution.lean` |
+| C1 | `UnitFractions.erdos307_coprime_one_notMem` (Palomar package; PALOMAR-2026-11-26-000045) | [palomar-unit-fractions@d8766ce](https://github.com/duggiephresh/palomar-unit-fractions/tree/d8766ce13e8b233be387eb63e61b6c209f6f2cf5) | `Challenge.lean`, `Solution.lean` |
+| C37 | `Erdos307.OddLength.odd_giuga_value_card_mod_eight`, `odd_znam_card_mod_eight`, `odd_giuga_card_ne_14_22`, `odd_znam_card_ne_12_20` | [unit-fraction-solutions@29ba6dd](https://github.com/duggiephresh/unit-fraction-solutions/tree/29ba6dd3a62d41e2be8b26329a8117e5c8bee79d) | `lean/Erdos307/OddLength.lean` |
+| C37 | `OddLength.odd_giuga_card_mod_eight`, `odd_znam_card_mod_eight`, `odd_giuga_card_ne_14_22`, `odd_znam_card_ne_12_20` (Palomar package) | [palomar-odd-length@a7a4bec](https://github.com/duggiephresh/palomar-odd-length/tree/a7a4bec0924c120a54da1fe7c419ebaa39e09caf) | `Challenge.lean`, `Solution.lean` |
+| C38 (c ≡ ±1 cases) | `Erdos307.Reciprocity.znam_type`, `giuga_type` | [unit-fraction-solutions@29ba6dd](https://github.com/duggiephresh/unit-fraction-solutions/tree/29ba6dd3a62d41e2be8b26329a8117e5c8bee79d) | `lean/Erdos307/Reciprocity.lean` |
+| C2, C3 (Bonfioli's) | `rigidity_coprime`, `solution_structure`, `erdos307_barrier_closed`, `erdos307_sixty` | [ElVec1o/erdos307@36c3b79](https://github.com/ElVec1o/erdos307/tree/36c3b7979a77e003fcf47016e41f2f7133495415) | `lean/Erdos307/Rigidity.lean`, `Closed.lean`, `Sixty.lean` (his axiom report: `lake env lean Check.lean` there; not re-run by us) |
+| related (not a #307 claim) | `AsoTuran.conjecture_4_1`, `conjecture_4_1_connected` (PALOMAR-2026-11-28-000044; the two-zone prover tool) | [aso-turan-lean@3d9b73d](https://github.com/duggiephresh/aso-turan-lean/tree/3d9b73d7f516da83a4017b3619ea27e18b4c0398) | `Challenge.lean`, `Solution.lean` |
+
+## View in Lean
+
+- Coprime #307 solution: [CoprimeSolution.lean](https://github.com/duggiephresh/unit-fraction-solutions/blob/29ba6dd3a62d41e2be8b26329a8117e5c8bee79d/lean/Erdos307/CoprimeSolution.lean)
+- Odd-length theorems: [OddLength.lean](https://github.com/duggiephresh/unit-fraction-solutions/blob/29ba6dd3a62d41e2be8b26329a8117e5c8bee79d/lean/Erdos307/OddLength.lean), [palomar-odd-length Challenge.lean](https://github.com/duggiephresh/palomar-odd-length/blob/a7a4bec0924c120a54da1fe7c419ebaa39e09caf/Challenge.lean)
+- Reciprocity rule and all-odd laws: [`lean/K1/`](lean/K1/)
+- Antichain theorem: [`lean/Erdos307/Antichain.lean`](lean/Erdos307/Antichain.lean)
+
+## Axiom output (2026-11-28)
+
+Every line of `scripts/axioms_output.txt` reads `depends on axioms: [propext, Classical.choice, Quot.sound]`:
+28 declarations across 5 projects (this repository, unit-fraction-solutions, palomar-unit-fractions,
+palomar-odd-length, aso-turan-lean). The builds were up to date, so `lake build` replayed cached artefacts rather
+than recompiling from scratch; a clean rebuild of this repository's `lean/` takes about 45 s once Mathlib's cache
+is present.
+
+## Not in Lean
+
+Everything with status REFEREED, PROOF-UNREFEREED, HEURISTIC or CONJECTURE. In particular C3 is Bonfioli's Lean,
+not ours, and the 2 ∈ P laws of K1 (paper only) are not claimed.

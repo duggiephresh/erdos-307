@@ -1,5 +1,7 @@
 import Erdos307
 import K1
+#print axioms Erdos307.forcing
+#print axioms Erdos307.disjoint_of_solution
 #print axioms Erdos307.no_unbounded_family_coprime307
 #print axioms Erdos307.K1.recip_sum_rule
 #print axioms Erdos307.K1.recip_sum_rule'

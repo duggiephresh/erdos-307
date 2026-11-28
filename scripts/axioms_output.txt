@@ -1,0 +1,39 @@
+== this-repo
+commit: 76b3dab
+'Erdos307.forcing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307.disjoint_of_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307.no_unbounded_family_coprime307' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307.K1.recip_sum_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307.K1.recip_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307.K1.recip_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307.K1.card_mod8_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307.K1.value_card_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307.K1.value_card_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307.K1.odd_giugaNumber_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307.K1.odd_ppn_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307.K1.erdos307_all_odd_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307.K1.erdos307_all_odd_card_mod8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307.K1.erdos307_all_odd_mod16' depends on axioms: [propext, Classical.choice, Quot.sound]
+== unit-fraction-solutions
+commit: 29ba6dd
+'Erdos307.coprime_one_notMem_solved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307.OddLength.odd_giuga_value_card_mod_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307.OddLength.odd_znam_card_mod_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307.OddLength.odd_giuga_card_ne_14_22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307.OddLength.odd_znam_card_ne_12_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307.Reciprocity.znam_type' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307.Reciprocity.giuga_type' depends on axioms: [propext, Classical.choice, Quot.sound]
+== palomar-unit-fractions
+commit: d8766ce
+'UnitFractions.erdos307_coprime_one_notMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+== palomar-odd-length
+commit: a7a4bec
+'OddLength.odd_giuga_card_mod_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddLength.odd_znam_card_mod_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddLength.odd_giuga_card_ne_14_22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddLength.odd_znam_card_ne_12_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+== aso-turan-lean
+commit: 3d9b73d
+'AsoTuran.conjecture_4_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AsoTuran.conjecture_4_1_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+bash scripts/axioms.sh  25.93s user 48.86s system 64% cpu 1:55.64 total
