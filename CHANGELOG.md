@@ -20,6 +20,9 @@ Versions follow `VERSION`. Every change of a claim's status is listed here with 
   primes above x^α and x^β. Added C55 (REFEREED, elementary): at most 2^{π(y)}·exp(−y^{e^{−2}−o(1)}) prime solutions with all primes ≤ y.
   The set of cycle members is conjecturally empty; #307 is not decided.
 - New evidence: `two-cycles/SHARPER.md`, `two-cycles/FIXED_SIZE.md`, `model_conc.py`, `keylemma_fine.py`; new review: `reviews/two-cycles-sharper/`.
+- `CLAIMS.md`: added C56 (REFEREED, computer-assisted): if 2 ∉ P∪Q then |P∪Q| ≥ 1414 and ∏P, ∏Q > 10^2523.9 (Legendre conditions as one GF(2) system over the support, with a re-verified certificate at level 1412).
+  Added C57 (REFEREED, exhaustive search): max(P∪Q) ≥ 503. #307 is not decided.
+- New evidence: `min-size/`; new review: `reviews/min-size/`.
 
 ## 0.1.0 (2026-11-28)
 

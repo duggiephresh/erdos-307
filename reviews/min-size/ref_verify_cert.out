@@ -1,0 +1,7 @@
+K = 1412  T_{K-1} = 1.9999358664255926  T_K = 2.000020691262305
+|F| = 1174 max F = 9479  ub = 15592.456981252692  |pool| = 1817  |free| = 643
+|C| = 326
+free primes with c(p)=1: 0 ; constant over F: 1
+CERTIFICATE VALID: level 1412 impossible in the all-odd case
+log10 sqrt(Pi_1414 / T_1414) = 2523.957694345858
+log10 sqrt(Pi_1412/T_1412) = 2519.8856835541606

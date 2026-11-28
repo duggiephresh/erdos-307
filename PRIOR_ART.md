@@ -93,6 +93,7 @@ second-hand).
   Haukkanen–Merikoski–Tossavainen, Pasten 2021.
 - Erdős–Kátai, Acta Sci. Math. (Szeged) 41 (1979) and Koukoulopoulos, Acta Arith. 162 (2014) (Thm 1.1, read): concentration of additive functions, the model step of C53;
   Elliott, Bull. AMS 27 (1992) (read) for shifted primes. Not read: Wong, Acta Arith. 84 (1998).
+- Bonfioli's paper (read): the mass bound, the Legendre condition (N/ℓ | ℓ) = 1, the parity rule, and ≥ 1412 with min > 10^2519 in the all-odd case; the ingredients of C56 and C57. Combining the Legendre conditions as one GF(2) system over the whole support was not found there. Not checked: Bado 2026a/b.
 - Borwein–Borwein–Borwein–Girgensohn 1996 and Brenton–Hill 1988 (mod-4 length laws; C37).
 - Lenstra, Math. Comp. 42 (1984); Coppersmith–Howgrave-Graham–Nagaraj, Math. Comp. 77 (2008) (C14).
 - Birch 1962; Cook–Magyar 2014 (not read) (C8). Green–Tao 2010, Green–Tao–Ziegler 2012, Kai (C17).
