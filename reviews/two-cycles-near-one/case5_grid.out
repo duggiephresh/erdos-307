@@ -1,0 +1,5 @@
+c=0.8: min smooth margin=0.36246 (claimed >= 14xi=0.35000), min size margin=0.621, min saving=0.79522 (c(1-nu)=0.79500)
+c=0.9: min smooth margin=0.18124 (claimed >= 14xi=0.17500), min size margin=0.554, min saving=0.89730 (c(1-nu)=0.89719)
+c=0.95: min smooth margin=0.09062 (claimed >= 14xi=0.08750), min size margin=0.525, min saving=0.94857 (c(1-nu)=0.94852)
+c=0.99: min smooth margin=0.01815 (claimed >= 14xi=0.01750), min size margin=0.505, min saving=0.98970 (c(1-nu)=0.98969)
+c=0.999: min smooth margin=0.00182 (claimed >= 14xi=0.00175), min size margin=0.500, min saving=0.99897 (c(1-nu)=0.99897)

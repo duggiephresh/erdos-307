@@ -1,0 +1,31 @@
+== Part A: local sums ==
+(1, 1, 'full') max |L|/bound = 0.2982 at l,cs,a,u = (37, [6], 31, 23)
+(1, 2, 'full') max |L|/bound = 0.9953 at l,cs,a,u = (23, [145], 415, 199)
+(1, 2, 'half') max |L|/bound = 0.2652 at l,cs,a,u = (23, [138], 101, 207)
+(2, 1, 'full') max |L|/bound = 0.2234 at l,cs,a,u = (37, [23, 36], 19, 27)
+(2, 2, 'full') max |L|/bound = 0.7276 at l,cs,a,u = (13, [101, 8], 37, 163)
+(2, 2, 'half') max |L|/bound = 0.1678 at l,cs,a,u = (13, [130, 64], 45, 13)
+(2, 2, 'triv') max |L|/bound = 0.2500 at l,cs,a,u = (23, [437, 230], 97, 184)
+(3, 1, 'full') max |L|/bound = 0.1007 at l,cs,a,u = (37, [16, 2, 30], 8, 0)
+(3, 2, 'full') max |L|/bound = 0.3092 at l,cs,a,u = (19, [281, 243, 359], 56, 0)
+(3, 2, 'half') max |L|/bound = 0.0728 at l,cs,a,u = (23, [145, 138, 208], 62, 0)
+(3, 2, 'triv') max |L|/bound = 0.2477 at l,cs,a,u = (23, [316, 46, 299], 93, 92)
+t=6s
+== Part B: completion lemma on random cube-free q ==
+max |sum|/Lemma-4 bound over 300 trials: 0.00424
+t=9s
+== Part C: max_h |S(h)|, q = d^2 ==
+d, q, eta, N, max_{(h,q)=1}|S|, ratio to N, ratio to sqrt(N), ratio to sqrt(N)log q, method
+2310 5336100 0.3 104 14.3 0.137 1.40 0.090 FFT all h (all h!=0: 20.0)
+2310 5336100 0.4 491 38.0 0.077 1.71 0.111 FFT all h (all h!=0: 101.0)
+2730 7452900 0.3 115 10.8 0.094 1.01 0.064 661 random h (all h!=0: nan)
+2730 7452900 0.4 561 24.6 0.044 1.04 0.066 583 random h (all h!=0: nan)
+15015 225450225 0.3 321 27.2 0.085 1.52 0.079 1119 random h (all h!=0: nan)
+15015 225450225 0.4 2194 85.4 0.039 1.82 0.095 1122 random h (all h!=0: nan)
+30030 901800900 0.3 486 23.0 0.047 1.04 0.051 588 random h (all h!=0: nan)
+30030 901800900 0.4 3820 63.9 0.017 1.03 0.050 598 random h (all h!=0: nan)
+85085 7239457225 0.3 908 64.5 0.071 2.14 0.094 1599 random h (all h!=0: nan)
+85085 7239457225 0.4 8788 193.5 0.022 2.06 0.091 1637 random h (all h!=0: nan)
+255255 65155115025 0.3 1755 59.4 0.034 1.42 0.057 1071 random h (all h!=0: nan)
+255255 65155115025 0.4 21163 248.8 0.012 1.71 0.069 1049 random h (all h!=0: nan)
+t=10s

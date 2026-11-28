@@ -1,0 +1,11 @@
+target sqrt(2/3)= 0.816496580927726
+eps=0.08333333333333333: Case5 min saving=0.713624, closed form sqrt(2(1-e)(1-2e)/3)=0.713624
+eps=0.02: Case5 min saving=0.791960, closed form sqrt(2(1-e)(1-2e)/3)=0.791960
+eps=0.001: Case5 min saving=0.815272, closed form sqrt(2(1-e)(1-2e)/3)=0.815272
+Case3: 1/(2*sqrt(3/8))= 0.8164965809277261
+Case4 min saving A*sqrt(3/8), A=10: 6.123724356957945
+A=10: eta=0.0455, exponent of P in d^(2eta)=0.9924<1, Cor4 k=1056, log2(1/delta*)~1071
+A=20: eta=0.0238, exponent of P in d^(2eta)=0.9960<1, Cor4 k=2016, log2(1/delta*)~2032
+L=10000: L/S=33.0 (lower bound on omega(a_>) ~ (L/S-121)/12=-7.3)
+L=1e+06: L/S=269.0 (lower bound on omega(a_>) ~ (L/S-121)/12=12.3)
+L=1e+10: L/S=20839.7 (lower bound on omega(a_>) ~ (L/S-121)/12=1726.6)

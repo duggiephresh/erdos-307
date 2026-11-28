@@ -1,0 +1,19 @@
+== 1. Lemma 2(a): (n+l t)^-1 == nbar - l t nbar^2 mod l^2, exhaustive l<=31 ==
+violations: 0
+== 2. Lemma 2(b)(i)/(ii): Phi mod l^2 for shifts; exhaustive l in {5,7}, k=2,3 (random) ==
+violations: 0
+== 3. Lemma 2(c): Lambda nonzero for j<l (exhaustive small), and degeneracy at j=l ==
+tuples checked 56337 degenerate with j<l: 0 | degenerate examples with j=l, b=1..1: [(2,), (3,), (5,), (7,)]
+== 4. Lemma 3 exhaustive over (c,a,u) for small l, k=1,2, e=1,2 ==
+(1, 1, 'F') (np.float64(0.1609), 7, (6,), 1, 4)
+(1, 1, 'T') (np.float64(0.5), 7, (0,), 4, 5)
+(1, 2, 'F') (np.float64(0.25), 7, (48,), 4, 48)
+(1, 2, 'H') (np.float64(0.1809), 5, (20,), 3, 0)
+(1, 2, 'T') (np.float64(0.5), 7, (0,), 4, 42)
+(2, 1, 'F') (np.float64(0.0851), 7, (6, 6), 4, 2)
+(2, 1, 'T') (np.float64(0.4505), 7, (0, 1), 1, 1)
+(2, 2, 'F') (np.float64(0.25), 7, (44, 9), 4, 8)
+(2, 2, 'H') (np.float64(0.1003), 7, (12, 42), 2, 42)
+(2, 2, 'T') (np.float64(0.4505), 7, (20, 0), 1, 7)
+== 5. Lemma 1 (iterated vdC) on random unimodular sequences, k=1,2,3 ==
+max LHS/RHS: 0.39294123892854466

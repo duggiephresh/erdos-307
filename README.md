@@ -87,6 +87,7 @@ derivative-density/  C14, C30-C36
 number-rings/        C15-C26 (rings/, gaussian/, k3-o19/)
 prime-tiling/        C27-C29
 reciprocity/         C38-C41 (report and numeric checks)
+kloosterman/         C71 (short Kloosterman sums to cube-free moduli; used by C72-C73 in two-cycles/)
 heuristic-constant/  C6
 sieve-barrier/       C7, C8 (NOTE.md)
 explore307/          structured prime sets and near-miss data (not a claim)

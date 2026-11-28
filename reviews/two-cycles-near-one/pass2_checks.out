@@ -1,0 +1,11 @@
+Cor4 chain ok
+Lemma3' assembly ok
+T case5 eps=0.083 min=0.68041  (1-2eps)sqrt(2/3)=0.68041
+T case5 eps=0.050 min=0.73485  (1-2eps)sqrt(2/3)=0.73485
+T case5 eps=0.010 min=0.80017  (1-2eps)sqrt(2/3)=0.80017
+T case5 eps=0.001 min=0.81486  (1-2eps)sqrt(2/3)=0.81486
+S3 c=0.81 smooth-margin min=0.3444 (claimed >=14xi=0.3325-o(1)), size-margin min=0.616, saving min=0.8100
+S3 c=0.90 smooth-margin min=0.1812 (claimed >=14xi=0.1750-o(1)), size-margin min=0.555, saving min=0.9000
+S3 c=0.95 smooth-margin min=0.0906 (claimed >=14xi=0.0875-o(1)), size-margin min=0.526, saving min=0.9500
+S3 c=0.99 smooth-margin min=0.0181 (claimed >=14xi=0.0175-o(1)), size-margin min=0.505, saving min=0.9900
+min_y 1/(2y)+y/2 = 1.0
