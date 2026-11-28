@@ -1,0 +1,13 @@
+Frame rule (derived and used in frame.c)
+Base P0,Q0 (pairwise non-associate primes), M0=M(P0), A0=A(P0), N0=M(Q0), B0=A(Q0).
+Add closer p to P, q to Q:  A(P)=A0 p + M0, M(P)=M0 p, A(Q)=B0 q + N0, M(Q)=N0 q.
+Solution <=> A(P)=u M(Q), A(Q)=u M(P), u=+-1  (Lemma 0: gcd(A,M)=1 and A(P)A(Q)=M(P)M(Q)).
+  A0 p - u N0 q = -M0
+ -u M0 p + B0 q = -N0          det D = A0 B0 - M0 N0 = M0 N0 (S_P0 S_Q0 - 1)
+  p = -(M0 B0 + u N0^2)/D ,  q = -(A0 N0 + u M0^2)/D .
+Blocking lemma: if a base prime pi in P0 divides D then pi | B0 (since pi|M0, gcd(A0,M0)=1 ... pi | A0 B0 => pi | B0),
+  and M0 B0 + u N0^2 = u N0^2 (mod pi), nonzero since pi does not divide N0 (disjoint, non-associate). So p is not integral.
+  Symmetrically for rho in Q0.  => integrality only possible when gcd(D, M0 N0) = 1.
+Coupling: if gcd(D, N0)=1 then p integral => q integral (from first equation N0 q = (A0 p + M0)/(u) integral).
+Local test: for a prime l | D, l coprime to M0N0, integrality of p at l <=> S_Q0 = -u N0/M0 (mod l): one extra condition of
+  probability 1/N(l) given l | D; heuristic P(integral) = 1/N(D) on unblocked bases.

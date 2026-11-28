@@ -1,0 +1,22 @@
+OK   Giuga-26: sum N/x = v N + 1 exactly, v=1
+OK   Giuga-26: |S|=26 = v+1 mod 8; a=16 in {0,1} mod 4
+OK   Giuga-26: reciprocity sum rule identity
+OK   Giuga-26: general mod-8 law (c=1)
+OK   Znam-24: sum N/x + 1 = v N exactly, v=1
+OK   Znam-24: |S|=24 = v-1 mod 8; a=12 in {0,3} mod 4
+OK   Znam-24: reciprocity sum rule identity
+OK   Znam-24: general mod-8 law (c=-1)
+OK   random (20000): reciprocity sum rule identity sgn4(a) = prod J(c_i|x_i)
+OK   random (20000): general mod-8 law |S| = v+(c-1)N+2a+(-1)^a
+OK   random (20000): N = (-1)^a+4b, T = |S|+6a+4b (mod 8)
+OK   random (20000): A = N(T+8b), N^2 = 1+8b (mod 16)
+OK   exhaustive residue-(+-1) sets {'mixed': 95, '+1': 0, '-1': 0}: sum rule with c_i = +-1
+OK   two-set mod-16 hypotheses imposed (6154 hits): T(P)=T(Q)=N mod 16, card laws mod 8
+OK   two-set with 2 in P (10453 mod-16 hits, 5559 also Jacobi): T(Q), T(P') laws
+mass bound: all-odd coprime (P,Q) needs |P|+|Q| >= 1412 (AM-GM on the first n odd primes)
+  |P|=3: max sum_P = 0.676, so |Q| >= 5760
+  |P|=5: max sum_P = 0.844, so |Q| >= 1797
+  |P|=7: max sum_P = 0.955, so |Q| >= 1430
+  |P|=9: max sum_P = 1.033, so |Q| >= 1416
+  |P|=11: max sum_P = 1.093, so |Q| >= 1497
+FAILURES: 0

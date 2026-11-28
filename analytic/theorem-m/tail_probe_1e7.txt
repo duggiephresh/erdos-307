@@ -1,0 +1,26 @@
+Y=200 N=32 mu=2.6666 (N/12=2.6667) Tmax=1e+07
+  min S(h), h<=T: 0.0004 at h=1;  min over h>=2Y: 0.9221 at h=8417575
+  kappa=0.0417 threshold=1.333: counts at T=1000:108, 10000:108, 100000:108, 1e+06:260, 1e+07:2896;  indep-model P(S<thr)~3.58e-04 (MC 400000)
+  kappa=0.0278 threshold=0.889: counts at T=1000:47, 10000:47, 100000:47, 1e+06:47, 1e+07:47;  indep-model P(S<thr)~0.00e+00 (MC 400000)
+  kappa=0.0208 threshold=0.667: counts at T=1000:41, 10000:41, 100000:41, 1e+06:41, 1e+07:41;  indep-model P(S<thr)~0.00e+00 (MC 400000)
+  m=1: empirical E(S-mu)^2 = 1.7779e-01   indep model = 1.7777e-01   bound (2mN/45)^m = 1.4222e+00
+  m=2: empirical E(S-mu)^4 = 9.3852e-02   indep model = 9.3957e-02   bound (2mN/45)^m = 8.0909e+00
+  m=3: empirical E(S-mu)^6 = 8.4723e-02   indep model = 8.2725e-02   bound (2mN/45)^m = 7.7672e+01
+  m=4: empirical E(S-mu)^8 = 1.2817e-01   indep model = 1.0272e-01   bound (2mN/45)^m = 1.0474e+03
+  odd moments emp: m1=1.577e-06 m3=8.403e-03 (indep m3=8.463e-03)
+  theorem needs T >= (2Y)^3 = 6.40e+07 for m=1; bound factor 4.4*(26m/N)^m = 3.58
+  theorem needs T >= (2Y)^5 = 1.02e+13 for m=2; bound factor 4.4*(26m/N)^m = 11.6
+  theorem needs T >= (2Y)^7 = 1.64e+18 for m=3; bound factor 4.4*(26m/N)^m = 63.7
+Y=1000 N=135 mu=11.2500 (N/12=11.2500) Tmax=1e+07
+  min S(h), h<=T: 0.0001 at h=1;  min over h>=2Y: 7.6965 at h=8466691
+  kappa=0.0417 threshold=5.625: counts at T=1000:286, 10000:417, 100000:417, 1e+06:417, 1e+07:417;  indep-model P(S<thr)~0.00e+00 (MC 400000)
+  kappa=0.0278 threshold=3.750: counts at T=1000:233, 10000:233, 100000:233, 1e+06:233, 1e+07:233;  indep-model P(S<thr)~0.00e+00 (MC 400000)
+  kappa=0.0208 threshold=2.812: counts at T=1000:202, 10000:202, 100000:202, 1e+06:202, 1e+07:202;  indep-model P(S<thr)~0.00e+00 (MC 400000)
+  m=1: empirical E(S-mu)^2 = 7.5114e-01   indep model = 7.5000e-01   bound (2mN/45)^m = 6.0000e+00
+  m=2: empirical E(S-mu)^4 = 2.4892e+00   indep model = 1.6839e+00   bound (2mN/45)^m = 1.4400e+02
+  m=3: empirical E(S-mu)^6 = 1.0609e+02   indep model = 6.3007e+00   bound (2mN/45)^m = 5.8320e+03
+  m=4: empirical E(S-mu)^8 = 1.2535e+04   indep model = 3.3067e+01   bound (2mN/45)^m = 3.3178e+05
+  odd moments emp: m1=1.946e-05 m3=5.958e-02 (indep m3=3.571e-02)
+  theorem needs T >= (2Y)^3 = 8.00e+09 for m=1; bound factor 4.4*(26m/N)^m = 0.847
+  theorem needs T >= (2Y)^5 = 3.20e+16 for m=2; bound factor 4.4*(26m/N)^m = 0.653
+  theorem needs T >= (2Y)^7 = 1.28e+23 for m=3; bound factor 4.4*(26m/N)^m = 0.849
