@@ -1,0 +1,6 @@
+Lemma5 at Q=1e6: adjoined 9505 primes from G_Q, last 4144471; D*Q = 0.66568751 (need [0.62,0.89]); sigma(k0)=0.9677412913 < 30/31=0.9677419355
+step 0: Q=1.0e+6  I=[1.46697Q, 1.47367Q] len/Q^(2/3)=0.67017  q=1466999 in I:True  newD*Q'=0.601338 in W:True  #primes in I=458 (bound Q^(2/3)/(6log2Q)=114.87)
+step 1: Q=1.0e+8  I=[1.72209Q, 1.72395Q] len/Q^(2/3)=0.86191  q=172209287 in I:True  newD*Q'=0.600043 in W:True  #primes in I=9834 (bound Q^(2/3)/(6log2Q)=1878.6)
+step 2: Q=4.64159e+10  I=[1.61324Q, 1.61346Q] len/Q^(2/3)=0.8069  q=74879748793 in I:True  newD*Q'=0.6 in W:True  #primes in I=None (bound Q^(2/3)/(6log2Q)=85237.0)
+step 3: Q=1.6681e+14  I=[1.72225Q, 1.72227Q] len/Q^(2/3)=0.86115  q=287289312074251 in I:True  newD*Q'=0.6 in W:True  #primes in I=None (bound Q^(2/3)/(6log2Q)=1.5103e+7)
+sigma(m) = 1.03333401501  sigma(k) = 0.967741297077  all steps OK: True

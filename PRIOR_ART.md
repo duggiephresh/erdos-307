@@ -93,6 +93,11 @@ second-hand).
   Haukkanen–Merikoski–Tossavainen, Pasten 2021.
 - Erdős–Kátai, Acta Sci. Math. (Szeged) 41 (1979) and Koukoulopoulos, Acta Arith. 162 (2014) (Thm 1.1, read): concentration of additive functions, the model step of C53;
   Elliott, Bull. AMS 27 (1992) (read) for shifted primes. Not read: Wong, Acta Arith. 84 (1998).
+- Friedlander 1976 and Saias I–III (integers with all prime factors in a range): not read; C58, C59 avoid them (only Φ(X,z) ≪ X/log z, Halberstam–Richert Thm 2.2).
+  Pomerance 1981 and 2014/15 (amicable numbers, second-hand): much stronger bounds that use the divisor-sum structure of σ(n) − n, with no analogue for n′.
+- Huxley, Invent. Math. 15 (1972) (primes in short intervals; statement taken from secondary sources arXiv 2407.05651 and 2512.02174, original not read; C60).
+  Koukoulopoulos, Acta Arith. 162 (2014) and Lichtman, arXiv 1801.01925 (abstracts only); Pollack, *Amicable numbers*, arXiv 2610.05661 (upper bound only). No lower bound for
+  additive functions in power-small windows and no method barrier for amicable numbers was found; the pinning device is probably folklore.
 - Bonfioli's paper (read): the mass bound, the Legendre condition (N/ℓ | ℓ) = 1, the parity rule, and ≥ 1412 with min > 10^2519 in the all-odd case; the ingredients of C56 and C57. Combining the Legendre conditions as one GF(2) system over the whole support was not found there. Not checked: Bado 2026a/b.
 - Borwein–Borwein–Borwein–Girgensohn 1996 and Brenton–Hill 1988 (mod-4 length laws; C37).
 - Lenstra, Math. Comp. 42 (1984); Coppersmith–Howgrave-Graham–Nagaraj, Math. Comp. 77 (2008) (C14).

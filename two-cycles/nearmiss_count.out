@@ -1,0 +1,15 @@
+X=1000000 P=100 x=XP=1e+08 t=log P/log x=0.250  #M(sig>1)=774 #K(sig<1)=5171
+  free shell: S(0.02)/(tot*0.02)=0.6549  S(3/P)/(tot*3/P)=0.6279  (bounded density near 1-)
+  frames in box: 0 (no gcd: 14809);  frames*P/X^2=0;  frames/x=0;  x^(2-3t)=1e+10
+X=4000000 P=158.7 x=XP=6.35e+08 t=log P/log x=0.250  #M(sig>1)=3172 #K(sig<1)=27630
+  free shell: S(0.02)/(tot*0.02)=0.5117  S(3/P)/(tot*3/P)=0.5106  (bounded density near 1-)
+  frames in box: 0 (no gcd: 179981);  frames*P/X^2=0;  frames/x=0;  x^(2-3t)=1.01e+11
+X=300000 P=220 x=XP=6.6e+07 t=log P/log x=0.300  #M(sig>1)=621 #K(sig<1)=11476
+  free shell: S(0.02)/(tot*0.02)=0.7854  S(3/P)/(tot*3/P)=0.8122  (bounded density near 1-)
+  frames in box: 0 (no gcd: 14738);  frames*P/X^2=0;  frames/x=0;  x^(2-3t)=4.09e+08
+X=1000000 P=372 x=XP=3.72e+08 t=log P/log x=0.300  #M(sig>1)=2180 #K(sig<1)=43631
+  free shell: S(0.02)/(tot*0.02)=0.4838  S(3/P)/(tot*3/P)=0.4177  (bounded density near 1-)
+  frames in box: 0 (no gcd: 68002);  frames*P/X^2=0;  frames/x=0;  x^(2-3t)=2.69e+09
+X=3000000 P=537 x=XP=1.61e+09 t=log P/log x=0.297  #M(sig>1)=6754 #K(sig<1)=128330
+  free shell: S(0.02)/(tot*0.02)=0.5688  S(3/P)/(tot*3/P)=0.5599  (bounded density near 1-)
+  frames in box: 0 (no gcd: 580288);  frames*P/X^2=0;  frames/x=0;  x^(2-3t)=1.68e+10

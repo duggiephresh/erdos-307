@@ -20,6 +20,10 @@ Versions follow `VERSION`. Every change of a claim's status is listed here with 
   primes above x^α and x^β. Added C55 (REFEREED, elementary): at most 2^{π(y)}·exp(−y^{e^{−2}−o(1)}) prime solutions with all primes ≤ y.
   The set of cycle members is conjecturally empty; #307 is not decided.
 - New evidence: `two-cycles/SHARPER.md`, `two-cycles/FIXED_SIZE.md`, `model_conc.py`, `keylemma_fine.py`; new review: `reviews/two-cycles-sharper/`.
+- `CLAIMS.md`: added C58 (REFEREED): #{n ≤ x : n″ = n ≠ n′} ≪ x·(log₃x)²(log₂x)⁹/log²x, unconditional. Added C59 (REFEREED after a one-line fix now incorporated in Lemma D2):
+  ≪ x·(log₃x)²(log₂x)¹⁴/log³x. C53 gained the note "improved by C58, C59". Added C60 (REFEREED, a limitation of a class of methods, not a statement about cycles):
+  ≥ x^{2−α−β−μ−o(1)} admissible frames, which exceeds x on the diagonal t < 1/3. The set of cycle members is conjecturally empty; #307 is not decided.
+- New evidence: `two-cycles/LOG_POWERS.md`, `two-cycles/BARRIER.md`, `theta.c`, `theta_table.py`, `nearmiss_count.py`; new reviews: `reviews/two-cycles-logpowers/`, `reviews/two-cycles-barrier/`.
 - `CLAIMS.md`: added C56 (REFEREED, computer-assisted): if 2 ∉ P∪Q then |P∪Q| ≥ 1414 and ∏P, ∏Q > 10^2523.9 (Legendre conditions as one GF(2) system over the support, with a re-verified certificate at level 1412).
   Added C57 (REFEREED, exhaustive search): max(P∪Q) ≥ 503. #307 is not decided.
 - New evidence: `min-size/`; new review: `reviews/min-size/`.
