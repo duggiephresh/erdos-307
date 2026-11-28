@@ -1,0 +1,5 @@
+c = 0.612372; Case 1 saving 1/(2 a0) = 0.612372
+claimed choice: min saving over grid = 0.612372 at alpha=0.8165, beta=0.8165; min/c = 1.000000
+z0 exponent 0.8165: Case1 saving 0.612372; LP worst-case window saving 0.612389; overall 0.612372
+z0 exponent 0.8000: Case1 saving 0.625000; LP worst-case window saving 0.612380; overall 0.612380
+z0 exponent 0.7800: Case1 saving 0.641026; LP worst-case window saving 0.612408; overall 0.612408
