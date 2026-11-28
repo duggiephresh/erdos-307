@@ -239,6 +239,103 @@ independent referee has checked the orientation lemma, and no human has. The sma
 (1/n × 1/(n+1) rectangles in the unit square; Paulhus, Tao, Januszewski–Zielonka, Zhu–Joos and others), which uses
 consecutive sizes. Source: `prime-tiling/REPORT.md`, files `johnson.py`, `desc.py`, `area.py`.
 
+### 8. A density theorem for the arithmetic derivative (proved by one agent, independently refereed; not human-reviewed)
+
+**Setting.** The arithmetic derivative is n′ = Σ n/p over the primes p dividing n, for squarefree n. In this language a
+prime solution of #307 is a squarefree n with n′ squarefree and n″ = n. So #307 has two layers: n′ must be squarefree
+(call it frame-1), and then one exact equation must hold (n″ = n). This item is about frame-1 only.
+
+**Theorem 1.** Fix θ in (1/2, 1). Let 𝔄 = ∏ over primes ℓ of (1 − 1/(ℓ(ℓ−1))) = 0.37395… be Artin's constant, and
+h(r) = ∏ over primes ℓ dividing r of ℓ(ℓ−1)/(ℓ²−ℓ−1). Let S_θ(X) count the squarefree n ≤ X with ω(n) ≥ 2,
+largest prime factor P⁺(n) > X^θ, and n′ squarefree. Then
+
+    S_θ(X) = 𝔄 · Σ over squarefree 1 < m ≤ X^(1−θ) of h(m·m′) · (π(X/m) − π(X^θ)) + O(X (log X)^(−A))
+
+for every A > 0, with an ineffective implied constant (it comes from Siegel–Walfisz).
+
+**Corollary.** #{n ≤ X : n and n′ both squarefree} ≥ (0.1576 − o(1)) X. The constant is 𝔄 · (6/π²) · log 2 =
+0.37396 × 0.60793 × 0.69315, taking θ down to 1/2 and h ≥ 1. The true density is larger (numerically about 0.44 at
+X = 10⁷, and 72% of squarefree n have n′ squarefree there).
+
+**Proof outline.** Write n = m·p with p = P⁺(n) > X^θ. Then n′ = m′p + m, which is linear in p, and p runs over a long
+range. Expand μ²(n′) as a sum of μ(d) over d with d² dividing n′. For each prime ℓ the condition ℓ² | n′ picks out one
+residue class of p mod ℓ² (and none if ℓ divides m or m′), which gives the local factor and the constant 𝔄·h(m·m′).
+Small d (up to a power of log X) use Siegel–Walfisz. Medium d use Brun–Titchmarsh with absolute values only. For very
+large d each residue class mod d² holds at most one prime p ≤ X/m, so the count is at most about the square root of
+σ(m)X, and the sum over m is o(X) exactly when θ > 1/2. Averaging σ(m) over m is what makes the bound uniform in m.
+Bombieri–Vinogradov is not needed.
+
+**Numerics (computer-verified, independent script).** Direct enumeration with m > 1 up to X = 10⁹ agrees with the
+formula to a relative error of about 10⁻⁵ to 10⁻⁶ (for example 225,742,215 observed against 225,743,285 predicted at
+X = 10⁹, θ = 0.55). The scripts are `frame1_count.py` and the referee's `referee_check.py` in the working repository
+(`pipeline/tool_T1/`).
+
+**Status.** Proved by one agent; a second agent refereed it (verdict: proof verified, with three wording fixes, which are
+applied above). The design note's θ > 1/3 extension and its other theorems were not refereed. No human has read any of
+it. A referee could call the result routine.
+
+**Novelty.** Not found in the literature (OEIS A328393, Ufnarovski–Åhlander, Pasten, Haukkanen–Merikoski–Tossavainen,
+Bonfioli). Checked: OEIS A328393 (the sequence of n with n′ squarefree, no density) and A003415, Ufnarovski–Åhlander
+(2003, full text), Pasten (arXiv 2106.16165, a different object), the Haukkanen–Merikoski–Tossavainen papers listed in
+OEIS, Bonfioli's paper, and web and MathOverflow searches. Not reached: MathSciNet and zbMATH full text, and the full
+texts of Barbeau (1961), Westrick (2003), Kovič (2012). The method is Mirsky's 1949 sieve for squarefree shifted primes.
+What is new, if anything, is noticing that n′ is linear in the largest prime of n and doing the bookkeeping uniformly
+in m.
+
+**Why it matters for #307.** Frame-1 (n′ squarefree, so that its prime factors form a valid new set Q) is one of the
+two conditions in the problem, and until now we had only heuristics for how often it holds. It is a positive-density
+event, not a rare one, so the whole difficulty of #307 sits in the second equation. That is a clean separation: the
+first layer is now a theorem, and the second layer is an exact coincidence of probability about 1/Δ, where Δ is as large
+as the family. The same design note explains why the methods behind Theorem 1 do not reach it: every fixed-base regime
+has a bounded box, and the base families are thin. This theorem does not move #307 toward a solution. It shows where
+the obstruction is.
+
+### 9. Tools toward #307 (every line labelled)
+
+A running list of what the agents built or proved that bears on the problem. None of it solves #307. Sources:
+`docs/TOOLS.md` and the "tools toward #307" list in `sprint/fable2-conjectures/CONJECTURES.md` in the working repository.
+
+- **Squarefree derivative density.** Item 8. Proved (one agent), refereed, not human-reviewed. Not found in the
+  literature.
+- **Theorem M (moment and CRT density bound).** For the N primes in (Y, 2Y] and S(h) = Σ ‖h/p‖²: if
+  (2m + 1) log 2Y ≤ log T and m ≤ 0.4N, then #{h ≤ T : S(h) < N/24} ≤ 4.4 · T · (26m/N)^m. The exponent η in T^(−η)
+  approaches 1/2 but stays below it, and the last T^(1/2) is invisible to k-wise independence.
+  *Status: proved by one agent, independently refereed (no false step found), not human-reviewed. Novelty: modest,
+  close to folklore.* The referee's corrections, applied here: the measure bound is 1 + 4.4(T + 1)T^(−η) (so use
+  4.5 · T^(1−η)) and needs Y ≥ 300, not 30; the claim η ≥ ε/2 needs L/log Y → ∞ as an extra hypothesis; one corollary
+  has a factor 2 slip in ε; and the remark that k-wise independent models cannot beat (k/N)^(k/2) is not proved by the
+  construction given (nothing else uses it). It does not extend the range of the local limit theorem below.
+- **Near-miss local limit theorem (analytic_llt).** For a uniformly random subset of the primes in (Y, 2Y], the sum of
+  1/p is Gaussian to relative error 14/N down to precision δ₀ ≈ exp(−0.084 N^(1/3)) (Y ≥ 3·10⁸).
+  *Status: proved by one agent, every inequality hand-checked by that agent, not independently refereed at the time of
+  writing. Novelty: modest extension of known methods* (the divisors-in-a-short-interval trick of Bettin–Molteni–Sanna,
+  the random-sign theorem of Gambini–Tonon–Zaccagnini, Klurman–Munsch–Sun). The new part is the 0/1 subset version with
+  explicit constants, and its application to #307.
+- **The three-scales floor.** Three quantities in decreasing order: the precision δ₀ the local limit theorem reaches,
+  then the atom spacing 2^(−N) of the subset sums (about e^(−0.69 Y/log Y)), then the scale of an exact solution (at
+  most e^(−Y/4)). So any method that only controls distributions stops at the middle scale, well above where an exact
+  solution lives. The barrier is integrality, not equidistribution.
+  *Status: an argument built on the local limit theorem plus a counting remark, by one agent, not refereed.* Pushing δ₀
+  past N^(1/3) would need a short-range Bohr-set bound.
+- **Reciprocity sum rule and mod-8 laws.** For odd pairwise-coprime terms, a Jacobi-symbol identity and the equation
+  mod 8 give length congruences. *Lean-checked (one agent), not human-reviewed. Prior art:* the prime-factor-set case is
+  Hughes (Palomar 2026-11-26-000006) and Mavrotheris (Zenodo, 2026). Neither states it for non-prime terms, as checked
+  in their primary sources. It is one bit of information: it constrains residue counts and cannot give existence.
+- **Frame rule and one-free-prime lemma.** A solution is determined by one side (Bonfioli); any prescribed small primes
+  can be forced onto the other side with one free prime in a residue class. *Proved; the frame rule is Bonfioli's.* The
+  remaining event is exact divisibility by a modulus of at least 10⁵⁸.
+- **Mass lemma.** An archimedean lower bound on the number of primes, with the table m(d) in item 6.
+  *Proved, elementary.*
+- **Heuristic constant.** Item 4: the expected number of prime solutions is about 2.70·10⁻⁸⁹ · ln Y. *Heuristic.*
+- **Uniform 2+1 bound.** For a base with large enough deficit, the number of completions (two new primes on one side,
+  one on the other) is O(1) uniformly (Lenstra; Coppersmith–Howgrave-Graham–Nagaraj). *Proved given those theorems, in
+  the design note; not refereed.* It gives upper bounds only.
+- **Killed on paper:** "#307 at an integer value t ≥ 2". A pair with product t needs total mass at least 2√t, about
+  38,000 primes for t = 2.
+- **Tools that live elsewhere:** residue-steered descent (builds the coprime-variant solutions), the two-zone prover
+  with a Lean interval checker, and the counterexample searchers. See `docs/TOOLS.md`. They solved other problems, not
+  this one, and the descent fails when terms must be prime (item 5).
+
 ## What is not here
 
 A solution, a proof that none exists, or any claim about the original problem beyond the items above.
