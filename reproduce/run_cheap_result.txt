@@ -1,0 +1,18 @@
+# Recorded 2026-11-28 on the reference machine in reproduce/README.md (Python 3.15.2, numpy 2.5.5, sympy 1.14.0).
+PASS  ring-examples
+PASS  ring-families
+PASS  tiny-d11
+PASS  mass-table
+PASS  k3-orbits
+PASS  d19-validation-hits
+PASS  d19-validation-exact
+PASS  d19-norm47-hits
+PASS  d19-norm47-log
+PASS  tiling-johnson
+PASS  tiling-search-41
+PASS  derivative-T1-1e8
+PASS  derivative-S-1e8
+PASS  derivative-S-1e8-referee
+PASS  reciprocity-numerics
+passed 15, failed 0, skipped 0, 328 s
+PYTHON=<python3 with numpy, sympy> bash reproduce/run_cheap.sh  326.31s user 1.18s system 99% cpu 5:27.88 total

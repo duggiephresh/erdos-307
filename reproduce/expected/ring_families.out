@@ -1,0 +1,24 @@
+family w mu (theta-coords)= (x - 2, -2) delta= (1, 1) unit | rational identity holds for all x: True
+   f1 = 163217*x**2/4 - 349708*x + 742651/4  + ( -185775*x**2/4 - 163989*x + 1401695/4 )*theta
+   f2 = -163217*x**2/4 + 349228*x - 741979/4  + ( 185775*x**2/4 + 163593*x - 1397855/4 )*theta
+   g1 = 163217*x**2/4 - 699671*x/2 + 743885/4  + ( -185775*x**2/4 - 327925*x/2 + 1402717/4 )*theta
+   g2 = -163217*x**2/4 + 698201*x/2 - 740749/4  + ( 185775*x**2/4 + 327239*x/2 - 1396837/4 )*theta
+   class x=1 mod 8: norms deg [4, 4, 4, 4], contents [1, 1, 1, 1], irreducible/Q [True, True, True, True], LC>0 [True, True, True, True], distinct True, fixed primes<=16: [], content(F)=1
+   class x=3 mod 8: norms deg [4, 4, 4, 4], contents [1, 1, 1, 1], irreducible/Q [True, True, True, True], LC>0 [True, True, True, True], distinct True, fixed primes<=16: [], content(F)=1
+   class x=5 mod 8: norms deg [4, 4, 4, 4], contents [1, 1, 1, 1], irreducible/Q [True, True, True, True], LC>0 [True, True, True, True], distinct True, fixed primes<=16: [], content(F)=1
+   class x=7 mod 8: norms deg [4, 4, 4, 4], contents [1, 1, 1, 1], irreducible/Q [True, True, True, True], LC>0 [True, True, True, True], distinct True, fixed primes<=16: [], content(F)=1
+  instance x=4321            ring=w    |P|=5 |Q|=5 prime=True nonassoc=True product==1: True
+  instance x=37849           ring=w    |P|=5 |Q|=5 prime=True nonassoc=True product==1: True
+  instance x=-248297         ring=w    |P|=5 |Q|=5 prime=True nonassoc=True product==1: True
+  instance x=1009315         ring=w    |P|=5 |Q|=5 prime=True nonassoc=True product==1: True
+  x=3 (not all prime): product==1 as numbers: True norms prime: [False, False, False, True]
+family i mu (theta-coords)= (x - 2, -2) delta= (0, 1) mu | rational identity holds for all x: True
+   f1 = 14568010*x + 197349478  + ( 226473963*x/2 - 255600218 )*theta
+   f2 = -14551370*x - 197382242  + ( 255566422 - 226473447*x/2 )*theta
+   g1 = 29121855*x/2 + 197376886  + ( 113243603*x - 255599296 )*theta
+   g2 = -29116905*x/2 - 197354836  + ( 255567346 - 113230103*x )*theta
+   class x=0 mod 8: norms deg [2, 2, 2, 2], contents [8, 8, 4, 4], irreducible/Q [True, True, True, True], LC>0 [True, True, True, True], distinct True, fixed primes<=8: [2], content(F)=1024
+   class x=2 mod 8: norms deg [2, 2, 2, 2], contents [1, 1, 1, 1], irreducible/Q [True, True, True, True], LC>0 [True, True, True, True], distinct True, fixed primes<=8: [], content(F)=1
+   class x=4 mod 8: norms deg [2, 2, 2, 2], contents [4, 4, 16, 8], irreducible/Q [True, True, True, True], LC>0 [True, True, True, True], distinct True, fixed primes<=8: [2], content(F)=2048
+   class x=6 mod 8: norms deg [2, 2, 2, 2], contents [1, 1, 1, 1], irreducible/Q [True, True, True, True], LC>0 [True, True, True, True], distinct True, fixed primes<=8: [], content(F)=1
+  instance x=-80790          ring=i    |P|=6 |Q|=5 prime=True nonassoc=True product==1: True

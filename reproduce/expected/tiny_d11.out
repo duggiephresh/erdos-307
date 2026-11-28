@@ -1,0 +1,4 @@
+product = (Fraction(1, 1), Fraction(0, 1)) equals 1: True
+norms = [3, 5, 3, 5]
+pairwise non-associate: True
+OK

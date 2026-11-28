@@ -1,0 +1,14 @@
+Z[sqrt-2] base               ring=m2   |P|=4 |Q|=3 prime=True nonassoc=True product==1: True
+Z[(1+sqrt-7)/2] |P|=2        ring=d7   |P|=2 |Q|=4 prime=True nonassoc=True product==1: True
+Z[(1+sqrt-11)/2] base        ring=d11  |P|=4 |Q|=3 prime=True nonassoc=True product==1: True
+Z[w] base                    ring=w    |P|=3 |Q|=3 prime=True nonassoc=True product==1: True
+Z[i] base                    ring=i    |P|=4 |Q|=3 prime=True nonassoc=True product==1: True
+Z[w] extension               ring=w    |P|=5 |Q|=5 prime=True nonassoc=True product==1: True
+   T1 relations Z[w]           eps0 unit, mu integral, eta unit: True; unit equation == 0: True; kappa=eps0^2 eta=(Fraction(-1, 1), Fraction(0, 1))
+Z[w] extension               ring=w    |P|=5 |Q|=5 prime=True nonassoc=True product==1: True
+   T1 relations Z[w]           eps0 unit, mu integral, eta unit: True; unit equation == 0: True; kappa=eps0^2 eta=(Fraction(-1, 1), Fraction(0, 1))
+Z[(1+s-11)/2] extension      ring=d11  |P|=6 |Q|=5 prime=True nonassoc=True product==1: True
+   T1 relations d11            eps0 unit, mu integral, eta unit: True; unit equation == 0: True; kappa=eps0^2 eta=(Fraction(-1, 1), Fraction(0, 1))
+Z[sqrt-2] extension          ring=m2   |P|=6 |Q|=5 prime=True nonassoc=True product==1: True
+   T1 relations m2             eps0 unit, mu integral, eta unit: True; unit equation == 0: True; kappa=eps0^2 eta=(Fraction(-1, 1), Fraction(0, 1))
+ALL EXAMPLES OK
