@@ -11,6 +11,11 @@ Versions follow `VERSION`. Every change of a claim's status is listed here with 
 - New evidence: `derivative-density/push/`, `derivative-density/collision/`; new reviews: `reviews/derivative-density-push/`,
   `reviews/derivative-density-collision/`.
 
+- `CLAIMS.md`: added C52 (REFEREED): the members of 2-cycles of the arithmetic derivative, equivalently of prime solutions of #307, have
+  density zero, #{n ≤ x : n″ = n, n′ ≠ n} ≪ x·log₄x/(log₂x)^{1/2}, by a per-pattern sieve plus Kolmogorov–Rogozin. The set is
+  conjecturally empty; #307 is not decided.
+- New evidence: `two-cycles/`; new review: `reviews/two-cycles/`.
+
 ## 0.1.0 (2026-11-28)
 
 First structured release, replacing the earlier "notes" README.
