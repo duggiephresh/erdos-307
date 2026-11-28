@@ -15,6 +15,11 @@ Versions follow `VERSION`. Every change of a claim's status is listed here with 
   density zero, #{n ≤ x : n″ = n, n′ ≠ n} ≪ x·log₄x/(log₂x)^{1/2}, by a per-pattern sieve plus Kolmogorov–Rogozin. The set is
   conjecturally empty; #307 is not decided.
 - New evidence: `two-cycles/`; new review: `reviews/two-cycles/`.
+- `CLAIMS.md`: added C53 (REFEREED): #{n ≤ x : n″ = n, n′ ≠ n} ≪ x·(log₂x)²/log x, improving C52 (which gained the note "improved by C53");
+  the model step is the Erdős–Kátai argument in model form. Added C54 (REFEREED): at most (log₃x + C)·x^{2−α−β} 2-cycles with largest
+  primes above x^α and x^β. Added C55 (REFEREED, elementary): at most 2^{π(y)}·exp(−y^{e^{−2}−o(1)}) prime solutions with all primes ≤ y.
+  The set of cycle members is conjecturally empty; #307 is not decided.
+- New evidence: `two-cycles/SHARPER.md`, `two-cycles/FIXED_SIZE.md`, `model_conc.py`, `keylemma_fine.py`; new review: `reviews/two-cycles-sharper/`.
 
 ## 0.1.0 (2026-11-28)
 

@@ -91,6 +91,8 @@ second-hand).
 - Ufnarovski–Åhlander (same paper, read): squarefreeness and disjoint supports of 2-cycle members (C52). The method of C52 is modelled on Erdős 1955
   (amicable numbers, o(x)) and Pomerance's improvements (second-hand). Not found in the literature checked; not read: Barbeau 1961, Westrick, Kovič 2012,
   Haukkanen–Merikoski–Tossavainen, Pasten 2021.
+- Erdős–Kátai, Acta Sci. Math. (Szeged) 41 (1979) and Koukoulopoulos, Acta Arith. 162 (2014) (Thm 1.1, read): concentration of additive functions, the model step of C53;
+  Elliott, Bull. AMS 27 (1992) (read) for shifted primes. Not read: Wong, Acta Arith. 84 (1998).
 - Borwein–Borwein–Borwein–Girgensohn 1996 and Brenton–Hill 1988 (mod-4 length laws; C37).
 - Lenstra, Math. Comp. 42 (1984); Coppersmith–Howgrave-Graham–Nagaraj, Math. Comp. 77 (2008) (C14).
 - Birch 1962; Cook–Magyar 2014 (not read) (C8). Green–Tao 2010, Green–Tao–Ziegler 2012, Kai (C17).
