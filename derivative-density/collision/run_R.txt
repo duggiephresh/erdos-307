@@ -1,0 +1,8 @@
+X=2e+07 delta=0.0: sqfree composite n = 10887967; subfamily share 0.9892
+  P+ in X^[0.000,0.200): n=      494  in subfamily       242 (0.490)  obs 176 pred 172.7 rel +1.91e-02   [complement obs 215 pred 214.1]
+  P+ in X^[0.200,0.250): n=    18197  in subfamily      3992 (0.219)  obs 2519 pred 2521.7 rel -1.06e-03   [complement obs 11480 pred 11479.6]
+  P+ in X^[0.250,0.306): n=   163081  in subfamily     79460 (0.487)  obs 48780 pred 48811.0 rel -6.34e-04   [complement obs 71328 pred 71274.0]
+  P+ in X^[0.306,0.333): n=   199660  in subfamily    179719 (0.900)  obs 123912 pred 123755.3 rel +1.27e-03   [complement obs 17513 pred 17495.9]
+  P+ in X^[0.333,0.400): n=   809342  in subfamily    809324 (1.000)  obs 582322 pred 582227.3 rel +1.63e-04   [complement obs 18 pred 17.5]
+  P+ in X^[0.400,0.500): n=  1985642  in subfamily   1985642 (1.000)  obs 1472447 pred 1472477.2 rel -2.05e-05   [complement obs 0 pred 0.0]
+  P+ in X^[0.500,1.010): n=  7711551  in subfamily   7711551 (1.000)  obs 5163232 pred 5162303.7 rel +1.80e-04   [complement obs 0 pred 0.0]

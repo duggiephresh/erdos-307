@@ -30,7 +30,7 @@ derivative (Ufnarovski–Åhlander's Conjecture 4).
 - **Variants.** #307 over imaginary quadratic rings: an extension theorem, rigidity, new examples, a mass table and
   an exhaustive search over O₋₁₉ (C15–C26); a tiling version (C27–C29).
 - **Tools.** A density theorem for n and n′ both squarefree, the first of the two conditions in the derivative form
-  of #307 (C30–C36); reciprocity and length laws for odd terms, in Lean (C37–C41). `docs/TOOLS.md` lists the methods.
+  of #307 (C30–C36, C42–C51); reciprocity and length laws for odd terms, in Lean (C37–C41). `docs/TOOLS.md` lists the methods.
 
 ## How to read `CLAIMS.md`
 

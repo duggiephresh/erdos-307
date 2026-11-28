@@ -1,0 +1,4 @@
+F X=1e+10 y=499 L=10000 #m=2701 #p=560 D=1512560 E/D=2.7957 maxR=17 pigeonhole D/zrange=0.0973  (E-D)/D=1.7957  X*L^0.5/D=6.61e+05 E/(X)=4.229e-04
+F X=1e+12 y=1990 L=63095 #m=30876 #p=2930 D=90466680 E/D=5.2602 maxR=37 pigeonhole D/zrange=0.2350  (E-D)/D=4.2602  X*L^0.5/D=2.78e+06 E/(X)=4.759e-04
+X=1e+14 D=5.66e+09 too big, skip
+X=1e+16 D=3.74e+11 too big, skip

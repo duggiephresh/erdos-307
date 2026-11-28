@@ -2,6 +2,15 @@
 
 Versions follow `VERSION`. Every change of a claim's status is listed here with its date.
 
+## Unreleased (2026-11-28)
+
+- `CLAIMS.md`: added C42–C51 (derivative frame): Theorem U (upper density, bracket [0.2968, 0.4282]), partial results and a heuristic
+  for prime values of n′ (prior art: Ufnarovski–Åhlander, Conjecture 9 and Theorem 10), the 2-adic lemma, the triple-density
+  heuristic, the falsity of the naive collision hypothesis, a conditional reduction from a dyadic collision bound, Theorem R, and a
+  conditional sketch. C36 gained a note on the equivalence with liminf ≥ c.
+- New evidence: `derivative-density/push/`, `derivative-density/collision/`; new reviews: `reviews/derivative-density-push/`,
+  `reviews/derivative-density-collision/`.
+
 ## 0.1.0 (2026-11-28)
 
 First structured release, replacing the earlier "notes" README.

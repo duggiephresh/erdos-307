@@ -1,0 +1,5 @@
+M=10001 mean S over sqfree m: 1.7454  1/m-weighted: 1.5469  zeta(2)=1.6449
+M=100001 mean S over sqfree m: 1.7391  1/m-weighted: 1.5855  zeta(2)=1.6449
+M=1000001 mean S over sqfree m: 1.7326  1/m-weighted: 1.6099  zeta(2)=1.6449
+END M=3000000: mean 1.7290 weighted 1.6185; P(l|mm')  {2: 0.6666, 3: 0.4919, 5: 0.3176, 7: 0.2382} pred {2: 0.6667, 3: 0.5, 5: 0.3333, 7: 0.25}
+2-adic lemma: odd sqfree n<2e5 checked 81053 failures 0

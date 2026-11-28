@@ -1,0 +1,23 @@
+G X=1e+08 th=0.3 M=398107 L=251 D=143396 E/D=1.0108
+  sigma[0.02,0.05) D=10260 E/D=1.0540 offdiag=554 poisson D^2/Z=28.3 ratio offdiag/(D^2/Z)=19.56
+  sigma[0.05,0.1) D=2730 E/D=1.0044 offdiag=12 poisson D^2/Z=1.2 ratio offdiag/(D^2/Z)=9.86
+  sigma[0.1,0.2) D=10716 E/D=1.0125 offdiag=134 poisson D^2/Z=6.6 ratio offdiag/(D^2/Z)=20.21
+  sigma[0.2,0.4) D=31973 E/D=1.0096 offdiag=306 poisson D^2/Z=28.9 ratio offdiag/(D^2/Z)=10.60
+  sigma[0.4,0.8) D=57969 E/D=1.0019 offdiag=112 poisson D^2/Z=45.0 ratio offdiag/(D^2/Z)=2.49
+  sigma[0.8,10) D=29748 E/D=1.0006 offdiag=18 poisson D^2/Z=6.8 ratio offdiag/(D^2/Z)=2.63
+G X=1e+09 th=0.35 M=707945 L=1412 D=6687521 E/D=1.0353
+  sigma[0,0.02) D=38785 E/D=1.6101 offdiag=23664 poisson D^2/Z=1247.8 ratio offdiag/(D^2/Z)=18.96
+  sigma[0.02,0.05) D=662268 E/D=1.0761 offdiag=50384 poisson D^2/Z=9137.3 ratio offdiag/(D^2/Z)=5.51
+  sigma[0.05,0.1) D=660219 E/D=1.0331 offdiag=21824 poisson D^2/Z=4669.8 ratio offdiag/(D^2/Z)=4.67
+  sigma[0.1,0.2) D=413483 E/D=1.0122 offdiag=5060 poisson D^2/Z=872.2 ratio offdiag/(D^2/Z)=5.80
+  sigma[0.2,0.4) D=1317361 E/D=1.0202 offdiag=26644 poisson D^2/Z=4428.0 ratio offdiag/(D^2/Z)=6.02
+  sigma[0.4,0.8) D=2552056 E/D=1.0103 offdiag=26410 poisson D^2/Z=8245.4 ratio offdiag/(D^2/Z)=3.20
+  sigma[0.8,10) D=1043349 E/D=1.0034 offdiag=3572 poisson D^2/Z=805.8 ratio offdiag/(D^2/Z)=4.43
+G X=1e+09 th=0.3 M=1995262 L=501 D=1779746 E/D=1.0114
+  sigma[0,0.02) D=2023 E/D=1.0168 offdiag=34 poisson D^2/Z=0.5 ratio offdiag/(D^2/Z)=75.39
+  sigma[0.02,0.05) D=137721 E/D=1.0542 offdiag=7458 poisson D^2/Z=436.4 ratio offdiag/(D^2/Z)=17.09
+  sigma[0.05,0.1) D=9470 E/D=1.0017 offdiag=16 poisson D^2/Z=1.1 ratio offdiag/(D^2/Z)=15.16
+  sigma[0.1,0.2) D=268018 E/D=1.0185 offdiag=4946 poisson D^2/Z=374.7 ratio offdiag/(D^2/Z)=13.20
+  sigma[0.2,0.4) D=346756 E/D=1.0067 offdiag=2328 poisson D^2/Z=316.3 ratio offdiag/(D^2/Z)=7.36
+  sigma[0.4,0.8) D=699644 E/D=1.0018 offdiag=1294 poisson D^2/Z=643.7 ratio offdiag/(D^2/Z)=2.01
+  sigma[0.8,10) D=316114 E/D=1.0011 offdiag=344 poisson D^2/Z=76.6 ratio offdiag/(D^2/Z)=4.49
