@@ -1,0 +1,15 @@
+fourier model=set Y1=20000 s=(2.0e-03,2.0e-02) a=1320.185383 log10(Lam e^-2a)=-88.731141 ptil(2,0)=20.754905 I=2.019960e+00 log10f=-88.425798 edge=2.4e-06 time=3s
+fourier model=set Y1=20000 s=(1.0e-03,1.0e-02) a=1320.185383 log10(Lam e^-2a)=-88.731141 ptil(2,0)=21.049655 I=2.048684e+00 log10f=-88.419666 edge=1.5e-06 time=5s
+fourier model=set Y1=20000 s=(5.0e-04,5.0e-03) a=1320.185383 log10(Lam e^-2a)=-88.731141 ptil(2,0)=21.125079 I=2.056008e+00 log10f=-88.418116 edge=1.4e-06 time=13s
+fourier model=set Y1=20000 s=(2.5e-04,2.5e-03) a=1320.185383 log10(Lam e^-2a)=-88.731141 ptil(2,0)=21.143987 I=2.057837e+00 log10f=-88.417730 edge=1.3e-06 time=45s
+fourier model=set Y1=20000 s=(5.0e-04,2.0e-02) a=1320.185383 log10(Lam e^-2a)=-88.731141 ptil(2,0)=21.115308 I=2.055057e+00 log10f=-88.418317 edge=1.4e-06 time=5s
+fourier model=set Y1=20000 s=(2.0e-03,5.0e-03) a=1320.185383 log10(Lam e^-2a)=-88.731141 ptil(2,0)=20.764509 I=2.020895e+00 log10f=-88.425597 edge=2.4e-06 time=8s
+grid model=set Y1=20000 h=(1.0e-03,1.0e-02) s=(0.0e+00,0.0e+00) a=1320.185383 log10(Lam e^-2a)=-88.731141 ptil(2,0)=20.205941 I=1.965077e+00 log10f=-88.437762 edge=7.1e-06 time=4s
+grid model=set Y1=20000 h=(5.0e-04,5.0e-03) s=(0.0e+00,0.0e+00) a=1320.185383 log10(Lam e^-2a)=-88.731141 ptil(2,0)=20.887435 I=2.032483e+00 log10f=-88.423114 edge=2.2e-06 time=8s
+grid model=set Y1=20000 h=(2.5e-04,2.5e-03) s=(0.0e+00,0.0e+00) a=1320.185383 log10(Lam e^-2a)=-88.731141 ptil(2,0)=21.085531 I=2.052075e+00 log10f=-88.418948 edge=1.5e-06 time=22s
+fourier model=set Y1=20000 s=(1.3e-04,1.3e-03) a=1320.185383 log10(Lam e^-2a)=-88.731141 ptil(2,0)=21.148701 I=2.058294e+00 log10f=-88.417634 edge=1.3e-06 time=165s
+grid model=set Y1=20000 h=(1.3e-04,1.3e-03) s=(0.0e+00,0.0e+00) a=1320.185383 log10(Lam e^-2a)=-88.731141 ptil(2,0)=21.135046 I=2.056952e+00 log10f=-88.417917 edge=1.3e-06 time=77s
+fourier model=set Y1=5000 s=(5.0e-04,5.0e-03) a=1320.185383 log10(Lam e^-2a)=-88.731141 ptil(2,0)=21.125079 I=2.056008e+00 log10f=-88.418116 edge=1.4e-06 time=7s
+fourier model=set Y1=100000 s=(5.0e-04,5.0e-03) a=1320.185383 log10(Lam e^-2a)=-88.731141 ptil(2,0)=21.125079 I=2.056008e+00 log10f=-88.418116 edge=1.4e-06 time=72s
+fourier model=B Y1=20000 s=(5.0e-04,5.0e-03) a=1319.183440 log10(Lam e^-2a)=-88.051913 ptil(2,0)=21.125092 I=2.056783e+00 log10f=-87.738724 edge=1.4e-06 time=12s
+fourier model=B Y1=20000 s=(2.5e-04,2.5e-03) a=1319.183440 log10(Lam e^-2a)=-88.051913 ptil(2,0)=21.144000 I=2.058613e+00 log10f=-87.738338 edge=1.3e-06 time=39s

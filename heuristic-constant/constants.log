@@ -1,0 +1,12 @@
+P(sigma>=2) model=B smoothing 2e-04: 2.5940e-90   (log10 -89.5860)  ptil_sigma(2)=38.6572
+P(sigma>=2) model=B smoothing 1e-04: 2.5944e-90   (log10 -89.5860)  ptil_sigma(2)=38.6626
+P(sigma>=2) model=set smoothing 2e-04: 5.4253e-91   (log10 -90.2656)  ptil_sigma(2)=38.6572
+P(sigma>=2) model=set smoothing 1e-04: 5.4260e-91   (log10 -90.2655)  ptil_sigma(2)=38.6626
+C_Z = 0.909626
+   check prod_{p<1e7}(1+2/p)/ln^2(1e7) = 0.909643
+Dickman check rho(2)=0.30685276 (1-ln2=0.30685282), rho(3)=0.04860830 (0.04860839), mass=0.99999972
+kappa: opposite-frame 0.77063, same-side 0.00639, total kappa = 0.77702  (mass 1.000561, P(|X|>=2)=0.0505)
+set (Richardson, both methods), Model A (kappa=1): E(Y) = 6.9551e-89 * ln Y ; ln Y* = 1.4378e+88 ; Y* = 10^(10^87.795)
+set (Richardson, both methods), full log-size model: E(Y) = 5.4042e-89 * ln Y ; ln Y* = 1.8504e+88 ; Y* = 10^(10^87.905)
+Bonfioli normalisation, E(X)=f_B*0.3721*ln X: f_B=1.8272e-88, X* = 10^(10^87.805) = 10^(6.39e+87)
+  his value with f(1) ~ P(B)=2.74e-90: X* = 10^(4.26e+89)

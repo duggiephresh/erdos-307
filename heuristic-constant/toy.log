@@ -1,0 +1,9 @@
+   brute tilted mean sigma 1.095445115010 (target 1.095445115010), atoms 729
+primes<=13 r0=0.30 model=set smoothing=0.050  a=10.3557
+   log10 f: brute -0.70316072  fourier -0.70316072  grid -0.70315691   max|fourier-brute|/max=1.04e-10  max|grid-brute|/max=4.58e-04
+   brute tilted mean sigma 1.341640786500 (target 1.341640786500), atoms 729
+primes<=13 r0=0.45 model=B smoothing=0.030  a=72.2844
+   log10 f: brute -2.55750073  fourier -2.55750073  grid -2.55785685   max|fourier-brute|/max=1.38e-10  max|grid-brute|/max=1.13e-03
+   brute tilted mean sigma 1.549193338483 (target 1.549193338483), atoms 177147
+primes<=31 r0=0.60 model=set smoothing=0.010  a=123.3606
+   log10 f: brute -7.60145508  fourier -7.60145508  grid -7.60099850   max|fourier-brute|/max=1.69e-10  max|grid-brute|/max=1.60e-03
