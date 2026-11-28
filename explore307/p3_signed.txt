@@ -1,0 +1,6 @@
+{'pool_max': 37, 'lam': '1/17', 'signed': True, 'cmax': 0, 'nhits': 12, 'ndisjoint': 12, 'secs': 10.1} {"P": [[2, 1], [5, 1]], "c": null, "Q": [[7, 1], [17, -1]], "disjoint": true}
+{'pool_max': 37, 'lam': '1', 'signed': True, 'cmax': 0, 'nhits': 0, 'ndisjoint': 0, 'secs': 13.3} None
+{'pool_max': 37, 'lam': '2', 'signed': True, 'cmax': 0, 'nhits': 0, 'ndisjoint': 0, 'secs': 14.3} None
+{'pool_max': 37, 'lam': '1/2', 'signed': True, 'cmax': 0, 'nhits': 0, 'ndisjoint': 0, 'secs': 12.9} None
+{'pool_max': 37, 'lam': '3/2', 'signed': True, 'cmax': 0, 'nhits': 0, 'ndisjoint': 0, 'secs': 13.1} None
+{'pool_max': 37, 'lam': '3', 'signed': True, 'cmax': 0, 'nhits': 0, 'ndisjoint': 0, 'secs': 13.9} None

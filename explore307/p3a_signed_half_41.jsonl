@@ -1,0 +1,1 @@
+{"pool_max": 37, "npool": 12, "lam": "1/2", "signed": true, "cmax": 0, "nhits": 0, "ndisjoint": 0, "secs": 10.7, "stats": {"det_calls": 265720, "b_notsqfree": 59757, "mod_reject": 205900, "resolved": 54, "unresolved": 0}, "smallest": []}

@@ -1,0 +1,4 @@
+{'bound': 48, 'target': '1/2', 'ordered_pairs': 14283372, 'nhits': 0, 'secs': 59.7} []
+{'bound': 48, 'target': '2', 'ordered_pairs': 14283372, 'nhits': 0, 'secs': 76.9} []
+{'bound': 48, 'target': '3', 'ordered_pairs': 14283372, 'nhits': 0, 'secs': 74.3} []
+{'bound': 48, 'target': '1/3', 'ordered_pairs': 14283372, 'nhits': 0, 'secs': 61.2} []
