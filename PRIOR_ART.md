@@ -18,7 +18,7 @@ Read in full by several agents. **Most of this repository stands on it.** The fo
 - **No families** (prop:nofamily and the any-shape strengthening), compactness (prop:levelfinite), the circle
   method having no main term, Bateman–Horn being inapplicable, and the heuristic f(1)·log X with its
   calibration. C4, C6, C8. Our C4 is a Lean proof of a coprime-variant version; our C6 constant differs from his
-  calibration and is under discussion with him.
+  calibration; the reason is not yet resolved.
 - **The bridge** to the arithmetic derivative (a solution ⇔ a non-trivial 2-cycle of n ↦ n′), and the
   identification of #307 with Ufnarovski–Åhlander's Conjecture 4 (2003). Section E of CLAIMS.md works on his
   bridge.
