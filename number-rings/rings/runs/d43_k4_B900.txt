@@ -1,0 +1,2 @@
+t=1 n=11 units=2 pool=161
+DONE t=1 n=11 B=900 PB=200000 k=4 rank=0/1 pool=161 Q=215714240 smooth=100344298 hits=0 signpass=290 expected=7.641

@@ -1,0 +1,2 @@
+t=1 n=17 units=2 pool=453
+DONE t=1 n=17 B=3000 PB=100000 k=3 rank=0/1 pool=453 Q=61563304 smooth=35658317 hits=0

@@ -1,0 +1,1 @@
+done w b 300 4 pool 61 {'Q': 559736, 'smooth': 162143} hits 0 secs 5

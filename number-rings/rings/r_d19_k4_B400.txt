@@ -1,0 +1,2 @@
+t=1 n=5 units=2 pool=78
+DONE t=1 n=5 B=400 PB=100000 k=4 rank=0/1 pool=78 Q=11411400 smooth=5268870 hits=0

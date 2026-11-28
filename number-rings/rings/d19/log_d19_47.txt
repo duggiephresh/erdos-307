@@ -1,0 +1,5 @@
+K=17 entries=64570081
+built 64570081
+sorted
+done nonzero=64570081 hits=0
+nice ./mim pr_d19_47.txt 1 5 > hits_d19_47.txt  152.68s user 0.24s system 99% cpu 2:33.00 total

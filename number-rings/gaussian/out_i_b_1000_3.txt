@@ -1,0 +1,1 @@
+done i b 1000 3 pool 167 {'Q': 776383, 'smooth': 340356} hits 0 secs 7

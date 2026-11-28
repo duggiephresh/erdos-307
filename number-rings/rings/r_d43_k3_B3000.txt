@@ -1,0 +1,2 @@
+t=1 n=11 units=2 pool=422
+DONE t=1 n=11 B=3000 PB=100000 k=3 rank=0/1 pool=422 Q=49745360 smooth=29106761 hits=0
