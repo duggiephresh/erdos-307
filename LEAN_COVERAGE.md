@@ -21,6 +21,7 @@ Build: `cd lean && lake exe cache get && lake build`, then `lake env lean Axioms
 | C39 | `Erdos307.K1.card_mod8_general`, `value_card_pos`, `value_card_neg`, `giugaSequence_odd_card`, `znam_value_odd_card` | `lean/K1/Corollaries.lean` |
 | C40 | `Erdos307.K1.erdos307_all_odd_laws`, `erdos307_all_odd_card_mod8`, `erdos307_all_odd_mod16` | `lean/K1/Corollaries.lean`, `lean/K1/Mod16.lean` |
 | C41 | `Erdos307.K1.odd_giugaNumber_card`, `giugaNumber_eq`, `odd_ppn_card` | `lean/K1/Corollaries.lean` |
+| C56 (cardinality bound only) | `Erdos307.MinSize.allOdd_card_ge_1414` | `lean/Erdos307/MinSize/` (`Main.lean`; see `README.md` there). Not in Lean: the product bound 10^2523.9. |
 
 The commit is the one that contains this file (the K1 and antichain sources were added in the first commit of
 version 0.1.0).

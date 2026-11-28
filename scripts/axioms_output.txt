@@ -1,8 +1,9 @@
 == this-repo
-commit: 76b3dab
+commit: 36f8961
 'Erdos307.forcing' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Erdos307.disjoint_of_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Erdos307.no_unbounded_family_coprime307' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307.MinSize.allOdd_card_ge_1414' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Erdos307.K1.recip_sum_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Erdos307.K1.recip_one' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Erdos307.K1.recip_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -36,4 +37,3 @@ commit: a7a4bec
 commit: 3d9b73d
 'AsoTuran.conjecture_4_1' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AsoTuran.conjecture_4_1_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
-bash scripts/axioms.sh  25.93s user 48.86s system 64% cpu 1:55.64 total

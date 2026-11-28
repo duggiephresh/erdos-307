@@ -27,6 +27,7 @@ Versions follow `VERSION`. Every change of a claim's status is listed here with 
 - `CLAIMS.md`: added C56 (REFEREED, computer-assisted): if 2 ∉ P∪Q then |P∪Q| ≥ 1414 and ∏P, ∏Q > 10^2523.9 (Legendre conditions as one GF(2) system over the support, with a re-verified certificate at level 1412).
   Added C57 (REFEREED, exhaustive search): max(P∪Q) ≥ 503. #307 is not decided.
 - New evidence: `min-size/`; new review: `reviews/min-size/`.
+- `lean/Erdos307/MinSize/`: Lean proof of the cardinality bound of C56, `Erdos307.MinSize.allOdd_card_ge_1414` (if 2 ∉ P∪Q then |P∪Q| ≥ 1414); axioms propext, Classical.choice, Quot.sound. C56 status becomes LEAN (cardinality bound); the product bound stays REFEREED.
 
 ## 0.1.0 (2026-11-28)
 

@@ -33,7 +33,7 @@ run() {  # run <label> <project dir> <imports> <theorem>...
 
 run this-repo "$HERE/lean" $'import Erdos307\nimport K1' \
   Erdos307.forcing Erdos307.disjoint_of_solution \
-  Erdos307.no_unbounded_family_coprime307 \
+  Erdos307.no_unbounded_family_coprime307 Erdos307.MinSize.allOdd_card_ge_1414 \
   Erdos307.K1.recip_sum_rule Erdos307.K1.recip_one Erdos307.K1.recip_neg_one \
   Erdos307.K1.card_mod8_general Erdos307.K1.value_card_pos Erdos307.K1.value_card_neg \
   Erdos307.K1.odd_giugaNumber_card Erdos307.K1.odd_ppn_card \
