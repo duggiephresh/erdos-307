@@ -185,16 +185,27 @@ independent referee agent (`number-rings/rings/REVIEW/REVIEW.md`), whose correct
   This helps explain why no small solutions turned up for d = −43, −67, −163 in windows of few primes (fully so for
   −163). It does not explain d = −19.
 - **d = −19 (computer search, exhaustive in its box).** Over O₋₁₉ there is no solution using only primes of norm at most
-  47 (17 prime classes, every signed assignment tested by a meet-in-the-middle search, 64,570,081 signed subsets; the
-  method re-finds the known O₋₁₁ and Z[√−2] solutions). A run to norm 61 (19 classes) was still going when this was
-  written. Files: `number-rings/rings/d19/`. Why d = −19 is empty this far is open.
+  61 (19 prime classes, every signed assignment tested by a meet-in-the-middle search; the final run hashed 581,130,733
+  entries and found 0 hits; the method re-finds the known O₋₁₁ and Z[√−2] solutions). An earlier run to norm 47
+  (17 classes, 64,570,081 signed subsets) was also empty. Files: `number-rings/rings/d19/`. This is a finite search, so
+  it says nothing about larger primes. Why d = −19 is empty this far is open.
+- **A tiny O₋₁₁ solution (computer-verified by hand and by script).** Let θ = (1+√−11)/2, so θ² = θ − 3. Then
+  P = {θ, 1+θ} and Q = {1−θ, 2−θ} is a solution: (1/θ + 1/(1+θ))(1/(1−θ) + 1/(2−θ)) = 1, because
+  (1+2θ)(3−2θ) = 15 and θ(1+θ)(1−θ)(2−θ) = 15. The norms are 3, 5, 3, 5. Q is the complex conjugate of P, so this is a
+  conjugation-stable solution, and that class is inside Bonfioli's framework (his exact descent of conjugation-stable
+  cycles to Z). We did not find this particular solution in his paper. Treat "not listed there" as unchecked beyond a
+  read of his examples.
 
 **Searches in normal form.** When each prime is fixed to a normalised associate (primary primes in Z[i], primes congruent
 to 2 mod 3 in Z[ω]), nothing was found in the ranges in `number-rings/gaussian/REPORT.md` (for example Q-norm at most
 1000 with |Q| ≤ 3). A heuristic count says the expected number in the searched box is below one, so this is not
 evidence of absence. Bonfioli reports the same for his strict normalisation, to much larger norms.
 
-Conjecture (weak): solutions exist over every imaginary quadratic ring of class number one.
+**Where this stands (softened).** We no longer conjecture that every class-number-one ring has a solution. Solutions
+exist for d = −1, −2, −3, −7, −11 (the first three are Bonfioli's, the last two are ours, see above). For d = −19 the
+search is empty to norm 61 and the question is open. For d = −43, −67, −163 it is open too; the mass bound m(d) above
+(7, 8 and 10 primes needed) explains why small windows of primes find nothing, so their absence is no evidence either
+way. Whether a solution exists in each of these four rings is not known to us.
 
 ### 7. Tiling the unit square by 1/p × 1/q rectangles (proved by one agent, plus a main-session re-check of the unit-square case; computer search)
 
