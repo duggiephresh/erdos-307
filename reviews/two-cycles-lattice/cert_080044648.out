@@ -1,0 +1,2 @@
+CERTIFIED V_U >= 10005581/12500000 on part 0/1: 102455 boxes, 38s
+python3 indep_certify2.py 0.80044648  38.05s user 0.25s system 99% cpu 38.486 total

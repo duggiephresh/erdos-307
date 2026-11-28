@@ -1,0 +1,6 @@
+Lemma L: 3641 random instances (249 in the box-principle regime); violations: {'J<=M': 0, 'T>=4': 0, 'delta<=1': 0, 't0found': 0, '|F|<=H': 0, 'H/q<=6X': 0, 'nvalues': 0, 'factor': 0, 'final': 0}
+Lemma L statement exhaustive q<=12 (incl. 4, 9): 189558 cases, 0 violations
+Cor L' (N>q branch, J<=2MN/q): 821 cases, 0 violations
+Lemma R exhaustive: 72800 (d,C,P1,P2) cases; always-bound violations 0; phi-congruence violations 0; max J/(1+P1P2/q+min(P2,g^2+X)) = 0.807
+Lemma M exhaustive: 105 (w,Z,g) cases, 0 violations
+Lemma A: 58452 squarefree b; gcd(b',m') | p1+p2 violations 0; coprimality (a sqfree) violations 0

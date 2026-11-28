@@ -1,0 +1,27 @@
+optimum (Lagrange point): l = 1.1731793210, h = 1.5367651060; exact V_U at this rational point = 0.800446489708
+   terms at the point:
+      E1 triv b                0.4261923059
+      E2 triv a                0.3253587670
+      E3 kfree b               0.0626065209
+      E4 kfree a               0.6889445520
+      E5 latfree b (t-l)/2     0.2443994134
+      E6 latfree b (2t-l)/4    0.6285906899
+      E7 latfree a (t-l)/2     0.5071516595
+      E8 latfree a (2t-l)/4    0.8004464897
+      LP K/K                   0.7836408999
+      LP K/P1                  0.7347584282
+      LP K/P2                  0.7836408999
+      LP P1/K                  0.6942787514
+      LP P1/P1                 0.6942787514
+      LP P1/P2                 0.6942787514
+      LP P2/K                  0.8004464897
+      LP P2/P1                 0.7347584282
+      LP P2/P2                 0.8004464897
+UPPER BOUND (exact rational evaluation): theta_U <= 111167363184963317020865054847104909/138881692423317739585853092829735320 = 0.800446489708
+symmetry V(b,a) = V(a,b): checked exactly at 2000 random rational points
+target 4/5: [('R1 min level <= 3/5 -> trivial >= 5/6', True), ('R2 |lb-la| >= target -> E3/E4 >= target', True), ('R3 min level >= 5/2 -> LP K/K >= 5/6', True), ('R4 t >= 7/2 (other level <= 7/2) -> E6/E8 >= 7/8', True), ('levels > 7/2 excluded by R2+R3: 5/2 + target < 7/2', True)]
+CERTIFY V_U >= 4/5 on the reduced domain: True (788 boxes) ok (0s)
+target 2001/2500: [('R1 min level <= 3/5 -> trivial >= 5/6', True), ('R2 |lb-la| >= target -> E3/E4 >= target', True), ('R3 min level >= 5/2 -> LP K/K >= 5/6', True), ('R4 t >= 7/2 (other level <= 7/2) -> E6/E8 >= 7/8', True), ('levels > 7/2 excluded by R2+R3: 5/2 + target < 7/2', True)]
+CERTIFY V_U >= 2001/2500 on the reduced domain: True (1525 boxes) ok (1s)
+target 10005581/12500000: [('R1 min level <= 3/5 -> trivial >= 5/6', True), ('R2 |lb-la| >= target -> E3/E4 >= target', True), ('R3 min level >= 5/2 -> LP K/K >= 5/6', True), ('R4 t >= 7/2 (other level <= 7/2) -> E6/E8 >= 7/8', True), ('levels > 7/2 excluded by R2+R3: 5/2 + target < 7/2', True)]
+CERTIFY V_U >= 10005581/12500000 on the reduced domain: True (84063 boxes) ok (52s)
