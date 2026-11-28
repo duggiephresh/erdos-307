@@ -1,6 +1,7 @@
-# K1: the reciprocity sum rule as a reusable tool, with corollaries (2026-11-28)
-Saved by Fable2 from the agent's hand-back. Lean rebuilt by Fable2: Build completed successfully; all 16 checked
-theorems on propext / Classical.choice / Quot.sound; no sorry, no native_decide.
+# The reciprocity sum rule as a reusable tool, with corollaries (2026-11-28)
+
+Status: LEAN for the theorems marked Lean (build completes; all 16 checked theorems depend only on propext /
+Classical.choice / Quot.sound; no sorry, no native_decide); the items marked paper or numerics are not Lean.
 
 Notation: S a finite set of odd positive integers, N = ΠS, T = ΣS, m = |S|, a = #{x ≡ 3 mod 4},
 b = #{x ≡ 3, 5 mod 8}, s = (−1)^a.
@@ -23,13 +24,13 @@ b = #{x ≡ 3, 5 mod 8}, s = (−1)^a.
   (−1)^{a′(a′−1)/2} = (−1)^{b′}; M(Q) ≡ M(P′)(1 + 2T(P′)) (mod 16); |P′| ≡ a′ (mod 2);
   T(Q) ≡ 2s′ + 8(b′ + b_Q) (mod 16); Σ_{P′} x ≡ −a′ (mod 4); cnt1(U′) ≡ 2 (mod 4).
 
-## New versus already in the repo
-Already there: R12 (`lean/Erdos307/R12Reciprocity.lean`): the pair product and the ε = ±1 rules, the mod 4 Giuga /
-Znám laws, the all-odd Erdős law on the union, the c-law (T6 (2), (7)). R17: T6 (1), (3), (5), (6) under
-`Odd P.card` only. J4: mod 8 for ε = +1 and Znám.
+## Relation to earlier results
+Earlier formalisations (`R12Reciprocity.lean` in unit-fraction-solutions) already contain: the pair product and the
+ε = ±1 rules, the mod 4 Giuga / Znám laws, the all-odd Erdős law on the union, and the c-law (T6 (2), (7)); T6 (1),
+(3), (5), (6) were known under the hypothesis `Odd P.card` only; the mod 8 law was known for ε = +1 and Znám.
 New here: T1 for arbitrary residues; T2; T3 for ε = −1 and general v; T4 in number language; T5 (ii), (iii) (per-side
 laws mod 8 and 16); T6 for even |P| and the compact form Σ_{P′} ≡ −a′ (mod 4).
-Literature novelty of T4 not checked.
+Literature novelty of T4 was not checked.
 
 ## One-liners (no Lean)
 Znám with any right-hand side v: odd ⇒ m ≡ v − 1 (mod 8), a ≡ 0, 3. Brenton–Joo Π_{j≠i} ≡ 1 systems: m ≡ v + 1,

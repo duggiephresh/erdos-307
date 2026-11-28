@@ -40,7 +40,7 @@ check tiny-d11 "$EXP/tiny_d11.out" "$TMP/a"                                # cap
 "$PY" -I "$ROOT/reproduce/rings/mass_table.py" > "$TMP/a" 2>&1
 check mass-table "$EXP/mass_table.out" "$TMP/a"                            # captured; table = docs/CONJECTURES.md s4
 
-# C20: new Z[sqrt-2] orbit (and the known one) from the K3 search output
+# C20: new Z[sqrt-2] orbit (and the known one) from the number-rings/k3-o19 search output
 (cd "$ROOT/number-rings/k3-o19" && "$PY" -I verify_hits.py 0 2 f_m2_B100_s2-5.txt) > "$TMP/a" 2>&1
 check k3-orbits "$EXP/k3_orbits.out" "$TMP/a"                              # captured
 
@@ -75,7 +75,7 @@ check derivative-S-1e8 "$TMP/e" "$TMP/a"                                   # ori
 grep -E '^X=1e\+0[5-8] ' "$ROOT/reviews/derivative-density-extension/ref_run_1e9.txt" > "$TMP/e"
 check derivative-S-1e8-referee "$TMP/e" "$TMP/a"                           # orig
 
-# C38-C41: numeric checks of the K1 laws on the known odd examples and random cases (needs UFS data files)
+# C38-C41: numeric checks of the reciprocity laws on the known odd examples and random cases (needs UFS data files)
 UFSDIR="${UFS:-$ROOT/../unit-fraction-solutions}"
 if [ -f "$UFSDIR/odd-giuga/odd_giuga_sequence.txt" ]; then
   UFS="$UFSDIR" "$PY" -I "$ROOT/reciprocity/check.py" > "$TMP/a" 2>&1

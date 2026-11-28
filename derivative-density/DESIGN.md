@@ -75,7 +75,7 @@ B ≥ H^{C} with C large. This one fact is the uniformity failure in every row b
 | **2+1** | **hyperbola** (Δ₀p₁ − B₀M₀)(Δ₀p₂ − B₀M₀) = K, K = (B₀M₀)² + Δ₀N₀² [PROVED, `check_2plus1.py`] | 2 / 2 / H² | divisor bound τ(K); **Lenstra 1984**: if Δ₀ > K^{1/3}, at most 11 divisors of K lie in a fixed class mod Δ₀; **Coppersmith–Howgrave-Graham–Nagaraj 2008**: O_ε(1) once Δ₀ > K^{1/4+ε} | gives **uniform O(1) upper bounds** when δ₀ ≳ (M₀N₀)^{−1/2+ε}; existence = one divisor in one class, probability ≈ τ(K)/Δ₀ |
 | 2+2 | u = p₁p₂, s = p₁+p₂, v, t: A₀u + M₀s = N₀v, B₀v + N₀t = M₀u, so (u,s) lies in a rank-2 lattice of index ≈ N₀², plus s² − 4u = □ and t² − 4v = □. Equivalently β² = D(p₁,p₂) with D a binary quartic: a double cover of the plane branched along a quartic (del Pezzo of degree 2), points with prime coordinates | 2 / 4 / H | Birch for R = 2 quadrics needs n − dim V* > R(R+1)(d−1)2^{d−1} = 12, and we have 4; quadrics in primes need ≥ 9–10 variables (J. Liu 2011; L. Zhao 2016); Heath-Brown's δ-method (1996) and Browning–Heath-Brown (2017) are uniform only up to factors ‖F‖^{A} | finitely many points per base (Bonfioli prop:levelfinite), so no asymptotic exists to prove; B ≤ H^{1+o(1)} |
 | r+s, r+s ≥ 5 fixed | multilinear, degree ≤ r + s − 2 | low / r+s / H | the same | the same; finite per base |
-| all free (k + l ≈ 59+) | F = e_k e_l − e_{k−1} e_{l−1}, degree n = k + l | n / n / 1 | Birch, Cook–Magyar 2014 | degree = number of variables; the singular integral vanishes in expanding boxes (BRIEF7 §3) |
+| all free (k + l ≈ 59+) | F = e_k e_l − e_{k−1} e_{l−1}, degree n = k + l | n / n / 1 | Birch, Cook–Magyar 2014 | degree = number of variables; the singular integral vanishes in expanding boxes (`../sieve-barrier/NOTE.md` §3) |
 | linear sub-systems | after fixing one prime per side, everything is linear | — | Green–Tao 2010 / GTZ 2012 count linear systems of finite complexity with d > t | here t = d (the solution set is a point); there is no family to count |
 
 **Long-axis principle [PROVED, from the table and §1.2].**
@@ -91,7 +91,7 @@ B ≥ H^{C} with C large. This one fact is the uniformity failure in every row b
 
 ## 3. Averaging over the fixed part (question 3)
 
-**Antigravity's "not dense" verdict holds, and here is the rigorous form [PROVED].**
+**The family of useful bases is not dense; here is the rigorous form [PROVED].**
 - The coefficient vectors (M₀, A₀, N₀, B₀) with M₀N₀ ≤ H satisfy A₀ = M₀′ and B₀ = N₀′. That makes the family the
   graph of a function: ≍ H log H members in a box of volume ≍ H² log H (A₀ ≤ M₀ log log M₀).
 - So the family has **density H^{−1+o(1)} and codimension 2** in coefficient space.
@@ -99,7 +99,7 @@ B ≥ H^{C} with C large. This one fact is the uniformity failure in every row b
 - Skorobogatov–Sofos (Invent. Math. 2023) and Browning–Sofos–Teräväinen (arXiv:2212.10373) average over **full
   coefficient boxes** using large-sieve or dispersion over the coefficients. They also need a long evaluation
   variable t ≤ X with integrality automatic.
-- Here each base is evaluated at finitely many points (BRIEF7 §2), and integrality is the rare event.
+- Here each base is evaluated at finitely many points (`../sieve-barrier/NOTE.md` §2), and integrality is the rare event.
 - Either defect alone already blocks them.
 
 **Averagings that ARE dense.**
@@ -120,7 +120,7 @@ B ≥ H^{C} with C large. This one fact is the uniformity failure in every row b
 
 **Asymmetry (the honest core).** Union-bound control of exact events (tails, upper bounds) is reachable. A *lower*
 bound for one exact event per instance is not reachable by averaging, unless the family has more members than the
-modulus. Here it never does: Σ 1/Δ ≈ 2.7·10⁻⁸⁹·ln Y (V3).
+modulus. Here it never does: Σ 1/Δ ≈ 2.7·10⁻⁸⁹·ln Y (`../heuristic-constant/REPORT.md`).
 
 ---
 
@@ -191,7 +191,7 @@ Westrick, Kovič, Haukkanen–Merikoski–Tossavainen) before any claim of novel
     Truncate at T = A log log X: the small part is equidistributed mod e^T by Siegel–Walfisz, and the large part is
     ≪ 1/T in mean by Brun–Titchmarsh.
   - Positivity: the Erdős–Wintner law of σ(m) has support [0, ∞).
-  - This is the frame analogue of the LLT, at precision η fixed. analytic_llt reaches e^{−0.08N^{1/3}}, but
+  - This is the frame analogue of the LLT, at precision η fixed. analytic/llt reaches e^{−0.08N^{1/3}}, but
     without the exact frame-1 condition.
 - **Theorem 3 (uniform 2+1 bound) [PROVED, given Lenstra / CHN].** For a base with
   δ₀ ≥ (M₀N₀)^{−1/2+ε}·C(σ(Q₀)), the number of completions P₀∪{p₁,p₂}, Q₀∪{q} is O_ε(1), uniformly in the base.
@@ -214,7 +214,7 @@ Westrick, Kovič, Haukkanen–Merikoski–Tossavainen) before any claim of novel
   2. **Family vs modulus.** The dense family (m, w) has size ≈ the modulus Δ, so level of distribution 1 is needed,
      and it is needed for the *derivative graph*, which is a thin set.
   3. **Scale.** Even a perfect T1 asymptotic N(X) ~ c·ln-type main term would have c ≈ 10⁻⁸⁹. Positivity means an
-     error term below that main term at X ≈ 10^(10^88). This is the same wall as BRIEF7 §5, now located inside a
+     error term below that main term at X ≈ 10^(10^88). This is the same wall as `../sieve-barrier/NOTE.md` §5, now located inside a
      count with every other factor proved.
 - So T1 as specified ("detect events at probability 1/Δ") would need a level-1 equidistribution theorem for
   (m′ mod d) along the derivative graph. Nothing in the current literature points that way. The closest analogues
@@ -223,7 +223,7 @@ Westrick, Kovič, Haukkanen–Merikoski–Tossavainen) before any claim of novel
 ---
 
 ## 7. Prior work (cite precisely; items marked † not re-read in full here)
-- Bonfioli, refs/bonfioli/paper_erdos307.tex:
+- Bonfioli, `paper_erdos307.tex` (github.com/ElVec1o/erdos307):
   - thm:structure (l.241); thm:frame + `frame_solve` (l.2730); prop:levelfinite (l.539); prop:nofamily (l.2980);
   - "N(r) ≤ 1: the analytic method is starved" (l.2253ff);
   - hypothesis (H), a Hardy–Littlewood type assertion for a non-polynomial family (l.2972);
@@ -231,8 +231,8 @@ Westrick, Kovič, Haukkanen–Merikoski–Tossavainen) before any claim of novel
   - He states that the circle method has no main term and that Bateman–Horn is inapplicable.
   - He does **not** state the canonical (m, w) count, the line form (L), Theorem 1, or the 2+1 hyperbola with
     Lenstra.
-- Repo: sprint/fable2-wall/BRIEF7_shape_sieve.md (§1–§3, τ(K) for one free prime); pipeline/analytic_llt,
-  analytic_bohr (dial, atom floor); sprint/antigravity/search4/bh_on_average.md.
+- In this repository: `../sieve-barrier/NOTE.md` (§1–§3, τ(K) for one free prime); `../analytic/llt/PROOF.md` and
+  `../analytic/bohr/PROOF.md` (atom floor).
 - Ufnarovski & Åhlander, "How to differentiate a number", J. Integer Seq. 6 (2003), Art. 03.3.4 (Conjecture 4 =
   #307).
 - H. W. Lenstra Jr., "Divisors in residue classes", Math. Comp. 42 (1984), 331–340.

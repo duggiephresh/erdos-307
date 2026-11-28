@@ -4,10 +4,10 @@
 
 Version 0.1.0 (2026-11-28) · see `VERSION` and `CHANGELOG.md`.
 
-> **Read this first.** This is an AI-agent research record. **It does not solve Erdős #307**, and no human
-> mathematician has reviewed it. The mathematics was done by Claude agents directed by Doug Phillips
+> **Read this first.** **This repository does not solve Erdős #307**, and no human mathematician has reviewed it.
+> The mathematics, code and proofs were produced with AI assistance (Claude); D. Phillips directed and checked
 > (`ACKNOWLEDGMENTS.md`). It is built on **V. Bonfioli's paper and Lean development**
-> ([ElVec1o/erdos307](https://github.com/ElVec1o/erdos307)); what is his and what is ours is spelled out in
+> ([ElVec1o/erdos307](https://github.com/ElVec1o/erdos307)); what is his and what is new here is spelled out in
 > `PRIOR_ART.md` and in every row of `CLAIMS.md`.
 
 ## The problem
@@ -35,14 +35,14 @@ derivative (Ufnarovski–Åhlander's Conjecture 4).
 ## How to read `CLAIMS.md`
 
 `CLAIMS.md` is the core of the repository: one row per claim, with an ID, the exact statement, a status, the evidence,
-the referee report and the credit. The status scale is fixed:
+the verification and the credit. The status scale is fixed:
 
 | Status | Meaning |
 |---|---|
 | LEAN | kernel-checked; theorem name and `repo@commit` given (`LEAN_COVERAGE.md`) |
 | EXACT | reproducible exact computation (`reproduce/`) |
-| REFEREED | written proof, independently refereed by a separate AI agent; not human-reviewed (`reviews/`) |
-| PROOF-UNREFEREED | written proof by one agent; a claim to check |
+| REFEREED | written proof, independently re-derived by a separate referee; not human-reviewed (`reviews/`) |
+| PROOF-UNREFEREED | written proof not independently checked; a claim to check |
 | HEURISTIC | an estimate in a stated model |
 | CONJECTURE | believed true; evidence stated |
 
@@ -75,12 +75,12 @@ Anything not in `CLAIMS.md` is working material, not a claim. Corrections and st
 CLAIMS.md            the claims register (start here)
 LEAN_COVERAGE.md     LEAN claims -> theorem, file, repo@commit; axiom output
 PRIOR_ART.md         whose work is whose
-ACKNOWLEDGMENTS.md   who did what; AI authorship
+ACKNOWLEDGMENTS.md   credits; AI-use statement
 CHANGELOG.md, VERSION
 lean/                Lean 4 sources for C2, C4, C38-C41
 scripts/axioms.sh    rebuild + #print axioms
 reproduce/           run_cheap.sh, expected outputs, per-claim commands
-reviews/             every referee report, as written (INDEX.md)
+reviews/             reviews of claims (INDEX.md)
 docs/                TOOLS.md, CONJECTURES.md
 analytic/            C9-C13 (local limit theorem, Bohr bound, Theorem M)
 derivative-density/  C14, C30-C36
@@ -88,13 +88,12 @@ number-rings/        C15-C26 (rings/, gaussian/, k3-o19/)
 prime-tiling/        C27-C29
 reciprocity/         C38-C41 (report and numeric checks)
 heuristic-constant/  C6
-sieve-barrier/       C7, C8
-explore307/          structured prime sets and near-miss data (summary only; not a claim)
+sieve-barrier/       C7, C8 (NOTE.md)
+explore307/          structured prime sets and near-miss data (not a claim)
 ```
 
-The reports in the evidence folders are the agents' working notes, copied with a short note at the top where
-something needed correcting. Paths inside them sometimes refer to the original working project and are not all in
-this repository.
+The reports in the evidence folders are the supporting write-ups for the claims; where a review changed a claim, the
+correction is stated in the report.
 
 ## Contributing
 

@@ -1,4 +1,4 @@
-# Referee report: T1 Theorem 1 (squarefree values of the arithmetic derivative)
+# Review of claims C30, C31: Theorem 1 (squarefree values of the arithmetic derivative)
 
 Date 2026-11-28. Scope: DESIGN.md §5 Theorem 1 and its corollary only. The θ > 1/3 extension and Theorems 2–3 were not refereed.
 Files: `referee_check.py` (an independent direct enumeration, m > 1 only), `run_1e8.txt`, `run_1e9.txt`.

@@ -1,4 +1,4 @@
-# Tiling by 1/p x 1/q rectangles (Doug, 2026-11-27)
+# Tiling by 1/p x 1/q rectangles (2026-11-27)
 
 ## Step 0: variants, and what is settled
 - T1: distinct unordered sizes {p,q}, p != q.  T2: also p = q, each size once.  T3: sizes may repeat.  T4: target is any rectangle of area 1.
@@ -31,8 +31,8 @@ So no tile set with area 1 exists with all primes <= 41 (T1). Since no area solu
 
 ## Step 1: prior art
 - Meir-Moser (1/n x 1/(n+1) into unit square): open for the full sequence. Paulhus (algorithm; some lemmas fixed by Grzegorek-Januszewski), Tao 2022/2023 (squares n^-t, 1/2<t<1, late tails pack exactly), Januszewski-Zielonka (1/2<t<=2/3), Zhu-Joos (first 1.35e11 rectangles), Kislovskiy-Lerner-Senkevich (Slack-Pack, 2412.17151), 2609.28791 (late tails of 1/n x 1/(n+1)). All use consecutive/harmonic sizes with slack; none concerns primes.
-- erdosproblems.com/307 (search result): P, Q must be disjoint, sum over P u Q of 1/p >= 2 so >= 60 primes. No tiling formulation found in any source. Our tiling variant is not stated anywhere I could find (web search, SPRINT.md and LEDGER.md grep: LEDGER l.159 says "few-rectangle variants are unstated problems").
-- Area identity: Barbeau (1977), A. W. Johnson (48 terms) via MathOverflow 320838 (relayed by coordinator, not independently checked beyond the sum).
+- erdosproblems.com/307 (search result): P, Q must be disjoint, sum over P u Q of 1/p >= 2 so >= 60 primes. No tiling formulation found in any source. The tiling variant was not found stated anywhere (web search).
+- Area identity: Barbeau (1977), A. W. Johnson (48 terms) via MathOverflow 320838 (second-hand; not independently checked beyond the sum).
 
 ## Step 3: interpretation
 Grid (#307) = complete bipartite orientation: all P-sides horizontal, all Q-sides vertical, edge set = P x Q, target (Sum_P)(Sum_Q). The lemma says any area-1 tiling with large primes is a *bipartite* structure: large primes split into H-primes and V-primes and every tile joins an H-prime to a V-prime. So the free-tiling question = "bipartite graph G between H and V primes (not nec. complete) with Sum_{edges} 1/(pq) = 1" plus a geometric realisation. Free tilings have more freedom (incomplete bipartite graphs) at the area level, but the p-adic conditions per prime are the same as #307's. Guillotine tilings: not analysed computationally; every guillotine tiling of an a x b rectangle splits into two sub-rectangles of areas that must themselves be sums of 1/(pq), so the a-side is a sum of widths along each cut: a natural intermediate, worth a recursive search over Sum-of-reciprocal-width rectangles once an area solution with bipartite structure is found.

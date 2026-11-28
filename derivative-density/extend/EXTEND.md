@@ -69,8 +69,8 @@ with an ineffective O-constant.
    Σ_{m≤M} σ(m)^{1/2} ≪ M. This is a power saving **iff θ > 1/3**. ∎(sketch)
 
 *What is not written out:* the hyperbola-boundary bookkeeping (Vaaler expansion in e with the smooth phase hY/(qd²)
-removed by partial summation), and the prime-power complete sums. Both are in the cited proofs; I did not re-derive
-the prime-power case line by line. Hand-checked: the exponent arithmetic, the coprimality, the reduction to the
+removed by partial summation), and the prime-power complete sums. Both are in the cited proofs; the prime-power case was not
+re-derived line by line. Hand-checked: the exponent arithmetic, the coprimality, the reduction to the
 unsigned count, and the trivial ranges.
 
 ### 1.3 Theorem A′ (θ > 11/36, restricted family) [PROVED mod Nunes]
@@ -202,8 +202,7 @@ P(4|n′) = 0.16666 (1/6).
   This gives θ₀ = 1/3 (Prachar–Hooley) and 11/36 on μ²(m′) = 1 (Nunes), and an exact conditional route to the full
   asymptotic.
 - Lower density 0.2236 (fully proved) / 0.2968 (mod Halász), up from 0.1576.
-- Method novelty: none. Everything is Mirsky / Prachar–Hooley / Nunes / Halász bookkeeping. Present it as "we could
-  not find this in the literature".
+- Method novelty: none. Everything is Mirsky / Prachar–Hooley / Nunes / Halász bookkeeping. It was not found in the literature.
 
 ## 6. Not reached / caveats
 - MathSciNet and zbMATH are not reachable. The papers by Reuss and by Dietmann–Marmon on squarefree values at primes

@@ -1,4 +1,4 @@
-"""Numerical sanity probe for Theorem M (K2). Not part of any proof.
+"""Numerical sanity probe for Theorem M. Not part of any proof.
 
 For Y in {200, 1000} and h = 1..Tmax computes S(h) = sum_{Y<p<=2Y} ||h/p||^2 and reports:
   - empirical tail counts #{h<=T : S(h) < kappa*N} at several T and kappa,

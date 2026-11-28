@@ -1,6 +1,6 @@
 # The short-range Bohr bound behind the 1/p local limit theorem: no improvement past N^{1/3}, and why
 
-2026-11-28. Written by a subagent. Every inequality was checked by hand. `minS_probe.py` is a numeric sanity
+2026-11-28. Every inequality was checked by hand. `minS_probe.py` is a numeric sanity
 probe and is not part of any argument.
 
 **Verdict: NO IMPROVEMENT (unconditional), plus one conditional improvement and a barrier analysis.**
@@ -19,7 +19,7 @@ probe and is not part of any argument.
   shows it is sharp up to the constant.
 
 ## 0. Notation
-These follow `../analytic_llt/PROOF.md`.
+These follow `../llt/PROOF.md`.
 - 𝒫 = primes in (Y, 2Y], N = #𝒫 ~ Y/log Y.
 - φ(ν) = ∏_{p∈𝒫} cos(πν/p).
 - S(ν) := Σ_{p∈𝒫} ‖ν/p‖².
@@ -29,14 +29,14 @@ These follow `../analytic_llt/PROOF.md`.
   S(ν) ≥ Y/(4096 L² log Y) for every L ≤ Y/24 (the proof of Step 5 uses only 3L ≤ Y/8).
 - The exponent 1/3 comes from the requirement N/L² ≳ L.
 
-## 1. Literature (task 1)
+## 1. Literature
 Searched: "local limit theorem sum of reciprocals of primes", "signed harmonic sums small values",
 "anticoncentration random harmonic series", "prime factors in (y,2y] of products of consecutive integers",
-and Bohr/Littlewood–Offord terms. I also grepped `refs/bonfioli/paper_erdos307.tex` for local limit / small
+and Bohr/Littlewood–Offord terms. Bonfioli's `paper_erdos307.tex` was also searched for local limit / small
 ball / anticoncentration / Littlewood / Bohr / Halász. Its only hits are Hardy–Littlewood and Halász–Delange,
 which are unrelated.
 - Bettin–Molteni–Sanna (C. R. Math. 2018, arXiv:1806.05402): exp(−C log²N). Their numerics suggest the truth
-  is exp(−N/2 + o(N)). The second claim comes from a search snippet; I did not read the text.
+  is exp(−N/2 + o(N)). The second claim comes from a search snippet; The text was not read.
 - Gambini–Tonon–Zaccagnini (arXiv:1911.11969), with the Benatar–Nishry addendum: exp(−N^{1/3−ε}).
 - Klurman–Munsch–Sun (arXiv:2605.04694 v1, 6 May 2026; only version listed). The abstract states
   exp(−c₀N^{1/3}/(log N)^{1/3}). Their small-ball lemma is the same divisor mechanism.
@@ -122,7 +122,7 @@ using N ≤ Y. ∎
 Consequence: averaging over ν can never remove the need to control S on *each* bad integer frequency.
 J₃ ≥ Σ_{bad h} e^{−11.1S(h)−1}. Measure-theoretic tools only help in counting the bad h.
 
-**4.1 Truncated-support averages (the Egyptian-fraction link, task B(ii)).**
+**4.1 Truncated-support averages (the Egyptian-fraction link).**
 - For a nonzero k with p ∤ k_p for some p in its support, ‖Σ k_p/p‖ ≥ 1/∏_{p∈supp k} p ≥ (2Y)^{−|supp k|}.
   This is a true but weak "Egyptian-fraction" separation, and it is equidistributing only for frequencies of
   support s ≤ L/log 2Y.
@@ -147,14 +147,14 @@ B_T = {h ∈ ℤ ∩ [Y/2, T] : S(h) < (12/π²)L}. Assume
   (H_count)  #B_T ≤ exp(Y/(3400·L²·log Y)).
 
 Then sup-free Step 5 gives ∫_{Y/2}^{T}|φ| ≤ T^{−2} + exp(−Y/(3300 L² log Y) + o(1)). This is ≤ Y^{−2}
-whenever L² ≤ Y/(6600 log²Y). So Theorem A of `analytic_llt` holds down to
+whenever L² ≤ Y/(6600 log²Y). So Theorem A of `analytic/llt/PROOF.md` holds down to
 δ₀ = 2N·exp(−(Y/(6600 log²Y))^{1/2}) = exp(−c(N/log Y)^{1/2}), with the same 14/N error after the constant
 bookkeeping of its Step 6.
 
 *Proof.* For ν = h + θ with |θ| ≤ 1/2, we have ‖ν/p‖² ≥ ½‖h/p‖² − 1/(4p²). So S(ν) ≥ S(h)/2 − N/(16Y²).
 - For h ∉ B_T: |φ(ν)| ≤ exp(−(π²/4)S(h) + o(1)) ≤ e^{−3L+o(1)}. Summing over ≤ T unit intervals gives
   T^{−2+o(1)}.
-- For h ∈ B_T, use Lemma 2 of `analytic_llt` at ν: S(ν) ≥ Y/(4096L² log Y). So
+- For h ∈ B_T, use Lemma 2 of `analytic/llt/PROOF.md` at ν: S(ν) ≥ Y/(4096L² log Y). So
   |φ| ≤ exp(−(π²/2)·Y/(4096 L² log Y)) ≤ exp(−Y/(830 L² log Y)). Multiplying by #B_T gives at most
   exp(−(1/830 − 1/3400)·Y/(L² log Y)) ≤ exp(−Y/(1100 L² log Y)), which is stronger than the stated
   1/3300. ∎
@@ -163,10 +163,10 @@ Status of (H_count): heuristically B_T = ∅ for L ≤ cN. It is *not* implied b
 sieve gives it only when tL ≲ 1, where B_T is already empty, and the large sieve gives only tT/N. So
 (H_count) is the precise averaged form of the barrier.
 
-**4.3 Corollary for #307 if (H_count) held.** Corollary B of `analytic_llt` would hold with
+**4.3 Corollary for #307 if (H_count) held.** Corollary B of `analytic/llt/PROOF.md` would hold with
 δ₀ = exp(−c(N/log Y)^{1/2}). In log-depth that is still a factor ≈ Y^{1/2}(log Y)^{3/2} short of the exact
 scale e^{−Y/4}. Under the §5 conjecture, δ₀ = e^{−c′N} would still sit above the atom floor 2^{−N} and far
-above e^{−Y/4}. So §5 of `analytic_llt` is unchanged: #307 exactness is an integrality event, not a density
+above e^{−Y/4}. So §5 of `analytic/llt/PROOF.md` is unchanged: #307 exactness is an integrality event, not a density
 event.
 
 ## 5. Conjecture (the true scale)

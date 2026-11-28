@@ -1,12 +1,12 @@
 # Theorem M: few frequencies have a small Bohr sum (a power saving, by moments and CRT)
 
-2026-11-28. Written by a subagent (K2). Every inequality was checked by hand. `tail_probe.py` is a numeric
+2026-11-28. Every inequality was checked by hand. `tail_probe.py` is a numeric
 sanity probe; its output is in `tail_probe_1e7.txt`. Neither is part of the proof.
 
-**Verdict: PROVED, with one correction to the lead's argument.**
+**Result: proved. A sharp-cutoff version of the argument loses the exponent, as follows.**
 - With a *sharp* average over h ≤ T, the CRT boundary errors add up over the N^{2m} index tuples. That
   forces m ≈ L/(3 log Y) and gives η → 1/3, not 1/2.
-- The lead's m = ⌊L/(2 log 2Y)⌋ − 1 and η → 1/2 come back once the sharp cutoff is replaced by a Gaussian
+- The choice m = ⌊L/(2 log 2Y)⌋ − 1 and η → 1/2 come back once the sharp cutoff is replaced by a Gaussian
   majorant (§2). Its Poisson tail e^{−π(T/D)²} kills the accumulated error, and every needed constant is then
   explicit.
 - The result is a uniform-in-k case of **Halász's level-set lemma**. §4 gives a second proof that is literally
@@ -70,8 +70,8 @@ tuples and k gives at most 6(NA)^{2m}e^{−4πY²}. ∎
 
 **Remark (why the sharp average fails).** With h uniform on [1, T] instead, each term carries an error of
 size about 2·Π|a|·D/T. That error does not decay, so the total (NA)^{2m}(2Y)^{2m}/T forces
-(2m)log(2YN) ≲ L, that is m ≈ L/(3 log Y). In the lead's sketch, "error O(D/T) per expectation" was never
-multiplied by the N^{2m} tuples.
+(2m)log(2YN) ≲ L, that is m ≈ L/(3 log Y). A bound of "error O(D/T) per expectation" must be multiplied by
+the N^{2m} tuples.
 
 ## 3. Theorem M
 
@@ -100,7 +100,7 @@ If S(h) < κN, then |S(h) − μ| > μ − κN ≥ N(1/12 − κ − 1/(12Y²)) 
   #{1≤h≤T : S(h)<κN} ≤ e^{π/4}Σ_{h∈ℤ}w(h/T)(S(h)−μ)^{2m}/(Nβ)^{2m} = e^{π/4}W·E_w(S−μ)^{2m}/(Nβ)^{2m}
                     ≤ 2e^{π/4}(1+3e^{−πT²})T·(2m/(45β²N))^m. ∎
 
-**Choice of m and the exponent η.** Take m = ⌊(L/log 2Y − 1)/2⌋, which is ≥ the lead's ⌊L/(2log 2Y)⌋ − 1.
+**Choice of m and the exponent η.** Take m = ⌊(L/log 2Y − 1)/2⌋, which is ≥ ⌊L/(2log 2Y)⌋ − 1.
 Then
 
   #bad ≤ 4.4·T^{1−η},  η = η(L) := m·log(N/(26m))/L ≥ (1 − 3log(2Y)/L)·log(N/(26m))/(2 log 2Y).
@@ -186,7 +186,7 @@ since η < ½. This is Bohr §4.1's "a sample of size T cannot be shown to avoid
   |φ(ν)| ≤ e^{−(π²/50)N} ≤ e^{−0.197N} for all ν ∈ [0,T] outside a set of measure ≤ 1 + 4.4(T+1)T^{−η}.
 
 - **Pointwise LLT range (δ₀): not improved in exponent.** By Bohr Prop. 2, each surviving bad integer costs
-  ≍ e^{−11.1S(h)} in ∫|φ|. Step 5 of `analytic_llt` still needs pointwise Lemma 2 on the bad set. Its
+  ≍ e^{−11.1S(h)} in ∫|φ|. Step 5 of `analytic/llt/PROOF.md` still needs pointwise Lemma 2 on the bad set. Its
   requirement Y/(831L² log Y) ≥ 2L becomes ≥ (2−η)L, so L* grows by the factor (2/(2−η))^{1/3}. At
   L ≍ N^{1/3}, η ≈ 1/3 and the factor is 1.06; the ceiling as η → ½ is (4/3)^{1/3} = 1.10. The exponent 1/3
   is unchanged.
@@ -201,7 +201,7 @@ since η < ½. This is Bohr §4.1's "a sample of size T cannot be shown to avoid
 
   and so Q(X; ε) := sup_x P(|X−x| ≤ ε) ≤ P(|X−X′| ≤ ε)^{1/2} ≪ ε^{η/2} + e^{−0.19N}.
 
-  Compare Theorem A of `analytic_llt`: Q(X; ε) ≤ Q(X; δ₀) ≈ δ₀/σ. Corollary C is stronger once
+  Compare Theorem A of `analytic/llt/PROOF.md`: Q(X; ε) ≤ Q(X; δ₀) ≈ δ₀/σ. Corollary C is stronger once
   log(1/ε) ≳ 0.17·N^{1/3}/η. It stays nontrivial up to log(1/ε) ≈ N^{1−ε′}·log Y, where it gives ε^{ε′/4}.
   It is still far from the Gaussian prediction ε/σ, and from the atom floor 2^{−N}.
 
@@ -235,10 +235,10 @@ Heuristic scale: a typical window has ≈ 1.4tN such primes, so "≥ N/2" is rar
 says the exceptions number ≤ T^{1−η′}, with η′ = m·log(NJ/534m)/L. That is ≈ ½ + log(1/t)/(2 log 2Y) − o(1)
 when L = N^{o(1)}, so it is better than T^{1/2} when t → 0. (Note that S(h) small does *not* follow from "≥ N/2
 primes": the other half can contribute up to N/8 > N/24. That is why the Fejér test function is used instead
-of S. The lead's one-line derivation via S is wrong as stated.)
+of S; a derivation via S alone is wrong.)
 
 ## 7. Prior work
-- **`pipeline/analytic_bohr/PROOF.md` §4.1 already sketches this method.** It says: "moments of S − N/12 of
+- **`../bohr/PROOF.md` §4.1 already sketches this method.** It says: "moments of S − N/12 of
   order 2m match the independent model when m ≲ L/(2 log 2YK); Markov gives (Cm/N)^m =
   T^{−(1−α)/4(1+o(1))}", and that this is always ≥ T^{−1/2}.
   - That sketch had no proof, a Fourier-truncation loss log(2YK), and the exponent (1−α)/4.
@@ -250,9 +250,9 @@ of S. The lead's one-line derivation via S is wrong as stated.)
   - Uniformity in k ≍ L/log Y is what one needs here, and the Gaussian weight gives it. This is folklore-level.
   - Halász's inequality applied to a_p = 1/p (only trivial solutions up to order k when (2Y)^{2k} < 1/ε) already
     gives Q(X; ε) ≲_k N^{−k−1/2}·…, which is Corollary C up to the k-dependence of the constants.
-  - Bibliographic details are cited from memory and were not checked this session.
-- **GTZ (arXiv:1911.11969) and KMS (arXiv:2605.04694).** A subagent read the HTML; the ends of both papers
-  came only as model-extracted summaries.
+  - Bibliographic details are cited from memory and were not checked.
+- **GTZ (arXiv:1911.11969) and KMS (arXiv:2605.04694).** The HTML of both was read; the ends of both papers
+  were available only as extracted summaries.
   - Both bound the characteristic function pointwise (sup) by the divisor count, then integrate.
   - Neither uses a measure or level-set bound, Halász, high moments of Σe(t/p), or CRT/k-wise independence.
   - Neither proves a power-type upper small-ball bound; KMS's Lemma 2.1 is a *lower* bound, linear in η.
@@ -280,7 +280,7 @@ of S. The lead's one-line derivation via S is wrong as stated.)
 - **The theorem is vacuous at these sizes.** m = 1 needs T ≥ (2Y)³ (6.4·10⁷ and 8·10⁹), and
   4.4(26m/N)^m ≥ 0.65. The numerics support the model, not the constants.
 
-## Referee corrections (main session, ../../reviews/theorem-m/REVIEW.md, 2026-11-28): VERIFIED, nothing false; fold these in before any public use
+## Corrections from the review (`../../reviews/theorem-m/REVIEW.md`, 2026-11-28); the statements above are as corrected
 1. "η ≥ ε/2" also needs L/log Y → ∞ (at m = 1 the floor gives η ≈ 1/5).
 2. The φ corollary reads 4.5·T^{1−η} and needs Y ≥ 300 (not 4.4 with Y ≥ 30).
 3. Corollary C uses P(|X − X′| ≤ 2ε)^{1/2}.

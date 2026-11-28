@@ -1,7 +1,7 @@
-# Referee report on K2 (Theorem M and corollaries)
+# Review of claim C12 (Theorem M and corollaries)
 
-2026-11-28. This is an independent, skeptical referee pass over K2/PROOF.md and K2/REPORT.md.
-I re-derived every step by hand. The numeric checks are in chk1.py, chk2.py and chk3.py in this folder.
+2026-11-28. This is an independent, skeptical pass over `analytic/theorem-m/PROOF.md` and `REPORT.md`.
+Every step was re-derived by hand. The numeric checks are in chk1.py, chk2.py and chk3.py in this folder.
 
 ## Verdicts
 
@@ -65,7 +65,7 @@ No step was found FALSE.
   - 1/24 − 1/(2Y) ≥ 1/25 ⟺ Y ≥ 300.
 - **φ.** |cos πy| ≤ e^{−(π²/2)‖y‖²} and π²/50 = 0.19739. Correct.
 - **Corollary C.**
-  - Prop. 1 (analytic_bohr) gives P(|X−X′| ≤ 1/(2T)) ≤ (π²/2)T^{−1}∫_0^T|φ|².
+  - Prop. 1 (analytic/bohr) gives P(|X−X′| ≤ 1/(2T)) ≤ (π²/2)T^{−1}∫_0^T|φ|².
   - The bound ∫_0^{Y/2}|φ|² ≤ Y/√(πN) is the Gaussian integral with S(ν) ≥ ν²N/(4Y²). Correct.
   - The good set contributes e^{−0.395N} and the bad set contributes its measure. Correct.
   - Comparison with Theorem A: (η/2)log(1/ε) > 0.0844N^{1/3} ⟺ log(1/ε) > 0.169N^{1/3}/η. Correct.
@@ -75,7 +75,7 @@ No step was found FALSE.
   - A = J, B = J, v = J(2J+1)/(3(J+1)) ≤ 2J/3. Distinct frequencies because 2J < p.
   - Z ≥ N(2(J+1)/π² − 1) ≥ 0.1(J+1)N for J+1 ≥ 10.
   - 1600/3 = 533.3 → 534, and 534/0.405 = 1318.5 ≤ 1320.
-  - All correct. K2's remark that the route through S fails is also correct: the other N/2 primes can contribute up to N/8.
+  - All correct. The remark that the route through S fails is also correct: the other N/2 primes can contribute up to N/8.
 
 ## 4. Numerics (Task 5)
 
@@ -95,19 +95,19 @@ No step was found FALSE.
 
   - Every one of these bounds is ≥ T, so they are vacuous.
   - Y = 200 with κ = 0.001 is barely nontrivial (bound 0.90T) and has 9 bad h.
-  - No violation. The theorem first becomes nontrivial at κ = 1/24 when N > 114 (Y ≈ 900, T ≈ 5e9), which I did not enumerate.
+  - No violation. The theorem first becomes nontrivial at κ = 1/24 when N > 114 (Y ≈ 900, T ≈ 5e9), which was not enumerated.
 
 ## 5. Novelty
 
-- **Halász 1977 (Period. Math. Hungar. 8).** The level-set lemma, as in Tao–Vu §7, is exactly K2's §4 proof, as K2 itself says.
+- **Halász 1977 (Period. Math. Hungar. 8).** The level-set lemma, as in Tao–Vu §7, is exactly the §4 proof of PROOF.md, as PROOF.md itself says.
   - Making it uniform in k with a Gaussian weight, so that off-diagonal characters cost e^{−π(T/D)²}, is a standard smoothing device. Smooth weights plus Poisson are used for exactly this purpose in large-sieve and moment computations.
   - "Moments of an additive function of h mod Π𝒫 over h ≤ T match the CRT-independent model when T ≥ (modulus)^{1+}" is the standard k-wise independence of CRT residues.
 - **Large sieve / Bohr sets.** Montgomery–Vaughan gives m = 1 only. Higher moments of short Bohr-set counts via CRT are routine.
-- **KMS (arXiv:2605.04694).** I checked the abstract: it is about small signed harmonic sums and multiplicative functions, at the scale exp(−cN^{1/3}). It mentions no moments, Halász or level sets, so K2's description is consistent. I did not read the full text.
-- **GTZ (arXiv:1911.11969).** Not re-read. I rely on K2's summary, which was extracted secondhand.
-- **Benatar–Nishry.** I could not locate the paper (web search found nothing), so this comparison is not done.
+- **KMS (arXiv:2605.04694).** The abstract was checked: it is about small signed harmonic sums and multiplicative functions, at the scale exp(−cN^{1/3}). It mentions no moments, Halász or level sets, so the description in PROOF.md is consistent. The full text was not read.
+- **GTZ (arXiv:1911.11969).** Not re-read. The comparison relies on the summary in PROOF.md, which was extracted secondhand.
+- **Benatar–Nishry.** The paper could not be located (web search found nothing), so this comparison is not done.
 - **Net:**
   - No new idea.
   - The new items are bookkeeping: explicit constants (4.4, 26), the observation that a sharp cutoff loses (η → 1/3), Corollary C as an explicit power-type anticoncentration for the 1/p subset sum beyond e^{−N^{1/3}}, and Corollary W.
   - Corollary C is a direct instance of Halász's method and should be presented as "explicit, probably folklore".
-  - Theorem M does not move the pointwise LLT exponent 1/3. K2 states this correctly.
+  - Theorem M does not move the pointwise LLT exponent 1/3. PROOF.md states this correctly.

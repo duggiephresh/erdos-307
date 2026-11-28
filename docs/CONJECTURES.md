@@ -1,7 +1,6 @@
 # Conjectures and supporting statements (#307-related)
 
-Sanitised from the project's working conjecture file (2026-11-28). Only the #307-related sections are kept; the
-graph-theory conjectures from the same file live with that work in unit-fraction-solutions (`wowii-189-notes/`).
+Only the #307-related statements are kept here.
 The authoritative statuses are in `CLAIMS.md`; this file keeps the statements and evidence in more detail.
 
 ## 1. Lengths of all-odd Giuga sequences and Znám solutions (C37; LEAN)
@@ -28,12 +27,12 @@ Mass lemma: a solution over O_d needs Σ_P N(π)^(−1/2) · Σ_Q N(ρ)^(−1/2)
 d = −1: 5; −2: 4; −3: 5; −7: 4; −11: 4; −19: 5; −43: 7; −67: 8; −163: 10 (`reproduce/rings/mass_table.py`). This
 explains the absence of small solutions for −43, −67, −163 in windows of at most 8 primes. It does not explain −19.
 
-d = −19 (K3 diagnosis): no local, archimedean or phase obstruction; the corrected expectation is about one solution
+d = −19 (diagnosis in `number-rings/k3-o19/REPORT.md`): no local, archimedean or phase obstruction; the corrected expectation is about one solution
 orbit in all windows searched, and the deficit against d = −11 is the missing norm-3 primes. **Conjecture:** a
 solution exists over O₋₁₉, probably with 9–12 primes. We no longer conjecture existence for every class-number-one
 ring.
 
-## 3. Results of the "dial" brief (2026-11-28)
+## 3. Further results (2026-11-28)
 **3a. Odd Giuga numbers and odd primary pseudoperfect numbers (C41): known (Hughes; Mavrotheris); our Lean proof.**
 An odd Giuga number n has Σ_{p|n} 1/p − 1/n = v ∈ ℕ and ω(n) ≡ v + 1 (mod 8). An odd primary pseudoperfect number
 has ω(n) ≡ 0 (mod 8). More generally, odd positive integers with Σ N/x + 1 = vN have |S| ≡ v − 1 (mod 8).

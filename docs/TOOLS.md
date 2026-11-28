@@ -1,8 +1,7 @@
 # Tools built in this project
 
-A registry of the methods and programs the agents built, what each has done and what it plausibly reaches. Sanitised
-from the project's working registry (2026-11-28): process notes and private paths removed; locations point to public
-repositories. None of these tools solves prime #307. Claim IDs refer to `CLAIMS.md`.
+A registry of the methods and programs in this work, what each has done and what it plausibly reaches. Locations point
+to public repositories. None of these tools solves prime #307. Claim IDs refer to `CLAIMS.md`.
 
 ## 1. Residue-steered implicit descent (construction)
 - **Does:** builds finite pairwise-coprime sets satisfying exact Egyptian/divisibility identities by steering one
@@ -18,8 +17,8 @@ repositories. None of these tools solves prime #307. Claim IDs refer to `CLAIMS.
 - **Does:** an exact algebraic rewrite plus an analytic tail, with a fixed-point interval branch-and-bound proved sound
   in Lean and run in the kernel.
 - **Where:** [aso-turan-lean](https://github.com/duggiephresh/aso-turan-lean) (`Solution.lean`).
-- **Solved:** Xu–Das–Bera Conjecture 4.1 (PALOMAR-2026-11-28-000044). Its referee record is in
-  `reviews/related-aso-turan/` (one of the three referees found a gap, later repaired).
+- **Solved:** Xu–Das–Bera Conjecture 4.1 (PALOMAR-2026-11-28-000044). Its reviews are in
+  `reviews/related-aso-turan/` (one of the three found a gap, later repaired).
 - **Limits:** + − × ÷ √ only; compact domains.
 
 ## 3. Jacobi-reciprocity length argument

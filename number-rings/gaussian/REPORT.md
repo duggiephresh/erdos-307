@@ -8,7 +8,7 @@
 > - Correction: the "Z[w] smallest" example in the counts paragraph lists the wrong P. The exactly verified Z[ω] solution is
 >   Q = {1+2ω, 2ω, 4+7ω}, P = {−2−3ω, −3−2ω, 1−3ω} (ω² = −1 − ω), as re-checked by the referee script in
 >   `../../reviews/number-rings/ref_verify.py`. The P printed below does not give product 1 under any choice of associates.
-Code: ring.py (exact int-pair arithmetic), search.py (filter search), brute.py (independent brute force cross-check), out_*.txt (raw runs). No prior Gaussian/Eisenstein mention in SPRINT.md / LEDGER.md / sprint IDEAS; web search found nothing on "Erdos 307 Gaussian".
+Code: ring.py (exact int-pair arithmetic), search.py (filter search), brute.py (independent brute force cross-check), out_*.txt (raw runs). A web search found nothing on "Erdos 307 Gaussian" beyond Bonfioli's paper (see the note at the top).
 
 ## 1. Problem set-up
 Find finite P, Q of prime elements, each set pairwise NON-associate, P and Q disjoint up to associates, with (sum_P 1/pi)(sum_Q 1/rho)=1.

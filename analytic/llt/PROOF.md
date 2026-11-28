@@ -1,9 +1,9 @@
 # A local limit theorem for subset sums of 1/p over a dyadic prime range, and what it says about Erdős #307
 
-2026-11-28. Written by a subagent; every inequality below was checked by hand. `sanity.py` (same folder) checks
+2026-11-28. Every inequality below was checked by hand. `sanity.py` (same folder) checks
 the numeric constants and Lemma 2 on random and adversarial inputs. Those checks are not part of the proof.
 
-**Verdict: PROVED, but the method is known.** Theorem A (a two-sided local limit theorem with a Gaussian main term
+**Result: proved; the method is known.** Theorem A (a two-sided local limit theorem with a Gaussian main term
 and explicit constants) is proved completely below. The key step, Lemma 2, is the "divisors in a short
 interval" trick that is already in the literature (Bettin–Molteni–Sanna, Gambini–Tonon–Zaccagnini with
 Benatar–Nishry, Klurman–Munsch–Sun; see §6). Those papers reach the same scale, exp(−c·(#primes)^{1/3}),
@@ -150,7 +150,7 @@ N/L² rather than of order N, and the requirement N/L² ≳ L gives L ≍ N^{1/3
 
 ## 4. Corollary for #307: a fixed base plus a random dyadic tail
 
-Frame (see Bonfioli thm:structure; `pipeline/explore307/REPORT.md`): P and Q are disjoint finite prime sets,
+Frame (see Bonfioli thm:structure; `../../explore307/REPORT.md`): P and Q are disjoint finite prime sets,
 σ(·) = Σ 1/p, and a solution is σ(P)σ(Q) = 1. Because σ(P) = A(P)/M(P) is in lowest terms, σ(P)σ(Q) ≠ 1
 implies |σ(P)σ(Q) − 1| ≥ 1/(M(P)M(Q)). So *exactness is the event |σσ' − 1| < 1/(M(P)M(Q))*.
 
@@ -163,14 +163,14 @@ Put P = P₀ ∪ S and s' = σ(Q). For every δ > 0 with 2δ/s' ∈ [δ₀(Y), 1
 
 where I(s') = ((1−δ)/s' − s₀, (1+δ)/s' − s₀) and g is the Gaussian of X_S. In words, the number of near-misses
 at precision δ is (number of configurations) × (the Gaussian-model probability), with relative error O(1/N),
-for every δ ≥ ½·δ₀(Y)·max s'. The model is the one tested by the KS statistic in explore307 (Poisson/V3).
+for every δ ≥ ½·δ₀(Y)·max s'. The model is the one tested by the KS statistic in `../../explore307/REPORT.md` (the Poisson model of `../../heuristic-constant/REPORT.md`).
 
 Proof. Condition on Q. By independence the event is X_S ∈ I(s'), an interval of length 2δ/s' ∈ [δ₀, 1].
 Apply Theorem A and take expectations. ∎
 
 Two remarks:
 - Q need not satisfy any LLT. Only one side needs to be random.
-- When the base is tuned, that is, when (1/s' − s₀) lies within O(σ) of μ, as frames are (V3, the Frame
+- When the base is tuned, that is, when (1/s' − s₀) lies within O(σ) of μ, as frames are (heuristic-constant, the Frame
   Rule), the main term is ≍ δ/(s'σ) and the error is relatively O(1/N). In the Gaussian tails the bound stays
   additive.
 
@@ -198,16 +198,15 @@ M(P)M(Q) ≥ M(S) > Y^{N/4}, so the exact scale is
 - **Even a perfect LLT would not reach it.** The finest scale that any statement about the distribution of X
   can resolve is the atom spacing, about 2^{−N} = e^{−0.693Y/log Y}. The exact scale lies below that by a further
   factor of at least e^{Y/4 − 0.693Y/log Y}. The ratio of exponents, (0.693/log Y)/(1/4) → 0, shows that there are
-  far too few configurations (2^N) to fill the scale 1/M ≈ e^{−Y/2}. This is the single-modulus version of the
-  F2 "surplus" failure in `sprint/fable-ideas/IDEAS3.md`. If the Gaussian density is extrapolated (beyond what
+  far too few configurations (2^N) to fill the scale 1/M ≈ e^{−Y/2}. This is the single-modulus version of a
+  counting-surplus failure: there are too few configurations to fill the scale. If the Gaussian density is extrapolated (beyond what
   is proved) down to δ_exact, the expected number of exact solutions with a dyadic tail is
-  ≤ 2^N·δ_exact·O(1/σ) = exp(−(1/4 − o(1))Y) → 0. This agrees with V3's 10^{−88}-type picture and with
-  Brief 7: an exact solution is an integrality event at modulus ≈ M, not a density event.
+  ≤ 2^N·δ_exact·O(1/σ) = exp(−(1/4 − o(1))Y) → 0. This agrees with the 10^{−88}-type picture of `../../heuristic-constant/REPORT.md` and with
+  `../../sieve-barrier/NOTE.md`: an exact solution is an integrality event at modulus ≈ M, not a density event.
 
 ## 6. Prior work: what is known, what is proved, what is assumed
 
-**In the repo (prior-work gate run).** I grepped Bonfioli's `paper_erdos307.tex`, `docs/SPRINT.md`,
-`loop/LEDGER.md` and `sprint/*/IDEAS*.md` for "local limit", "equidistribut", "Fourier", "characteristic
+**In Bonfioli's paper.** `paper_erdos307.tex` was searched for "local limit", "equidistribut", "Fourier", "characteristic
 function", "Erdős–Kac", "near-miss" and "density".
 - Bonfioli **proves** prop:density (l.2213): an Erdős–Wintner *limiting distribution* for f(n) = Σ_{p|n} 1/p,
   with a certified enclosure 0.04202 ≤ δ ≤ 0.04223 for the abundance density. That is a global (cdf) statement
@@ -215,17 +214,17 @@ function", "Erdős–Kac", "near-miss" and "density".
 - He also proves prop:infzero (l.5700ff): inf |σσ' − 1| = 0, also in Lean.
 - His prop:f1 (l.5634) and the yield formula at l.2856 **assume** equidistribution ("the last step being an
   equidistribution heuristic"). There is no local limit theorem anywhere in the paper.
-- V3 lists "equidistribution at scales ε ≪ 1/L" as a model input it does *not* claim. Theorem A makes that input
-  rigorous for a random dyadic tail at scales down to δ₀ (≪ 1/L for L ≤ Y), but not at the scale 1/Δ that V3
-  actually needs.
-- IDEAS3 (F3-306) uses the same cosine-product characteristic function for the #306 method and identifies the
-  surplus failure. explore307 tested the model by KS at small sizes (m ≤ 20), far below Y₀; Theorem A says
+- The heuristic constant (`../../heuristic-constant/REPORT.md`) lists "equidistribution at scales ε ≪ 1/L" as a model input it does *not* claim. Theorem A makes that input
+  rigorous for a random dyadic tail at scales down to δ₀ (≪ 1/L for L ≤ Y), but not at the scale 1/Δ that the
+  heuristic actually needs.
+- The same cosine-product characteristic function is used for the #306 method, where the same surplus failure
+  appears. `../../explore307/REPORT.md` tested the model by KS at small sizes (m ≤ 20), far below Y₀; Theorem A says
   nothing about those sizes.
 
 **Literature** (primary sources read: the GTZ PDF; the KMS arXiv HTML through a fetch tool):
 - **Bettin, Molteni, Sanna**, "Small values of signed harmonic sums", C. R. Math. 356 (2018) 1062–1074. They
   prove min over signs of |Σ_{n≤N} s_n/n − τ| < exp(−C log²N). Their Lemma 3.3 (as cited by KMS) is the
-  short-interval divisor count behind Lemma 2. I did not read their text directly.
+  short-interval divisor count behind Lemma 2. Their text was not read directly.
 - **Gambini, Tonon, Zaccagnini** (with an addendum by Benatar and Nishry), Rend. Sem. Mat. Univ. Pol. Torino 78
   (2020) 125–141, arXiv:1911.11969 (read).
   - Their Theorem 3.1 with k = 1 is a **local limit theorem for random-sign sums Σ_{n≤N} s_n/p_n over the first N
@@ -238,7 +237,7 @@ function", "Erdős–Kac", "near-miss" and "density".
   2kδN(log t/log log t)^k with δ ≍ |B|/N·(…). Their Corollary 3.2 gives a **lower bound**
   P(|X_A − x₀| ≤ η) ≫ η·N/√|A| for primes in [N/2, N], for η ≥ exp(−(1/1000)(N/log N)^{1/3}). That is the same
   scale as Theorem A, as a one-sided existence statement with random signs.
-- Not read in this session: Giuliano–Weber, arXiv:1502.05939 (LLT for weighted Bernoulli sums; the title and
+- Not read: Giuliano–Weber, arXiv:1502.05939 (LLT for weighted Bernoulli sums; the title and
   snippet only); Croot and Bloom (unit fractions in dense sets). From memory, labelled as such: those use Fourier
   analysis over smooth denominators to *construct* exact Egyptian fractions. They do not concern prime
   denominators, and they are not LLTs for 1/p.
@@ -258,8 +257,8 @@ function", "Erdős–Kac", "near-miss" and "density".
 - Nothing at sizes reachable by computation: Y₀ ≈ 3·10⁸. The toy run in `sanity.py` (Y = 60, N = 13) has a
   vacuous bound.
 - Nothing about the bulk of #307 mass. Solutions need the ~59 smallest primes. Corollary B treats those as a
-  fixed base and randomizes only a dyadic tail. The heavy, non-Gaussian small-prime part (V3's tilted
-  measure) is not covered.
+  fixed base and randomizes only a dyadic tail. The heavy, non-Gaussian small-prime part (the tilted
+  measure of the heuristic constant) is not covered.
 - **Obstacle to a better δ₀ (exact):** Step 5 needs, for frequencies h ≤ T, that a positive proportion of
   p ∈ (Y, 2Y] have ‖h/p‖ ≥ η₀ with η₀ an absolute constant. Lemma 2 only bounds the number of primes
   dividing some integer in [h − 2ηY, h + 2ηY] by (#integers)·(log h/log Y). That forces η ≍ 1/log T and caps
@@ -270,7 +269,7 @@ function", "Erdős–Kac", "near-miss" and "density".
   log T ≈ N log(1/η) is a hard limit. L² (mean-square) bounds cannot replace the sup bound: they lose a factor
   ≈ √(Tσ) (checked in the derivation, not written up).
 - Even with that improvement, §5 shows that the distributional route ends at 2^{−N}, which is far above
-  1/M ≈ e^{−Y/2}. The #307 barrier is the integrality event (Brief 7), not a failure of equidistribution.
+  1/M ≈ e^{−Y/2}. The #307 barrier is the integrality event (`../../sieve-barrier/NOTE.md`), not a failure of equidistribution.
 
 ## Files
 - `PROOF.md` (this file); `sanity.py` (numeric checks: constants 9.5746 and 830.02, the cosine bound on a grid,

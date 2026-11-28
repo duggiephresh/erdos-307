@@ -1,4 +1,4 @@
-# REVIEW2: independent referee check of GAP/PROOF.md (2026-11-27)
+# Review 2 of the ASO Conjecture 4.1 proof: exchange step (2026-11-27)
 
 | Claim | Verdict |
 |---|---|

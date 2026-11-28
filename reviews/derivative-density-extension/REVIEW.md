@@ -1,4 +1,4 @@
-# Referee report: T1 frame-1 extension (EXTEND.md)
+# Review of claims C32–C36: the frame-1 extension (`derivative-density/extend/EXTEND.md`)
 
 Date 2026-11-28. Independent, skeptical read of ../EXTEND.md claims (a)–(e).
 Scripts in this folder: `ref_count.py` (independent S(X) counter, different method from `full_count.py`),
@@ -10,7 +10,7 @@ divisibility). Output: `ref_run_1e9.txt`.
 |---|---|
 | (a) S(X) ≥ (Π(1−2/ℓ²)·log 2 − o(1))X = 0.2236X | **VERIFIED** |
 | (b) ≥ 0.2968X via Halász | **VERIFIED** (mod Halász as cited). Two cosmetic errors, listed below |
-| (c) θ > 1/3 via Prachar–Hooley; bracket [0.4074, 0.4370]; Nunes 11/36 | **GAP**. The sketch is honest and I found no error in the exponents, but it is not a proof. There is also one real slip in A′ |
+| (c) θ > 1/3 via Prachar–Hooley; bracket [0.4074, 0.4370]; Nunes 11/36 | **GAP**. The sketch is honest and No error was found in the exponents, but it is not a proof. There is also one real slip in A′ |
 | (d) full asymptotic ⇐ single-progression equidistribution up to X^{1−ε} | **VERIFIED as a conditional implication**, once the hypothesis is made quantitative. The signed⇒unsigned bridge is missing from EXTEND; a sketch is given below |
 | (e) c = Π(1−2/ℓ²+1/ℓ³) = 0.428250; numerics | **VERIFIED**. All counts reproduced exactly to 10⁹. The 7-digit value "0.4282502" is wrong: it should be 0.4282495 |
 
@@ -59,7 +59,7 @@ divisibility). Output: `ref_run_1e9.txt`.
   - Neither error affects the limit.
 
 ## (c) θ > 1/3, the bracket, and Nunes — GAP
-- **Literature input.** I read Nunes arXiv:1605.03347 v1 §§1–2 (the PDF text).
+- **Literature input.** Nunes arXiv:1605.03347 v1 §§1–2 was read (the PDF text).
   - Eq. (1) is credited to "Prachar, subsequently improved by Hooley". Its error is O(X^{1/2}q^{−1/2} + q^{1/2+ε}),
     with no restriction on q stated and a coprime to q. EXTEND quotes this accurately.
   - Nunes Thm 1.1 is 25/36 for **squarefree q**, uniform in (a,q) = 1, with error X^{1−δ}/q. Correct, and
@@ -67,7 +67,7 @@ divisibility). Output: `ref_run_1e9.txt`.
   - Nunes (12) is indeed an **unsigned** count: Σ_{N₀<n≤X^{1/2}} #{m ≤ X/n² : m ≡ a n̄² (mod q)}.
   - Nunes' Weil-type box bound (7) is stated only for squarefree q.
 - **Uniformity.** Hooley's bound is uniform in q and in a coprime to q, which covers a = m, q = m′.
-- **Dyadic check.** I re-derived T(m) ≪ (x^{1/2} + q^{1/2})X^ε for q ≥ x^{1−ε}. Completing in both variables on a
+- **Dyadic check.** T(m) was re-derived:  T(m) ≪ (x^{1/2} + q^{1/2})X^ε for q ≥ x^{1−ε}. Completing in both variables on a
   box d ∼ D ≥ √x, e ≤ Y/D² gives Σ_D (Y/(Dq) + q^{1/2+ε}) ≪ x^{1/2} + q^{1/2+ε}. The exponent arithmetic
   Σ_{m≤M} q^{1/2} ≪ M^{3/2}, which is o(X) iff θ > 1/3, is correct.
 - **What makes it a GAP and not a proof.**
@@ -80,7 +80,7 @@ divisibility). Output: `ref_run_1e9.txt`.
      not o(X). The fix is to cut at X^{2/3−δ}. Then q ≥ X^{2/3−δ} ≥ Y^{1/2} is still in Nunes' range, and the
      Y·q^{−3/2} sum still saves. So the conclusion survives with the corrected family.
 - **Numbers.** ρ(3) = 0.048608, c(1−ρ(3)) = 0.40743, and +(6/π²)ρ(3) gives 0.43698. Both correct.
-- **Assessment.** I found no error in the θ > 1/3 exponent. Status is "credible sketch", as EXTEND itself labels it.
+- **Assessment.** No error was found in the θ > 1/3 exponent. Status is "credible sketch", as EXTEND itself labels it.
 
 ## (d) The reduction — VERIFIED (conditional)
 - **The implication holds** if the hypothesis is: for (a,q) = 1, q ≤ Y^{1−ε},

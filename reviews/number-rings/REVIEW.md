@@ -1,8 +1,8 @@
-# Referee review: #307 over imaginary quadratic rings (2026-11-28)
+# Review of claims C4, C15–C19: #307 over imaginary quadratic rings (2026-11-28)
 
 What was reviewed: REPORT.md, ring.py, extend.py, family*.py, famcert.py, famauto.py, and the output files.
-I re-derived every proof by hand. Every example was re-checked with my own code
-(`ref_verify.py`, `ref_family.py` in this folder), which imports nothing from the project.
+Every proof was re-derived by hand. Every example was re-checked with independent code
+(`ref_verify.py`, `ref_family.py` in this folder), which imports nothing from the code under review.
 Notation: c_P = M_P0, c_Q = M_Q0, κ = ε0²η.
 
 ## Verdicts
@@ -68,7 +68,7 @@ Over Z with positive terms, if (P0,Q0) is properly contained in (P,Q), at least 
 
 ## Overlap with earlier notes
 - **T3's corollary is not new.** Lean `no_unbounded_family_coprime307` (erdos-307/lean/Erdos307/Round10NoGo.lean:1932) is strictly stronger. It covers any positive functions that are constant or tend to ∞, holding for infinitely many t, with no need for primality or polynomials.
-- **T2's first half, over Z, is the analytic statement in IDEAS2.md Lead 3:** "bounded-deviation family ⇒ constant part is a solution".
+- **T2's first half, over Z, is the statement that a bounded-deviation family has a constant part that is a solution**.
 - `no_bounded_card_giuga_family` (R15GiugaP9General.lean:291) concerns Giuga sequences and does not overlap.
 
 **New:**
@@ -93,7 +93,7 @@ On the Z[ω], d11 and m2 instances I also checked the T1 relations directly: ε0
 - The report does not state the offset μ1 = (−2,−2). I recovered it from the hits. Without it the norm contents are 4 or 16, which is a fixed prime 2.
 - With it, the product identity holds symbolically for all x.
 - On each odd class mod 8, the four norm quartics in y are integral with content 1, irreducible over Q, have positive leading coefficient, and are pairwise distinct.
-- No fixed prime divisor: I checked all p ≤ 16 by evaluation, and p > 16 cannot be one because the product's content is 1.
+- No fixed prime divisor: checked all p ≤ 16 by evaluation, and p > 16 cannot be one because the product's content is 1.
 - So Hypothesis H gives infinitely many y with all four norms prime. Prime norm ⇒ prime element, and distinct large norms ⇒ the new primes are non-associate to each other and to the base. Infinitely many solutions follow. The four listed hits are all verified.
 
 **Z[i] family:** linear in x, d = i·μ.

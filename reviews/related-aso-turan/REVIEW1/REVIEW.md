@@ -1,6 +1,6 @@
-# Referee review: ASO Conjecture 4.1 claims (Xu–Das–Bera, arXiv:2606.26509v2), 2026-11-27
+# Review of the ASO Conjecture 4.1 claims (Xu–Das–Bera, arXiv:2606.26509v2), 2026-11-27
 
-Scope: RESULTS.md claims (1), A, B. I checked every step by hand, re-derived the key inequalities, and wrote my own code for the numeric checks. The scripts are in the session scratchpad: myboxlp.py, exh.py, cmp.py, sa.py.
+Scope: claims (1), A, B. Every step was checked by hand, the key inequalities were re-derived, and the numeric checks use independent code (myboxlp.py, exh.py, cmp.py, sa.py).
 
 ## Verdicts
 | claim | verdict |
@@ -32,8 +32,8 @@ Read literally, the right-hand side is false for T_n(k) itself. For example, whe
 - isqrt_scaled gives correct floor/ceil bounds.
 - The part-LP rows (handshake, count, pairs, nbrcap, pendant >= 1) are sums of valid per-part constraints. The dual repair is followed by an exact column check, so weak duality holds.
 - Independent re-check (own code, own formulation):
-  - My own part-box finds exactly the same failing vectors at n = 9, 12, 16, 20, 24: only 2-part vectors, e.g. (9,7), (12,8), (11,9), (15,9), (14,10), (13,11).
-  - My own bipartite LP, with a dual verified exactly by squaring, certifies each of them below ASO(T_n(2)). The LP optimum equals ASO(K_{s1,s2}).
+  - An independent part-box computation finds exactly the same failing vectors at n = 9, 12, 16, 20, 24: only 2-part vectors, e.g. (9,7), (12,8), (11,9), (15,9), (14,10), (13,11).
+  - An independent bipartite LP, with a dual verified exactly by squaring, certifies each of them below ASO(T_n(2)). The LP optimum equals ASO(K_{s1,s2}).
   - Re-running aso.py at n = 27 reproduces ALL OK.
   - The run log covers n = 4..48 with fail=[]. n = 3 (P3 = T_3(2) has pendant vertices) is closed by brute force.
 
@@ -62,14 +62,14 @@ Read literally, the right-hand side is false for T_n(k) itself. For example, whe
   - the alpha = 1 - 1/k bookkeeping reduces to Q with alpha >= 1/2;
   - Q is concave in P, and its endpoints P = 1 and P = n both reduce to (n-1)^2/2 >= 2cn, which holds for n >= 7 and fails at n = 6. Correct.
 - **Certificate error (cosmetic):** the items B1d/B1e in zone_a.py prove h(B,B) >= 2 and h(B-1,B) >= 2. The needed comparison is against h(2,2) = 8/2 = 4, not 2. The true statements still hold: h(B,B) - 4 has numerator (B-2)^2, and h(B-1,B) - 4 has numerator 2B^2 - 10B + 13, whose discriminant is < 0. So there is no mathematical gap. Fix the two items to "- 4".
-- n = 3..6 is covered by (1) and by my exhaustive n <= 9 check.
+- n = 3..6 is covered by (1) and by the exhaustive n <= 9 check.
 
 ## Numeric attack summary (own code)
 - All graphs with n <= 9 (geng; 273,623 at n = 9 with no K2 component): the conjecture holds for every k >= chi. The only ties are T_n(k).
 - Every complete multipartite K_s (all partitions, n <= 45), and all K_s with at most 4 parts for n <= 400: ASO(K_s) < ASO(T_n(len s)). The minimum gap is 1.20 (n = 6, s = (4,2)). ASO(T_n(k)) is strictly increasing in k.
 - Annealing over k-partite graphs with balanced, random and skewed partitions (n = 7..18, k = 2..5): never above ASO(T).
 
-## Open (as RESULTS.md already says)
+## Open
 - Unbalanced part sizes for n >= 49 are unproved.
 - The equality characterization is unproved.
 - The low part-box slacks at k = 3 (e.g. n = 36, s = (15,11,10), slack 0.32) come from the loose corner (2, A_j) that the part-box uses. Real graphs (K_s) sit far below there.

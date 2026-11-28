@@ -1,14 +1,14 @@
 # Prior art
 
 What other people did that this repository uses, extends or overlaps. Claim IDs refer to `CLAIMS.md`. "Read"
-means the primary source was read by an agent; "second-hand" means it was not, and is labelled where it matters.
+means the primary source was read; "second-hand" means it was not, and is labelled where it matters.
 If you know of prior work we missed, please open an issue: missing credit is a bug.
 
 ## V. Bonfioli: the foundation
 
 *On the equation n″ = n and Erdős Problem #307*, paper and Lean development, github.com/ElVec1o/erdos307
 (we read version 1.76.2, 18 October 2026, commit 36c3b79; Zenodo concept DOI 10.5281/zenodo.20684626).
-Read in full by several agents. **Most of this repository stands on it.** The following are his, not ours:
+Read in full. **Most of this repository stands on it.** The following are his:
 
 - **The frame** (thm:structure, thm:frame): Σ 1/p is in lowest terms, so a solution is exactly A(P) = M(Q),
   A(Q) = M(P), P ∩ Q = ∅; one side determines the other. Lean: `rigidity_coprime`, `solution_structure`.
@@ -17,8 +17,8 @@ Read in full by several agents. **Most of this repository stands on it.** The fo
   the coprime variant inherits ≥ 60 (Cor. coprime60). Lean: `erdos307_barrier_closed`, `erdos307_sixty`. C3.
 - **No families** (prop:nofamily and the any-shape strengthening), compactness (prop:levelfinite), the circle
   method having no main term, Bateman–Horn being inapplicable, and the heuristic f(1)·log X with its
-  calibration. C4, C6, C8. Our C4 is a Lean proof of a coprime-variant version; our C6 constant differs from his
-  calibration; the reason is not yet resolved.
+  calibration. C4, C6, C8. C4 here is a Lean proof of a coprime-variant version; the C6 constant differs from his
+  calibration, and the reason for the difference is not established.
 - **The bridge** to the arithmetic derivative (a solution ⇔ a non-trivial 2-cycle of n ↦ n′), and the
   identification of #307 with Ufnarovski–Åhlander's Conjecture 4 (2003). Section E of CLAIMS.md works on his
   bridge.
@@ -82,7 +82,7 @@ The unrestricted semiprime problem is solved (Johnson; Watanabe 2020, per Bonfio
 
 P. Erdős, R. L. Graham, *Old and New Problems and Results in Combinatorial Number Theory*, Monographies de
 L'Enseignement Mathématique 28 (1980), p. 38: the problem. Listed as Erdős Problem #307 at erdosproblems.com/307
-(the page returned 403 to our fetch tools; its contents, including Cambie's examples with 1 allowed, are
+(the page could not be fetched; its contents, including Cambie's examples with 1 allowed, are
 second-hand).
 
 ## Others cited in specific rows

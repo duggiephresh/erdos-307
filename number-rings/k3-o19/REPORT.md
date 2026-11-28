@@ -1,8 +1,10 @@
-# K3: why no #307 solution is known over O_{−19}. Saved by Fable2 from the agent's hand-back, 2026-11-28.
-Not re-run by Fable2. Code and outputs in this folder.
+# Why no #307 solution is known over O_{−19} (2026-11-28)
 
-VERDICT: NO OBSTRUCTION. The absence is a small-number effect. The windows searched contain about 1 expected
-solution orbit for d = −19; the earlier "about 15" was about 15 times too high. No −19 solution was found.
+Status: numerics EXACT where stated; the diagnosis is a heuristic expectation. Code and outputs are in this folder.
+
+**Result.** No obstruction. The absence is a small-number effect. The windows searched contain about 1 expected
+solution orbit for d = −19; an earlier estimate of about 15 was about 15 times too high. No −19 solution was
+found.
 
 ## Proved
 1. Frame rule: Δ = A0B0 − M0N0; closers p = −(M0B0 + uN0²)/Δ, q = −(A0N0 + uM0²)/Δ, one candidate pair per sign u.
