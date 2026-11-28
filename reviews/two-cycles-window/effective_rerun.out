@@ -1,0 +1,4 @@
+Theorem E evaluated (all logs base 10).  N(x) <= 2[Psi*(x,z)+Psi*(Xx,z)+x*PairSum]
+ log10 x |   X     | t0=log2 z | log10 Psi*(x,z) | log10 Psi*(Xx,z) | log10 x*PairSum | log10 N-bound | log10(N/x) | c_eff=-ln(N/x)/sqrt(L log L)
+     100 | 1.9797 |        68 |          98.905 |           99.185 |          99.391 |        99.982 |     -0.018 | 0.0012
+     200 | 2.0906 |        99 |         196.826 |          197.132 |         197.446 |       197.984 |     -2.016 | 0.0874

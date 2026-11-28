@@ -99,6 +99,15 @@ second-hand).
   Koukoulopoulos, Acta Arith. 162 (2014) and Lichtman, arXiv 1801.01925 (abstracts only); Pollack, *Amicable numbers*, arXiv 2610.05661 (upper bound only). No lower bound for
   additive functions in power-small windows and no method barrier for amicable numbers was found; the pinning device is probably folklore.
 - Bonfioli's paper (read): the mass bound, the Legendre condition (N/ℓ | ℓ) = 1, the parity rule, and ≥ 1412 with min > 10^2519 in the all-odd case; the ingredients of C56 and C57. Combining the Legendre conditions as one GF(2) system over the whole support was not found there. Not checked: Bado 2026a/b.
+- Density bounds for cycles of the arithmetic derivative (C61–C64): searched on 2026-11-28 in the Mathematics Stack Exchange and MathOverflow excerpts ("arithmetic derivative" cycle density, n″ = n, 2-cycle) and in the arXiv listings of the last six months
+  for "arithmetic derivative"; no density bound for n″ = n was found. Pomerance, *On amicable numbers* (2015), Theorem 1.1, x/exp((1/2 + o(1))√(log x·log₃x)) (preprint read by a reviewer), and Pollack, arXiv 2610.05661 (2026), the much stronger
+  x·exp(−(1/2 + o(1)) log x·log₃x/log₂x) (abstract read): both are for amicable numbers, a different problem, and Pollack's method does not transfer to 2-cycles because the arithmetic derivative is additive, not multiplicative.
+  Estermann, Mathematika 8 (1961) 83–86, Weil, PNAS 34 (1948), and Iwaniec–Kowalski §11 (Kloosterman sums; statement confirmed through secondary quotations, primary papers not reached); Canfield–Erdős–Pomerance 1983 (not re-read);
+  Rosser–Schoenfeld 1962, Theorem 9 (the only constant used, checked numerically; the primary paper could not be fetched) (C63).
+  Bonfioli's prop:routeclosed uses Kloosterman-type phases heuristically for a different problem (the minus-layer density); no result of his applies Kloosterman or Estermann bounds to counting cycles (C61).
+- Fouvry–Klüners, Invent. Math. 167 (2007) (Lemma 15 (18) checked in the source) and Ann. of Math. 172 (2010); Selberg–Delange (Tenenbaum II.5); Siegel (C65).
+- The lines n′ = n + c (C66): Ufnarovski–Åhlander 2003 Theorems 4–6; Grau–Oller-Marcén–Sadornil, *On μ-Sondow numbers*, arXiv 2111.14211, Acta Math. Hungar. 168 (2022), Prop. 5; Bonfioli prop:lines, prop:lineanatomy, prop:gap, prop:mod8, prop:parityfloor;
+  Kovič, J. Integer Seq. 15 (2012), Prop. 29 (ω ≥ 9 and 3·5·…·29); Luca–Pomerance–Shparlinski (counterexamples to Giuga's conjecture; the weak-Giuga count O(x^{2/3}) noted there); Grau–Oller-Marcén, arXiv 1103.2298, Prop. 3.
 - Borwein–Borwein–Borwein–Girgensohn 1996 and Brenton–Hill 1988 (mod-4 length laws; C37).
 - Lenstra, Math. Comp. 42 (1984); Coppersmith–Howgrave-Graham–Nagaraj, Math. Comp. 77 (2008) (C14).
 - Birch 1962; Cook–Magyar 2014 (not read) (C8). Green–Tao 2010, Green–Tao–Ziegler 2012, Kai (C17).

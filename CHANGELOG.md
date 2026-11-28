@@ -28,6 +28,15 @@ Versions follow `VERSION`. Every change of a claim's status is listed here with 
   Added C57 (REFEREED, exhaustive search): max(P∪Q) ≥ 503. #307 is not decided.
 - New evidence: `min-size/`; new review: `reviews/min-size/`.
 - `lean/Erdos307/MinSize/`: Lean proof of the cardinality bound of C56, `Erdos307.MinSize.allOdd_card_ge_1414` (if 2 ∉ P∪Q then |P∪Q| ≥ 1414); axioms propext, Classical.choice, Quot.sound. C56 status becomes LEAN (cardinality bound); the product bound stays REFEREED.
+- `CLAIMS.md`: added C61 (REFEREED, two independent passes): #{n ≤ x : n″ = n ≠ n′} ≤ x·exp(−((1−2ε)/√6 + o(1))√(log x·log₂x)) for each fixed ε ≤ 1/12, so the constant is 1/√6 ≈ 0.408, by a
+  k-prime Kloosterman (Estermann) count on top of the divisor window of C62. C53, C58, C59 gained the note "superseded by C61". Added C62 (LEAN, with squarefreeness as a hypothesis): every 2-cycle has a divisor of a member in
+  (Δ, 2σ(b)KΔ³] or (Δ, 2KΔ³]. Added C63 (REFEREED, effective): N(10^200) ≤ 10^197.98, N(10^500) ≤ 10^493.44, N(10^1000) ≤ 10^987.82, N(10^5000) ≤ 10^4961.35.
+  Added C64 (REFEREED, superseded by C61): ≪ x(log₂x)³(log₃x)⁴ log₄x/(log x)³. Added C65 (REFEREED): the density of squarefree N with (N/ℓ | ℓ) = 1 for all ℓ | N is 0.549818·X/√log X (ineffective error term).
+  Added C66 (REFEREED): non-trivial solutions of n′ = n + c up to x number ≤ x^{3/5+o(1)}, uniformly for 0 < |c| ≤ x^{1/20}, with the structure of the lines and a Jacobi law for general c (prior art credited in the row).
+  The shape √(log x·log₂x) is stronger than Pomerance's 2015 amicable bound (a different problem); Pollack (arXiv 2610.05661, 2026) has a much stronger amicable bound whose method does not transfer. The set of cycle members is conjecturally empty; #307 is not decided.
+- New evidence: `two-cycles/WINDOW.md`, `SUBEXP.md`, `LOCAL_CLASSES.md`, `LEGENDRE_DENSITY.md`, `SHIFTED_LINES.md` and their scripts; new reviews: `reviews/two-cycles-window/`, `reviews/two-cycles-subexp/`, `reviews/two-cycles-local-classes/`,
+  `reviews/two-cycles-legendre-density/`, `reviews/shifted-lines/`.
+- `lean/Erdos307/TwoCycleWindow/`: Lean proof of Theorem 2 of `two-cycles/WINDOW.md`, `Erdos307.TwoCycleWindow.theorem2` and `theorem2_sig`; axioms propext, Classical.choice, Quot.sound. C62 status is LEAN.
 
 ## 0.1.0 (2026-11-28)
 

@@ -20,3 +20,5 @@ import K1
 #print axioms Erdos307.K1.erdos307_all_odd_card_mod8
 #print axioms Erdos307.K1.erdos307_all_odd_mod16
 #print axioms Erdos307.MinSize.allOdd_card_ge_1414
+#print axioms Erdos307.TwoCycleWindow.theorem2
+#print axioms Erdos307.TwoCycleWindow.theorem2_sig

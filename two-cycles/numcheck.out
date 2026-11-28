@@ -1,0 +1,12 @@
+P = 100000, #m = 300 (random squarefree m in [6,3000], omega>=2, seed 307), #primes p in (P,2P] = 8392
+(A) prime-class claim: 1860506400 (m,l,p) checks with l <= 5623, mismatches = 0
+(B) composite d (2-3 primes <= 60, d^2 vs all integers in (P,2P]), first 60 m: 7872 d's, failures (more than one class, or count not floor/ceil of P/d^2) = 0
+    histogram of #valid primes l <= 5623 per (m,p): {0: 1996220, 1: 484652, 2: 35654, 3: 1060, 4: 14}
+(C) windows: #p with a valid divisor in (D1,D2], per m
+    D1    D2   bound P/D1+D2   primes: max   mean   | integers (20 m): max   mean   | max/bound(int)
+     10  1000        10990        396     271.1   |     4158    3431.2   | 0.378
+     18  5623        11161        206     141.4   |     2358    1855.0   | 0.211
+     30  3000         6303        131      89.8   |     1449    1152.2   | 0.230
+    100  1000         1900         44      25.0   |      425     329.1   | 0.224
+    100  3000         3900         46      26.1   |      443     340.9   | 0.114
+    316  3162         3162         17       7.8   |      137     103.3   | 0.043

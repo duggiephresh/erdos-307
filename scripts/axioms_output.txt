@@ -4,6 +4,8 @@ commit: 36f8961
 'Erdos307.disjoint_of_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Erdos307.no_unbounded_family_coprime307' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Erdos307.MinSize.allOdd_card_ge_1414' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307.TwoCycleWindow.theorem2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307.TwoCycleWindow.theorem2_sig' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Erdos307.K1.recip_sum_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Erdos307.K1.recip_one' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Erdos307.K1.recip_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]

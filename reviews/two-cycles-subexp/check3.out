@@ -1,0 +1,58 @@
+== [E] |K(u,v;q)| <= tau(q) sqrt(q), gcd(u,q)=1 (K(u,v)=K(1,uv)); prime powers and mixed q > 300 ==
+q=   512 {2: 9}: max|K|/(tau sqrt q)=0.2828  max|K|/sqrt q=2.8276
+q=  1024 {2: 10}: max|K|/(tau sqrt q)=0.2571  max|K|/sqrt q=2.8282
+q=  2048 {2: 11}: max|K|/(tau sqrt q)=0.2357  max|K|/sqrt q=2.8284
+q=  4096 {2: 12}: max|K|/(tau sqrt q)=0.2176  max|K|/sqrt q=2.8284
+q=   729 {3: 6}: max|K|/(tau sqrt q)=0.2857  max|K|/sqrt q=2.0000
+q=  2187 {3: 7}: max|K|/(tau sqrt q)=0.2500  max|K|/sqrt q=2.0000
+q=  6561 {3: 8}: max|K|/(tau sqrt q)=0.2222  max|K|/sqrt q=2.0000
+q=   625 {5: 4}: max|K|/(tau sqrt q)=0.4000  max|K|/sqrt q=2.0000
+q=  3125 {5: 5}: max|K|/(tau sqrt q)=0.3333  max|K|/sqrt q=2.0000
+q=   343 {7: 3}: max|K|/(tau sqrt q)=0.5000  max|K|/sqrt q=2.0000
+q=  2401 {7: 4}: max|K|/(tau sqrt q)=0.4000  max|K|/sqrt q=2.0000
+q=  1331 {11: 3}: max|K|/(tau sqrt q)=0.5000  max|K|/sqrt q=2.0000
+q=  2197 {13: 3}: max|K|/(tau sqrt q)=0.5000  max|K|/sqrt q=2.0000
+q=  1156 {2: 2, 17: 2}: max|K|/(tau sqrt q)=0.2222  max|K|/sqrt q=1.9999
+q=   900 {2: 2, 3: 2, 5: 2}: max|K|/(tau sqrt q)=0.1381  max|K|/sqrt q=3.7291
+q=  5184 {2: 6, 3: 4}: max|K|/(tau sqrt q)=0.1584  max|K|/sqrt q=5.5440
+q=  1764 {2: 2, 3: 2, 7: 2}: max|K|/(tau sqrt q)=0.1389  max|K|/sqrt q=3.7510
+q=  5400 {2: 3, 3: 3, 5: 2}: max|K|/(tau sqrt q)=0.1167  max|K|/sqrt q=5.6028
+q= 44100 {2: 2, 3: 2, 5: 2, 7: 2}: max|K|/(tau sqrt q)=0.0919  max|K|/sqrt q=7.4429
+worst ratio 0.5
+
+== Lemma 2 at every h, incl. degenerate h (q1 small) ==
+d=30 q=900 P=50: max|S|/bound=0.014  (degenerate q1<=d: 0.014)
+d=30 q=900 P=400: max|S|/bound=0.041  (degenerate q1<=d: 0.041)
+d=30 q=900 P=3000: max|S|/bound=0.061  (degenerate q1<=d: 0.061)
+d=30 q=900 P=60000: max|S|/bound=0.096  (degenerate q1<=d: 0.096)
+d=42 q=1764 P=50: max|S|/bound=0.017  (degenerate q1<=d: 0.017)
+d=42 q=1764 P=400: max|S|/bound=0.044  (degenerate q1<=d: 0.044)
+d=42 q=1764 P=3000: max|S|/bound=0.066  (degenerate q1<=d: 0.066)
+d=42 q=1764 P=60000: max|S|/bound=0.103  (degenerate q1<=d: 0.103)
+d=66 q=4356 P=50: max|S|/bound=0.017  (degenerate q1<=d: 0.017)
+d=66 q=4356 P=400: max|S|/bound=0.046  (degenerate q1<=d: 0.046)
+d=66 q=4356 P=3000: max|S|/bound=0.070  (degenerate q1<=d: 0.070)
+d=66 q=4356 P=60000: max|S|/bound=0.110  (degenerate q1<=d: 0.110)
+d=70 q=4900 P=50: max|S|/bound=0.020  (degenerate q1<=d: 0.020)
+d=70 q=4900 P=400: max|S|/bound=0.052  (degenerate q1<=d: 0.052)
+d=70 q=4900 P=3000: max|S|/bound=0.079  (degenerate q1<=d: 0.079)
+d=70 q=4900 P=60000: max|S|/bound=0.098  (degenerate q1<=d: 0.098)
+d=105 q=11025 P=50: max|S|/bound=0.026  (degenerate q1<=d: 0.026)
+d=105 q=11025 P=400: max|S|/bound=0.050  (degenerate q1<=d: 0.050)
+d=105 q=11025 P=3000: max|S|/bound=0.072  (degenerate q1<=d: 0.072)
+d=105 q=11025 P=60000: max|S|/bound=0.090  (degenerate q1<=d: 0.090)
+d=210 q=44100 P=50: max|S|/bound=0.003  (degenerate q1<=d: 0.003)
+d=210 q=44100 P=400: max|S|/bound=0.010  (degenerate q1<=d: 0.010)
+d=210 q=44100 P=3000: max|S|/bound=0.023  (degenerate q1<=d: 0.023)
+d=210 q=44100 P=60000: max|S|/bound=0.039  (degenerate q1<=d: 0.039)
+
+== Lemma 3, k=3, exact max_C M vs bound (Y largest allowed) ==
+d=30 P=(500, 700, 600): max_C M=10456.0, trivial prod/q=233333.3, bound=1.67e+09, ratio=0.0000
+d=30 P=(3000, 2500, 4000): max_C M=1449866.0, trivial prod/q=33333333.3, bound=2.12e+11, ratio=0.0000
+d=30 P=(20000, 15000, 30000): max_C M=433233620.0, trivial prod/q=10000000000.0, bound=6.3e+13, ratio=0.0000
+d=42 P=(500, 700, 600): max_C M=7337.0, trivial prod/q=119047.6, bound=9.64e+08, ratio=0.0000
+d=42 P=(3000, 2500, 4000): max_C M=899913.0, trivial prod/q=17006802.7, bound=1.07e+11, ratio=0.0000
+d=42 P=(20000, 15000, 30000): max_C M=268984315.0, trivial prod/q=5102040816.3, bound=3.15e+13, ratio=0.0000
+d=70 P=(500, 700, 600): max_C M=4173.0, trivial prod/q=42857.1, bound=5.56e+08, ratio=0.0000
+d=70 P=(3000, 2500, 4000): max_C M=506284.0, trivial prod/q=6122449.0, bound=3.74e+10, ratio=0.0000
+d=70 P=(20000, 15000, 30000): max_C M=151063830.0, trivial prod/q=1836734693.9, bound=1.05e+13, ratio=0.0000

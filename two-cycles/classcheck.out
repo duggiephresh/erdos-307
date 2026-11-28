@@ -1,0 +1,10 @@
+(A) class claim, 300 random squarefree m < 3000, primes p <= 1000000
+ l   #(l|N)     valid-frac  1/l      legendre-frac  class-mismatches
+ 2   3217840    0.50007     0.50000  0.50007        0
+ 3   4354523    0.33334     0.33333  0.33334        0
+ 5   3783566    0.20001     0.20000  0.39997        0
+ 7   2915361    0.14292     0.14286  0.42852        0
+ 11  1851302    0.09077     0.09091  0.45444        0
+ 13  1620977    0.07706     0.07692  0.46179        0
+(B) identity [n==N/l mod l] <=> [l | N'-n] for l||N, squarefree n<=1000000: 1136207 checks, 0 mismatches
+(C) squarefree n<=1000000, sigma(n)>1, N=n' squarefree, (n,N)=1: 10331; valid at all l<=50 dividing N: 6195 (0.59965); per-n model avg prod_{l<=50, l not| n}(1-(1/l)(1-1/l)) = 0.56887

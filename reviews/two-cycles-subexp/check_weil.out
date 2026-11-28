@@ -1,0 +1,5 @@
+d=77 P=3000: max |S|/claimed-bound=0.871   max |S|/sqrt(q1) (q1>=d^2/4)=1.49
+d=65 P=500: max |S|/claimed-bound=0.818   max |S|/sqrt(q1) (q1>=d^2/4)=1.12
+d=210 P=2000: max |S|/claimed-bound=0.617   max |S|/sqrt(q1) (q1>=d^2/4)=1.09
+d=143 P=10000: max |S|/claimed-bound=0.894   max |S|/sqrt(q1) (q1>=d^2/4)=1.76
+d=210 P=300: max |S|/claimed-bound=0.399   max |S|/sqrt(q1) (q1>=d^2/4)=0.25
