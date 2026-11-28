@@ -1,0 +1,98 @@
+# Prior art
+
+What other people did that this repository uses, extends or overlaps. Claim IDs refer to `CLAIMS.md`. "Read"
+means the primary source was read by an agent; "second-hand" means it was not, and is labelled where it matters.
+If you know of prior work we missed, please open an issue: missing credit is a bug.
+
+## V. Bonfioli: the foundation
+
+*On the equation n″ = n and Erdős Problem #307*, paper and Lean development, github.com/ElVec1o/erdos307
+(we read version 1.76.2, 18 October 2026, commit 36c3b79; Zenodo concept DOI 10.5281/zenodo.20684626).
+Read in full by several agents. **Most of this repository stands on it.** The following are his, not ours:
+
+- **The frame** (thm:structure, thm:frame): Σ 1/p is in lowest terms, so a solution is exactly A(P) = M(Q),
+  A(Q) = M(P), P ∩ Q = ∅; one side determines the other. Lean: `rigidity_coprime`, `solution_structure`.
+  Used in C2, C7, C8, C14, C23, C30.
+- **The barrier** (thm:barrier, prop:close59): any solution has \|P ∪ Q\| ≥ 59, then ≥ 60, with product bounds;
+  the coprime variant inherits ≥ 60 (Cor. coprime60). Lean: `erdos307_barrier_closed`, `erdos307_sixty`. C3.
+- **No families** (prop:nofamily and the any-shape strengthening), compactness (prop:levelfinite), the circle
+  method having no main term, Bateman–Horn being inapplicable, and the heuristic f(1)·log X with its
+  calibration. C4, C6, C8. Our C4 is a Lean proof of a coprime-variant version; our C6 constant differs from his
+  calibration and is under discussion with him.
+- **The bridge** to the arithmetic derivative (a solution ⇔ a non-trivial 2-cycle of n ↦ n′), and the
+  identification of #307 with Ufnarovski–Åhlander's Conjecture 4 (2003). Section E of CLAIMS.md works on his
+  bridge.
+- **The ring cycles**: #307 as twisted-derivative 2-cycles over ℤ[i] (sixteen cycles), ℤ[√−2], ℤ[ω] and real
+  quadratic rings, with existence over all of these. C15 is his result; two of our examples are his cycles,
+  re-found.
+- **Conjugation descent** of conjugation-stable cycles to ℤ, and the remark that infinitude in rank-zero rings
+  would need a Bateman–Horn/Schinzel-type input. Our tiny O₋₁₁ example (C19) is conjugation-stable, so inside
+  this framework.
+- **The unit-rank dichotomy** (finite unit group: isolated solutions; positive rank: curves), and "cycles do not
+  breed" (no multiplicative transport (ca, cb)). Our extension theorem (C16) is additive and different.
+
+We do not redistribute his files.
+
+## T. B. Hughes and N. Mavrotheris: the prime case of the length laws
+
+- T. B. Hughes, *How Many Prime Factors Could a Counterexample to Giuga's Conjecture Have?*, Palomar registry
+  PALOMAR-2026-11-26-000006 (read: the paper's Prop. 14 and the Lean `giuga_card_mod_eight`,
+  `giuga_reciprocity_rule` in its Challenge.lean). Proves ω(n) ≡ v + 1 (mod 8) for the prime-factor set of an
+  odd Giuga number, by reciprocity.
+- N. Mavrotheris, Zenodo 10.5281/zenodo.22085830 (August 2026; read): odd primary pseudoperfect numbers have
+  ≥ 16 and odd Giuga numbers ≥ 18 prime factors, via ω(n) ≡ a − μ (mod 8) over prime divisors.
+
+Both state the laws for **prime** factors only. C37–C40 extend the argument to pairwise-coprime odd terms
+(Jacobi for Legendre symbols); C41 is their result, re-proved in our Lean. Our first draft claimed C37 as new
+before this was found; the correction is in `CHANGELOG.md`.
+
+## L. Mirsky (1949)
+
+L. Mirsky, Amer. Math. Monthly 56 (1949), 17–19: primes p with p + a squarefree (the squarefree-shifted-primes
+sieve). The proof of C30 is this method applied to n′ = m′p + m, linear in the largest prime p, run uniformly in
+m. What is new in C30, if anything, is noticing the linearity and doing the bookkeeping uniformly.
+
+## Bettin–Molteni–Sanna, Gambini–Tonon–Zaccagnini, Klurman–Munsch–Sun
+
+- S. Bettin, G. Molteni, C. Sanna, "Small values of signed harmonic sums", C. R. Math. 356 (2018), 1062–1074
+  (second-hand, via KMS): the short-interval divisor count.
+- A. Gambini, R. Tonon, A. Zaccagnini, with an addendum by J. Benatar and A. Nishry, Rend. Sem. Mat. Univ. Pol.
+  Torino 78 (2020), 125–141, arXiv:1911.11969 (read): a local limit theorem for random-sign sums of 1/p_n.
+- O. Klurman, M. Munsch, Y. Sun, arXiv:2605.04694 (May 2026; read): small-ball lower bounds at the same
+  exp(−c N^{1/3}) scale.
+
+All three reach the N^{1/3} scale. C9 is a modest extension (0/1 subsets, Gaussian main term, explicit
+constants); C11 explains why size-based arguments stop there.
+
+## G. Halász
+
+- G. Halász, "Estimates for the concentration function of combinatorial number theory and probability",
+  Period. Math. Hungar. 8 (1977): the level-set lemma. Theorem M (C12) is a uniform-in-k case of it, with explicit
+  constants; the referee rates its novelty modest / folklore.
+- Halász's mean-value theorem for multiplicative functions (1968) is the input of C33.
+
+## Barbeau, Johnson, MathOverflow 320838
+
+MathOverflow question 320838 (read 2026-11-27) asks exactly prime #307. The accepted answer cites Erdős–Graham
+p. 38 and E. J. Barbeau (J. Recreational Math. 9, 1976/77: "unknown"), Barbeau's 101-term set of products of two
+distinct primes with reciprocal sum 1 (Eureka 3, 1977), and A. W. Johnson's 48-term set. C29 uses Johnson's set.
+The unrestricted semiprime problem is solved (Johnson; Watanabe 2020, per Bonfioli); #307 is its rank-one case.
+
+## P. Erdős and R. L. Graham
+
+P. Erdős, R. L. Graham, *Old and New Problems and Results in Combinatorial Number Theory*, Monographies de
+L'Enseignement Mathématique 28 (1980), p. 38: the problem. Listed as Erdős Problem #307 at erdosproblems.com/307
+(the page returned 403 to our fetch tools; its contents, including Cambie's examples with 1 allowed, are
+second-hand).
+
+## Others cited in specific rows
+
+- Ufnarovski–Åhlander, J. Integer Seq. 6 (2003), Art. 03.3.4 (Conjecture 4 = #307).
+- Borwein–Borwein–Borwein–Girgensohn 1996 and Brenton–Hill 1988 (mod-4 length laws; C37).
+- Lenstra, Math. Comp. 42 (1984); Coppersmith–Howgrave-Graham–Nagaraj, Math. Comp. 77 (2008) (C14).
+- Birch 1962; Cook–Magyar 2014 (not read) (C8). Green–Tao 2010, Green–Tao–Ziegler 2012, Kai (C17).
+- Prachar 1958, Hooley 1975 (not read), Nunes 2017 (C34). Feller–Tornier constant ∏(1 − 2/ℓ²) (C32).
+- Meir–Moser rectangle packing and its literature (related to C27, different).
+- Searched for the derivative density and not found: OEIS A328393, A328234, A003415; Pasten (arXiv 2106.16165);
+  Haukkanen–Merikoski–Tossavainen. Not reached: MathSciNet, zbMATH full text, Barbeau 1961, Westrick 2003,
+  Kovič 2012 full texts.
