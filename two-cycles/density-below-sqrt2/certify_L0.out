@@ -1,0 +1,34 @@
+TREE8 certificate, LAYER 0 ; c = 129099/100000 = 1.2909900 ; e1 = 1/1000000 ; k = 1300000
+kappa range of rows W, J, LL: (1/(2c), 11] = (0.3872997, 11]
+
+--- common closed forms (exact) ---
+LL  (c + 4e1)^2 <= 2              [row LL: 1/(2k) + k - 4e1 >= c]  +0.333334492  OK 
+WIN (c + 4e1)^2 <  2              [z_X >= 2e1 for all k: (H1)s, Pi0 > 8XL] +0.333334492  OK 
+K1  (k-2)e1 - c >= 0              [Lemma 3 error terms, every Count G] +0.009008000  OK 
+D   2 - c > 0                     [row 0]                          +0.709010000  OK 
+H   (M-eta)/6 - c >= 0            [row 1]                          +0.359010000  OK 
+H'  M - 4c > 0                    [row 1]                          +4.836040000  OK 
+H'' M - 2c - eta >= 0             [row 1]                          +7.318020000  OK 
+H3  11 - 3c >= 0                  [row 1]                          +7.127030000  OK 
+L4  1/(2c) > 0                    [Lemma 4(a) on a compact range]  +0.387299669  OK 
+
+--- LAYER 0 closed forms ---
+J2  sqrt(5/3) - (5/3)e1 - c >= 0   [depth j >= 2, Lemma T' alone]  +0.000002782  OK 
+JJ  (sqrt2 + sqrt(3/2))/2 - (7/4)e1 - c >= 0  [both jumpers]       +0.028487467  OK 
+
+--- LAYER 0, JL-S1 (Y of type S1, X light for W_Y): three branches by mu = kappa_Y (Facts L, N, N') ---
+JL-S1-B   (mu >= B_X): 1754 boxes, all PASS (min margin at kappa ~ 0.773727) +0.000000003  OK 
+JL-S1-Aii (mu <= A_X, mu + tau >= B_X): 2192 boxes, all PASS (min margin at kappa ~ 0.775751) +0.000000013  OK 
+JL-S1-Ai  (mu + tau <= A_X): 101 passing + 8 empty boxes, all PASS +0.000029859  OK 
+
+--- LAYER 0, JL-M2 (j = 1, |Pi| >= 2): 5-D box certificate (kappa, mu, rho, pi, tau) ---
+JL-M2 7523 passing boxes + 5489 infeasible boxes, all PASS         +0.000251866  OK 
+
+--- binding check (Layer 0): the three binding inequalities at c + 10^-5 and c + 10^-4 ---
+  c = 1.291000 : J2 -7.22e-06  S1-B(k=0.7746) -8.00e-06  S1-Aii(k=0.7746) -1.08e-05
+  c = 1.291090 : J2 -9.72e-05  S1-B(k=0.7746) -9.80e-05  S1-Aii(k=0.7746) -1.46e-04
+ceiling of Layer 0 (e1 -> 0): sqrt(5/3) = 1.2909944, set simultaneously by J2 (depth >= 2: 1/(2k) + 5k/6),
+  JL-S1-B ((2/3)T' + (1/3)CJ at mu = kappa: 1/(2k) + 5k/6) and JL-S1-Aii ((3/2)/(2k) + 5k/4 >= 3c/2), all at
+  kappa = sqrt(3/5) = 0.7745967.  Next: JL-M2 (> 1.30), JJ (sqrt2 + sqrt(3/2))/2 = 1.3194792, LL sqrt 2.
+
+RESULT: ALL PASS

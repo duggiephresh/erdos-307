@@ -1,0 +1,64 @@
+c = 1113/1000 = 1.1130 (> c* = 1.1123724), band beta = 0.9999951: w1 = 0.613008, w2 = 0.815637, z0 = 0.202630
+  3w2 - 4w1 = -0.005118 (< 0: B^3 < A^4 in this band; all four TREE4 inequalities fail)
+  TREE4 values: S3 = -0.005118  SB1 = -0.001272  LJ1 = -0.002551  JJ = -0.002559
+  Why together: c = K + w1 - e1 + (tiny) by the definition of w1, so each is a positive multiple of 3w2 - 4w1 (+ O(e1)):
+     SB1 = (3w2-4w1)/4 + d, LJ1 = (3w2-4w1)/2 + d, JJ = (3w2-4w1)/2, S3 = 3w2-4w1, with d = K - c + w1 = +7.50e-06
+
+=== SB1 extremal: a of type S1, tau = 0, P = q = B^(1/2) (row 5) ===
+  X: no divisor in [w1, w2+e1]: True ; X_{<=B} >= A: True
+  Lemma U: depth j = 1, m = 1, jump primes [0.408019], t = [] (level 0.000000), Pi = [0.407919] ; Lemma S' type (TREE3): S1
+  Lemma 1 at every cutoff: True (tightest slack -1.00e-07 at level 0.000000)
+    TREE4 Lemma N (f <= Pi^(1/2)): K + tau + rho + max(0, pi/2 - tau)                            1.111978  (vs c: -0.001022)
+    Lemma N' (symmetric pin; exact best divisor): K + tau + rho + max_f min(phi, pi - phi)       1.111978  (vs c: -0.001022)
+    N_r (modulus t*r, r = largest mid prime): K + tau + mu + best pin                            1.316867  (vs c: +0.203867)
+    Sigma (count a, d' = b_{<P}, smoothness mu = max mid): (pi - tau) + 1/(2 mu)                 1.223702  (vs c: +0.110702)
+    Lemma N' guaranteed for every consistent b: K + rho + pi/2 + tau/2                           1.111978  (vs c: -0.001022)
+
+=== LJ1 extremal: X of type S1, tau = w1 - w2/2, P = q = B^(1/2), Y light (row 8) ===
+  X: no divisor in [w1, w2+e1]: True ; X_{<=B} >= A: True
+  Lemma U: depth j = 1, m = 1, jump primes [0.408019], t = [0.204889] (level 0.204889), Pi = [0.407919] ; Lemma S' type (TREE3): S1
+  Lemma 1 at every cutoff: True (tightest slack -1.00e-07 at level 0.000000)
+    TREE3 8a two-pin: K + w2 - tau (G >= w2 - tau; exact G at this point)                        1.112707  (vs c: -0.000293)
+    TREE4 Lemma N: K + tau + rho + max(0, pi/2 - tau)                                            1.112907  (vs c: -0.000093)
+    Lemma N' (symmetric pin, exact best divisor): K + tau + rho + max_f min(phi, pi - phi)       1.316867  (vs c: +0.203867)
+    Lemma N' guaranteed for every Lemma-1/7-consistent Y: K + rho + pi/2 + tau/2                 1.214422  (vs c: +0.101422)
+    TREE5 row 8 (S1) guaranteed: max(two-pin, Lemma N') >= K + 5w2/6                             1.179698  (vs c: +0.066698)
+
+  [JJ] t_Y level 0.204109: TREE3 needs t_Y > B/A (level 0.202630) and t_Y < A/q_Y (level 0.204989): interval nonempty: True
+
+=== JJ extremal: X (tau=0, rho=3w2/4, pi=w2/4), Y (tau=w2/4, P=q=B^(1/2)), both S1 (row 9) ===
+  X: no divisor in [w1, w2+e1]: True ; X_{<=B} >= A: True
+  Lemma U: depth j = 1, m = 1, jump primes [0.611728], t = [] (level 0.000000), Pi = [0.204009] ; Lemma S' type (TREE3): S1
+  Lemma 1 at every cutoff: True (tightest slack -1.00e-07 at level 0.000000)
+    count Y, Lemma N' with X's modulus t_X q_X: K + tauX + rhoX + best pin on Y_{<P_X}           1.213733  (vs c: +0.100733)
+    count X, Lemma N' with Y's modulus t_Y q_Y: K + tauY + rhoY + best pin on X_{<P_Y}           1.112128  (vs c: -0.000872)
+    guaranteed: count Y: K + rhoX + piX/2 + tauX/2 ; count X: K + rhoY + piY/2 + tauY/2 (max)    1.214033  (vs c: +0.101033)
+    closed-form lower bound used in TREE5 (JJ'): K + 7w2/8                                       1.213683  (vs c: +0.100683)
+  (the second jumper Y also checked: )
+   Y: Lemma U depth 1, m = 1, no divisor in [w1, w2+e1] (chain divisors as the interval [0, tau_Y]): True
+
+=== S3 boundary (a): j = 1, m = 3: q -> A, P1,P2,P3 -> B/q (exists iff 3(w2-w1) < w1, i.e. B^3 < A^4) ===
+  X: no divisor in [w1, w2+e1]: True ; X_{<=B} >= A: True
+  Lemma U: depth j = 1, m = 3, jump primes [0.612908], t = [] (level 0.000000), Pi = [0.20283, 0.20293, 0.20303] ; Lemma S' type (TREE3): None
+  Lemma 1 at every cutoff: True (tightest slack -1.00e-07 at level 0.000000)
+    Lemma N' (modulus t*q, symmetric pin): K + rho + max_f min(phi, pi0 - phi)                   1.214322  (vs c: +0.101322)
+    universal lower bound for non-S1 (SB2): K + w2 - w1/4                                        1.162385  (vs c: +0.049385)
+
+=== S3 boundary (b): depth 3: q, q', q'' -> B/A (exists iff 3 z0 < w1, i.e. B^3 < A^4) ===
+  X: no divisor in [w1, w2+e1]: True ; X_{<=B} >= A: True
+  Lemma U: depth j = 3, m = 1, jump primes [0.206948, 0.20303, 0.20293], t = [] (level 0.000000), Pi = [0.20283] ; Lemma S' type (TREE3): None
+  Lemma 1 at every cutoff: True (tightest slack -1.00e-07 at level 0.000000)
+    Lemma N' (modulus q q' q'', symmetric pin): K + (rho1+rho2+rho3) + max_f min(phi, pi0 - phi) 1.212263  (vs c: +0.099263)
+    universal lower bound for non-S1 (SB2): K + w2 - w1/4                                        1.162385  (vs c: +0.049385)
+
+Summary: at all four extremal configurations some TREE5 count saves > c; the four TREE4 inequalities vanish together because
+each is a multiple of 3w2 - 4w1 once c = K + w1 - e1 is substituted; SB1, LJ1, JJ share the balanced S1 jumper P = q = B^(1/2)
+(t = 1, resp. t = A/B^(1/2), which equals B/A exactly when B^3 = A^4); S3 is a different family (new jumper types).
+
+=== limit configuration for (2c-1)^2 -> 2 (row 7, both light), beta = 1 ===
+  c = 12071/10000: w1 = 0.707110, w2 = 0.707094 (z0 = -0.000016); level f_a = 0.353557, f_b = 0.353557; Lemma 1 at every cutoff: True (slack -1.0e-07)
+    every count of the present shapes: K + modulus + pins <= K + w2 + 2e1 = 1.207111  vs c = 1.207100  (+0.000011)
+    (modulus | other small part: level <= 0.353557, pins <= full counted small part 0.353557; or modulus containing a prime above B: level <= z_cut = w2 + 2e1 by (H1), and then no pin cutoff above the tiny primes)
+  c = 121/100: w1 = 0.710010, w2 = 0.704205 (z0 = -0.005805); level f_a = 0.352113, f_b = 0.352113; Lemma 1 at every cutoff: True (slack -1.0e-07)
+    every count of the present shapes: K + modulus + pins <= K + w2 + 2e1 = 1.204223  vs c = 1.210000  (-0.005777)
+    (modulus | other small part: level <= 0.352113, pins <= full counted small part 0.352113; or modulus containing a prime above B: level <= z_cut = w2 + 2e1 by (H1), and then no pin cutoff above the tiny primes)

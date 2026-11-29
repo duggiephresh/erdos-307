@@ -1,0 +1,57 @@
+A. R1 = 0.660426142754091 (< r1), R2 = 1.514173857245909 (> r2); tight to 2e-15
+   bands: 170751, from 0.660421143 to 1.514171143; covers [R1-eps, R2]: True
+
+B. all 170751 band ends, exact (17s):
+   F   b/2+1/(2zc)-c>=0                       min +0.000000000 at beta=0.660431
+   Fg  0<c-1/(2zc)<=11                        min +0.330207340 at beta=0.660421
+   I1  z0-3e1>0                               min +0.252754762 at beta=0.900751
+   S3  3w2-4w1>=0                             min +0.202792102 at beta=0.977461
+   JJ  3w2/2-2w1>0                            min +0.101396051 at beta=0.977461
+   JJ2 2w2-5w1/2>0                            min +0.230400929 at beta=0.960126
+   JJ3 3w2-4w1>0                              min +0.202792102 at beta=0.977461
+   LJ1 s+3w2/2-w1-c>=0                        min +0.101403435 at beta=0.977461
+   LJ2 s+5z0/2-c>=0                           min +0.072465036 at beta=0.990601
+   SA  z0-dmin-e1>0                           min +0.000150807 at beta=1.116071
+   IIa w1+s-c>=0                              min +0.000004268 at beta=0.660421
+   IIb2 dmin+1/(2w1)-c>=0                     min +0.000010000 at beta=0.796871
+   IIIb w2+s-c>=0                             min +0.252791681 at beta=0.900746
+   wb  b-w1>0 (row 8a remark)                 min +0.326903562 at beta=0.707106
+   w1>0                                       min +0.330217340 at beta=0.660421
+   lev w2+e1<=3.09 (min(.,3.09) harmless)     min +1.575842366 at beta=1.514171
+   failures: 0
+
+C. continuous beta in [R1-eps, R2+eps]: certified with 244 boxes (17s). Box lower bounds (min over boxes):
+   I1       >= +0.220679586  (box [0.8738606, 0.9272204])
+   IIIb     >= +0.220716678  (box [0.8738606, 0.9272204])
+   JJ       >= +0.057032429  (box [0.8738606, 0.9272204])
+   JJ2      >= +0.167387223  (box [0.8738606, 0.9272204])
+   LJ1      >= +0.057039522  (box [0.8738606, 0.9272204])
+   LJ2      >= +0.003717158  (box [0.8738606, 0.9272204])
+   S3/JJ3   >= +0.114064859  (box [0.8738606, 0.9272204])
+   SA       >= +0.000000325  (box [1.1116871, 1.1118956])
+   wb       >= +0.224881930  (box [0.6604211, 0.7671409])
+   F: on [r1,r2] z_cut = 1/(2c-b) and b/2+(2c-b)/2 = c identically; outside, z_cut = b and b/2+1/(2b) >= c iff
+      f(b) >= 0 (b<=r1 or b>=r2): exact identity, no box needed.  IIa: = e1 - eps/(2b(b+eps)) > 0 iff 2b(b+eps)>eps/e1 = 1/2,
+      true for b >= R1-eps = 0.6604.  IIb2: d_min >= c - 1/(2w1) + e1 by definition, so IIb2 >= e1 > 0.
+
+D. at c = 10874/10000: min over a 1e-6 grid near 1.116 of SA = -3.499724e-04 at beta = 1.116117 (negative: Step 1 of Sigma* fails)
+   float bracket of the SA ceiling (e1 = 1e-5): c* ~ 1.0873301
+
+E. side conditions:
+   K1 (k-2)e1 >= c                                                OK 3.09998
+   K2 k e1 > 2(w2max+e1)                                          OK (3.1, 3.028315267390209)
+   lambda = w2max+e1 (Lemma 3 range, fixed)                       OK 1.5141576336951046
+   E  eps/(2b0^2) < e1                                            OK 5.73189296541366e-06
+   Lemma 4 t in [w1min, R2+eps] compact positive                  OK (0.33021733952747495, 1.514178857245909)
+   T3: 1/(2c) < R1-eps                                            OK 0.4598546859192495
+   T3: l0-0.1 > 0 and 1/(2(l0-0.1)) > c                           OK 1.3894497405883406
+   H: M-3c>=c, M-5c-eta>=c, M-2c-eta>=0, 3c<=11 (M=10, eta=1/10)  OK (5.6508, 3.3762)
+   discard 2 > c                                                  OK None
+   Prop F gamma = b/2 in (0, 11]                                  OK None
+
+F. lattice check of the 8a / 8b minimisations (exact, N=60 per axis):
+   8a: min of G - max(w2-tau, 3w2/2-w1) over lattice = +0.000e+00 (beta=0.6604)  [>= 0 expected]
+   8b: min of (h without t) + pi0/2 - 5z0/2 over lattice = +0.000e+00 (beta=0.6604, S2)  [>= 0 expected]
+
+RESULT: ALL PASS   (42s)
+nice -n 19 python3 -I -B ref_main_cert.py  29.43s user 0.06s system 70% cpu 42.016 total

@@ -1,0 +1,21 @@
+G1 integers: subsets 2..7 of first 17 primes x 96 (A,B)            jumpers       0  violations 0
+   (j,m) types: 
+   controls (must be > 0): K1(0.76) 0  K2(D0>B^2/A) 0  K3(q1..qj>B) 0  K4(depth>=3) 0
+   mutation (p0 := max prime of t): 0 mutated, 0 pass T1-T4 (must be < mutated)
+G2 integers: constructed nested jumpers, A ~ 1e9..1e18, B/A-1 in [1e-4, 1] jumpers       0  violations 0
+   (j,m) types: 
+   controls (must be > 0): K1(0.76) 0  K2(D0>B^2/A) 0  K3(q1..qj>B) 0  K4(depth>=3) 0
+   mutation (p0 := max prime of t): 0 mutated, 0 pass T1-T4 (must be < mutated)
+G3 integers: random subsets 3..11 of primes < 5000, random (A,B)   jumpers       0  violations 0
+   (j,m) types: 
+   controls (must be > 0): K1(0.76) 0  K2(D0>B^2/A) 0  K3(q1..qj>B) 0  K4(depth>=3) 0
+   mutation (p0 := max prime of t): 0 mutated, 0 pass T1-T4 (must be < mutated)
+G4 levels: A = 1, z0 in [1e-6, 0.9], depth <= 10, m <= 8 gap primes jumpers    3332  violations 0
+   (j,m) types: (1, 1):263, (1, 2):109, (1, 3):57, (1, 4):23, (1, 5):16, (1, 6):14, (1, 7):10, (1, 8):7, (1, 9):1, (2, 1):346, (2, 2):108, (2, 3):33, (2, 4):16, (2, 5):16, (2, 6):13, (2, 7):11, (2, 8):7, (2, 9):1, (3, 1):397, (3, 2):95, (3, 3):27, (3, 4):11, (3, 5):13, (3, 6):7, (3, 7):6, (3, 8):4, (4, 1):348, (4, 2):72, (4, 3):17, (4, 4):10, (4, 5):10, (4, 6):8, (4, 7):5, (5, 1):307, (5, 2):65, (5, 3):16, (5, 4):12, (5, 5):6, (5, 6):3, (5, 7):1, (6, 1):273, (6, 2):41, (6, 3):18, (6, 4):4, (6, 5):1, (7, 1):179, (7, 2):32, (7, 3):7, (7, 4):1, (7, 5):1, (8, 1):144, (8, 2):18, (8, 3):5, (8, 4):1, (9, 1):99, (9, 2):14, (9, 3):2, (9, 4):1
+   controls (must be > 0): K1(0.76) 27  K2(D0>B^2/A) 1488  K3(q1..qj>B) 3332  K4(depth>=3) 2281
+   mutation (p0 := max prime of t): 1503 mutated, 0 pass T1-T4 (must be < mutated)
+   min T4 slack (levels) 7.272e-04 ; min z0 = B - A 1.000e-06
+G5 levels: extremal families (balanced S1, balanced S2, deep chains at B/A) jumpers       0  violations 0
+   (j,m) types: 
+   controls (must be > 0): K1(0.76) 0  K2(D0>B^2/A) 0  K3(q1..qj>B) 0  K4(depth>=3) 0
+   mutation (p0 := max prime of t): 0 mutated, 0 pass T1-T4 (must be < mutated)

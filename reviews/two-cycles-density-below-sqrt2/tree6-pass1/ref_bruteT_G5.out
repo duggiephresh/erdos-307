@@ -1,0 +1,21 @@
+G1 integers: subsets 2..7 of first 17 primes x 96 (A,B)            jumpers       0  violations 0
+   (j,m) types: 
+   controls (must be > 0): K1(0.76) 0  K2(D0>B^2/A) 0  K3(q1..qj>B) 0  K4(depth>=3) 0
+   mutation (p0 := max prime of t): 0 mutated, 0 pass T1-T4 (must be < mutated)
+G2 integers: constructed nested jumpers, A ~ 1e9..1e18, B/A-1 in [1e-4, 1] jumpers       0  violations 0
+   (j,m) types: 
+   controls (must be > 0): K1(0.76) 0  K2(D0>B^2/A) 0  K3(q1..qj>B) 0  K4(depth>=3) 0
+   mutation (p0 := max prime of t): 0 mutated, 0 pass T1-T4 (must be < mutated)
+G3 integers: random subsets 3..11 of primes < 5000, random (A,B)   jumpers       0  violations 0
+   (j,m) types: 
+   controls (must be > 0): K1(0.76) 0  K2(D0>B^2/A) 0  K3(q1..qj>B) 0  K4(depth>=3) 0
+   mutation (p0 := max prime of t): 0 mutated, 0 pass T1-T4 (must be < mutated)
+G4 levels: A = 1, z0 in [1e-6, 0.9], depth <= 10, m <= 8 gap primes jumpers       0  violations 0
+   (j,m) types: 
+   controls (must be > 0): K1(0.76) 0  K2(D0>B^2/A) 0  K3(q1..qj>B) 0  K4(depth>=3) 0
+   mutation (p0 := max prime of t): 0 mutated, 0 pass T1-T4 (must be < mutated)
+G5 levels: extremal families (balanced S1, balanced S2, deep chains at B/A) jumpers   15800  violations 0
+   (j,m) types: (1, 1):6719, (1, 2):6740, (2, 1):553, (3, 1):409, (4, 1):303, (5, 1):228, (6, 1):191, (7, 1):146, (8, 1):129, (9, 1):382
+   controls (must be > 0): K1(0.76) 7665  K2(D0>B^2/A) 15800  K3(q1..qj>B) 15800  K4(depth>=3) 1788
+   mutation (p0 := max prime of t): 3319 mutated, 0 pass T1-T4 (must be < mutated)
+   min T4 slack (levels) 3.010e-10 ; min z0 = B - A 7.510e-06

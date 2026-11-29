@@ -1,0 +1,38 @@
+MAIN (B^3 >= A^4): expect 0 typing failures and 0 violations of gap facts, (N1), (N2)
+  [int exhaustive, subsets<=6 of 14 primes] typed: {'S1': 1242, 'T': 4} ; on B^3=A^4: {'S1': 751}
+     typing failures / violations: 0
+     min (N2) slack in log A units: {'S1': '2.470e-02', 'T': '7.329e-02'}
+     control C1 (h instead of d, S1) fails: 520 ; control C2 (sharper constant) fails: {}
+  [int targeted (Miller-Rabin primes, A up to 1e9)] typed: {'S1': 12860, 'T': 1669, 'S2': 2849} ; on B^3=A^4: {'T': 1320, 'S1': 6414, 'S2': 2072}
+     typing failures / violations: 0
+     min (N2) slack in log A units: {'S1': '4.921e-05', 'T': '4.696e-04', 'S2': '2.250e-05'}
+     control C1 (h instead of d, S1) fails: 6552 ; control C2 (sharper constant) fails: {'S1': 6985, 'S2': 328, 'T': 50}
+  [levels exhaustive grid] typed: {'S1': 8603, 'T': 32, 'S2': 94} ; on B^3=A^4: {'S1': 5707, 'T': 30, 'S2': 88}
+     typing failures / violations: 0
+     min (N2) slack in log A units: {'S1': '2.778e-02', 'T': '5.556e-02', 'S2': '4.167e-02'}
+     control C1 (h instead of d, S1) fails: 3322 ; control C2 (sharper constant) fails: {}
+  [levels random clustered (D = 10^6)] typed: {'S1': 2284, 'S2': 164, 'T': 132} ; on B^3=A^4: {}
+     typing failures / violations: 0
+     min (N2) slack in log A units: {'S1': '6.600e-05', 'S2': '9.782e-03', 'T': '8.256e-03'}
+     control C1 (h instead of d, S1) fails: 1245 ; control C2 (sharper constant) fails: {'S1': 168, 'S2': 1, 'T': 1}
+
+CONTROL C3 (B^3 < A^4): typing must fail somewhere
+  C3 sample n = 2*3*5*29, A = 31, B = 54.87 (B^3 < A^4): ('FAIL', 'm=3')
+  [int exhaustive, subsets<=6 of 14 primes CONTROL] typed: {'S1': 1728, 'S2': 2, 'T': 16} ; on B^3=A^4: {}
+     typing failures / violations: 0
+     min (N2) slack in log A units: {'S1': '9.489e-03', 'S2': '1.515e-01', 'T': '8.771e-02'}
+     control C1 (h instead of d, S1) fails: 851 ; control C2 (sharper constant) fails: {'S1': 107}
+  [int targeted (Miller-Rabin primes, A up to 1e9) CONTROL] typed: {'S2': 2196, 'S1': 6650, 'T': 1392} ; on B^3=A^4: {}
+     typing failures / violations: 0
+     min (N2) slack in log A units: {'S2': '2.839e-05', 'S1': '1.431e-04', 'T': '2.979e-02'}
+     control C1 (h instead of d, S1) fails: 3202 ; control C2 (sharper constant) fails: {'S1': 3322, 'S2': 113}
+  [levels exhaustive grid CONTROL] typed: {'S1': 9865, 'T': 195, 'S2': 503} ; on B^3=A^4: {}
+     typing failures / violations: 0
+     min (N2) slack in log A units: {'S1': '2.778e-02', 'T': '6.944e-02', 'S2': '4.167e-02'}
+     control C1 (h instead of d, S1) fails: 4397 ; control C2 (sharper constant) fails: {}
+  [levels random clustered (D = 10^6) CONTROL] typed: {'S1': 2579, 'T': 670, 'S2': 381} ; on B^3=A^4: {}
+     typing failures / violations: {'m=3': 7, "M' > 1": 1, "m'=2": 4}
+     min (N2) slack in log A units: {'S1': '6.457e-04', 'T': '5.104e-02', 'S2': '7.730e-03'}
+     control C1 (h instead of d, S1) fails: 1382 ; control C2 (sharper constant) fails: {'S1': 114, 'S2': 5}
+
+RESULT main-run violations + typing failures = 0

@@ -1,0 +1,13 @@
+zcut_is_1/(2c0-b)                             -0.000043 at beta=0.75424
+I1 w2-w1>0                                    +0.360764 at beta=0.86156
+I2 z0-0.0764-2(w1-z0)                         +0.000012 at beta=0.99263
+I3a z0-0.0363-2dmin                           +0.000037 at beta=1.19155
+I3b z0-0.0941-(w1-z0)-dmin                    +0.000043 at beta=1.07175
+I4 (1/2b+f)-c0-0.0765                         +0.000012 at beta=0.99263
+IIa w1+1/(2(b+eps))-c0                        +0.000012 at beta=0.75424
+IIb2 dmin+1/(2w1)-c0                          +0.000100 at beta=0.89393
+forced b/2+1/(2zcut)-c0                       +0.000000 at beta=0.75424
+IIIb w2+1/(2(b+eps))-c0                       +0.360797 at beta=0.86151
+IIIb-fallback min(w2,2z0)+1/(2(b+eps))-c0     +0.227472 at beta=0.96531
+window z0>e1 (greedy/Lemma3 margins)          +0.360664 at beta=0.86156
+Lemma3 needs d<=e^S: w2+e1-1                  -0.325557 at beta=1.32566

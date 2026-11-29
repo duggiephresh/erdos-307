@@ -1,0 +1,38 @@
+LAYER D1  c = 686/625 ; r1 = 0.64513369186203 ; r2 = 1.55006630813796 ; certified range beta in [0.6451286918610, 1.5500663081390]
+
+Part A: grid-free interval certification over all real beta in the range
+  I1   z0-3e1 > 0              CERTIFIED  (3 boxes)   pointwise min ~ +2.2987898e-01 at beta ~ 0.90928
+  S3   3w2-4w1 >= 0            CERTIFIED  (21 boxes)   pointwise min ~ +1.1887477e-01 at beta ~ 0.98670
+  JJ   3w2/2-2w1 > 0           CERTIFIED  (21 boxes)   pointwise min ~ +5.9437384e-02 at beta ~ 0.98670
+  JJ2  2w2-5w1/2 > 0           CERTIFIED  (11 boxes)   pointwise min ~ +1.7697985e-01 at beta ~ 0.96923
+  JJ3  3w2-4w1 > 0             CERTIFIED  (21 boxes)   pointwise min ~ +1.1887477e-01 at beta ~ 0.98670
+  LJ1  s+3w2/2-w1-c >= 0       CERTIFIED  (21 boxes)   pointwise min ~ +5.9444816e-02 at beta ~ 0.98670
+  SB1  s+3w2/4-c >= 0          CERTIFIED  (21 boxes)   pointwise min ~ +2.9726124e-02 at beta ~ 0.98670
+  SB2  s+w2-w1/4-c >= 0        CERTIFIED  (11 boxes)   pointwise min ~ +8.8497265e-02 at beta ~ 0.96923
+  IIIb s+w2-c >= 0             CERTIFIED  (3 boxes)   pointwise min ~ +2.2991595e-01 at beta ~ 0.90928
+  LJ2  s+5(w2-w1)/2-c >= 0     CERTIFIED  (1881 boxes)   pointwise min ~ +2.2633879e-05 at beta ~ 1.00000
+  IIa  w1+s-c = e1 - eps/(2b(b+eps)) >= e1 - eps/(2 LO^2) = +3.9931e-06  OK
+  F    identity on [r1,r2] (z_cut = 1/(2c-beta)); for beta < r1: beta/2+1/(2beta)-c at LO = +3.5068e-06 (decreasing on (0,1))
+  Fg   c-1/(2z_cut) > 0 min at LO: +0.3226 ; Fg2 11-gamma at HI: +10.2250
+  K1 (k-2)e1 = 3.19998 >= c: True ; K2 k e1 = 3.2 > 2(w2max+e1) = 3.100113: True ; lambda = 1.55006
+  E eps/(2 LO^2) = 6.007e-06 < e1 ; T3 threshold 1/(2c) = 0.4555 < LO: True ; H steps M-3c = 6.7072, M-5c-1/10 = 4.4120 >= c: True ; c <= 1.65: True
+  V_CHECK T3: l0-0.1 = 0.3555 > 0, s(l0-0.1) = 1.4063 > c ; Case 3 M-4c = 5.6096
+
+Part B: author band grid, exact minima at band ends
+  bands: 180988
+  LJ2  s+5(w2-w1)/2-c >= 0     min +2.263328832e-05 at beta = 0.999984
+  SB1  s+3w2/4-c >= 0          min +2.972612367e-02 at beta = 0.986719
+  SB2  s+w2-w1/4-c >= 0        min +8.849726495e-02 at beta = 0.969219
+
+Part C: c + 1/10000 and the ceilings
+  at c+1e-4, beta = 1:  LJ2  s+5(w2-w1)/2-c >= 0     = -6.7732e-04
+  at c+1e-4, beta = 1:  SB1  s+3w2/4-c >= 0          = +2.9688e-02
+  at c+1e-4, beta = 1:  SB2  s+w2-w1/4-c >= 0        = +8.9390e-02
+  D1 ceiling 1/2+sqrt(70)/14 (LJ2 at beta=1, (2c-1)^2 = 10/7) = 1.097614304667
+  D2 ceiling 1/2+sqrt(6)/4 (S3=SB1=JJ=LJ1 at beta=1, (2c-1)^2 = 3/2) = 1.112372435695
+    (2c-1)^2 - 10/7 at c = 1.0976: -6.839e-05
+    (2c-1)^2 - 10/7 at c = 1.0977: +4.097e-04
+    (2c-1)^2 - 3/2  at c = 1.1123: -3.548e-04
+    (2c-1)^2 - 3/2  at c = 1.1124: +1.350e-04
+
+RESULT D1: ALL CERTIFIED

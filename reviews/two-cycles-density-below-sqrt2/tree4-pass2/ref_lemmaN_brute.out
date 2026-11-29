@@ -1,0 +1,31 @@
+
+== integers: all subsets (2..7 primes) of the first 15 primes, every maximal window [int] : 9316 instances (B^3>=A^4), 33.7s
+   types: {'S1': 8719, 'S2': 317, 'T': 280}
+   S_viol   0 
+   N1_viol  0 
+   N2_viol  0 
+   min N2 margin S1 (log A units): 0.00214434   at ([2, 3, 41, 43], 258.001, 1762.999)
+   min N2 margin S2 (log A units): 0.0236632   at ([5, 7, 31], 35.001, 154.999)
+   min N2 margin T (log A units): 0.00605031   at ([41, 43, 47], 2021.001, 82860.999)
+   controls: C1 (B^3<A^4) typing fails 873420 / 1203813 ; C2 (4/5, A^{1/5}) fails 3085 ; C3 (d=t) fails 9316 ; C4 (t dropped, N1) fails 614 ; C5 (h, S1) fails 8239
+
+== integers: targeted random (S1/S2/T shapes, primes <= 2e5), every maximal window [int] : 6268 instances (B^3>=A^4), 13.1s
+   types: {'S1': 5248, 'T': 810, 'S2': 210}
+   S_viol   0 
+   N1_viol  0 
+   N2_viol  0 
+   min N2 margin S1 (log A units): 2.29662e-06   at ([3, 7, 15329, 15331, 70061], 1471281.001, 235008898.999)
+   min N2 margin S2 (log A units): 0.000238763   at ([197, 199, 15349], 39203.001, 3023752.999)
+   min N2 margin T (log A units): 0.00649602   at ([59, 61, 67, 4327], 4327.001, 241132.999)
+   controls: C1 (B^3<A^4) typing fails 320765 / 413144 ; C2 (4/5, A^{1/5}) fails 3359 ; C3 (d=t) fails 6268 ; C4 (t dropped, N1) fails 1582 ; C5 (h, S1) fails 3822
+
+== abstract exact levels: clustered at extremal points, every maximal window, corners + 3b=4a boundary [lev] : 67086 instances (B^3>=A^4), 179.1s
+   types: {'S1': 46950, 'T': 11079, 'S2': 9057}
+   S_viol   0 
+   N1_viol  0 
+   N2_viol  0 
+   min N2 margin S1 (log A units): 3.6815e-06   at ([Fraction(461, 200000), Fraction(2507, 1000000), Fraction(2839, 1000000), Fraction(849, 1250), Fraction(135843, 200000), Fraction(93303, 125000), Fraction(4191
+   min N2 margin S2 (log A units): 4.97415e-05   at ([Fraction(703523, 2000000), Fraction(703803, 2000000), Fraction(1274641, 2000000), Fraction(540079, 500000), Fraction(18593, 15625)], Fraction(703663001, 10000
+   min N2 margin T (log A units): 0.00219504   at ([Fraction(271, 200000), Fraction(273, 200000), Fraction(1369, 1000000), Fraction(26173, 200000), Fraction(173123, 1000000), Fraction(159581, 500000), Fraction(
+   controls: C1 (B^3<A^4) typing fails 1604721 / 1859665 ; C2 (4/5, A^{1/5}) fails 27008 ; C3 (d=t) fails 67086 ; C4 (t dropped, N1) fails 32757 ; C5 (h, S1) fails 26979
+exit 0

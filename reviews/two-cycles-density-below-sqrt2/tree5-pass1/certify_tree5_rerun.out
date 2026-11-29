@@ -1,0 +1,73 @@
+LAYER E ; c = 2831/2500 = 1.132400 ; e1 = 1/100000 ; eps = 1/200000 ; k = 340000
+r1 in [0.601052881818, 0.601052881818], r2 in [1.663747118182, 1.663747118182]
+bands: 212540 (beta from 0.60104788 to 1.66374288); cover [R1-eps, R2) which contains (r1, r2): True
+
+per-band inequalities (exact, all 212540 bands):
+  F    beta/2+1/(2zc)-c >= 0              [Prop F, forced supply]          min +0.000000000 at beta=0.601058  OK
+  Fg   gamma=c-1/(2zc) > 0                [Prop F]                         min +0.300519521 at beta=0.601048  OK
+  Fg2  11-gamma >= 0                      [Prop F]                         min +10.168128559 at beta=1.663743  OK
+  zc   beta-z_cut >= 0                    [Prop F, Supply]                 min +0.000000000 at beta=0.601048  OK
+  pos  w1 > 0                                                              min +0.300529521 at beta=0.601048  OK
+  ord  w2-w1 > 0                                                           min +0.154312124 at beta=0.938113  OK
+  I1   z0-3e1 > 0                         [windows, (H2), Pi0 > 8XL]       min +0.154282124 at beta=0.938113  OK
+  SB2  1/(2(b+eps))+w2-w1/4-c >= 0         [Lemma N', non-S1 jumper: rows 5, 8, 9] min +0.000113833 at beta=0.999948  OK
+  L8   1/(2(b+eps))+5w2/6-c >= 0           [row 8, X S1: max(two-pin, Lemma N')] min +0.026326705 at beta=0.988563  OK
+  JJp  1/(2(b+eps))+7w2/8-c >= 0           [row 9, both S1: Lemma N' both ways] min +0.058800135 at beta=0.974998  OK
+  R5A0 4c'-2w2 > 0                        [row 5, a S1, tr<A: denominator] min +0.000050000 at beta=0.601048  OK
+  R5A  2(w2-c')-e1+1/(4c'-2w2)-c >= 0     [row 5, a S1, tr<A: max(N_r, Sigma)] min +0.223387328 at beta=1.052998  OK
+  R5B  1/(2(b+eps))+3w2/4+z0/2-c >= 0      [row 5, a S1, tr>B: Lemma N' with t*q] min +0.039486337 at beta=0.988563  OK
+  IIa  w1+1/(2(b+eps))-c >= 0             [IIa, IIb-1]                     min +0.000003080 at beta=0.601048  OK
+  IIIb w2+1/(2(b+eps))-c >= 0             [row 7 LL count]                 min +0.154319283 at beta=0.938108  OK
+  info TREE4 S3  3w2-4w1  [NOT used]                                       min -0.158903689 at beta=1.018003  info
+  info TREE4 SB1 1/(2(b+eps))+3w2/4-c  [NOT used]                          min -0.039718335 at beta=1.018003  info
+  info TREE4 LJ1 1/(2(b+eps))+3w2/2-w1-c  [NOT used]                       min -0.079444257 at beta=1.018003  info
+  info TREE4 JJ  3w2/2-2w1  [NOT used]                                     min -0.079451844 at beta=1.018003  info
+per-band failures: 0
+
+band-independent conditions:
+  K1  (k-2)e1 >= c   (refereed SUBEXP Lemma 3)                       OK   3.39998
+  K2  k e1 > 2(w2max+e1)   (claim version of Lemma 3)            OK   (3.4, 3.3274507835593563)
+  lambda = w2max+e1 (largest modulus exponent) <= 2              OK   1.6637253917796782
+  E   eps/(2 beta^2) < e1 at smallest beta                       OK   6.920251318147799e-06
+  Lemma 4 levels t in {beta+eps, z_cut} subset [R1-eps, R2+eps] subset [0.6, 1.7] OK   (0.601047881818297, 1.663752118181703)
+  Lemma 4 level mu (Sigma, row 5) in [w2min/2, w1max] subset [0.3, 0.9] OK   (0.3005139409091485, 0.8318827938649076)
+  V_CHECK: l0-0.1 > 0, l0 = 1/(2c) (T3 / Lemma 0 range)          OK   0.3415400918403391
+  V_CHECK: s(l0-0.1) = 1/(2(l0-0.1)) > c (T3)                    OK   1.4639569759023683
+  V_CHECK: Case 3: M-4c > 0                                      OK   5.4704
+  H cases valid for c <= 1.65 (V_CHECK l.30)                     OK   None
+  H step: M-3c >= c                                              OK   6.6028
+  H step: M-5c-eta >= c (Case 2(ii) count 2)                     OK   4.238
+  H step: M-2c-eta >= 0 (Case 2(i) range nonempty)               OK   7.6352
+  H step: 3c <= M+1 (windows <= e^{11S})                         OK   3.3972
+  discard: 2 > c                                                 OK   None
+  T3 threshold 1/(2c) < R1-eps                                   OK   0.4415400918403391
+  first band beta0/2+1/(2beta0) >= c (z_cut = beta there)        OK   4.420193750951569e-06
+
+binding check at c + 1/10000 = 453/400 (every band; the layer must FAIL there):
+  FAILS at c+1e-4: SB2  1/(2(b+eps))+w2-w1/4-c >= 0         [Lemma N', non-S1 jumper: rows 5, 8, 9] min -1.362e-04 at beta = 1.000035
+  ceiling of this layer lies in [2831/2500, 453/400)
+  info TREE4 S3  3w2-4w1  [NOT used] at c = 2831/2500: min -0.158904 at beta = 1.018003 (TREE4-D2 inequality; not used by TREE5)
+  info TREE4 SB1 1/(2(b+eps))+3w2/4-c  [NOT used] at c = 2831/2500: min -0.039718 at beta = 1.018003 (TREE4-D2 inequality; not used by TREE5)
+  info TREE4 LJ1 1/(2(b+eps))+3w2/2-w1-c  [NOT used] at c = 2831/2500: min -0.079444 at beta = 1.018003 (TREE4-D2 inequality; not used by TREE5)
+  info TREE4 JJ  3w2/2-2w1  [NOT used] at c = 2831/2500: min -0.079452 at beta = 1.018003 (TREE4-D2 inequality; not used by TREE5)
+
+reference profile E74 (W <= 1274819/1000000):
+  labelling: sigma_a=0.7586 sigma_b=0.7586; band beta=0.758598; z_cut=0.66392 w1=0.47330 w2=0.66390 z0=0.19060
+  -> case III (rows 7-9; each row saves >= c) ; certified saving >= 1.132400 ; W-value bound 1274819/1000000 ; consistent (saving <= W): True
+  labelling: sigma_a=0.7586 sigma_b=0.7586; band beta=0.758598; z_cut=0.66392 w1=0.47330 w2=0.66390 z0=0.19060
+  -> case III (rows 7-9; each row saves >= c) ; certified saving >= 1.132400 ; W-value bound 1274819/1000000 ; consistent (saving <= W): True
+
+reference profile A2 (W <= 692683/500000):
+  labelling: sigma_a=0.5825 sigma_b=0.8535; band beta=0.853498; z_cut=0.70857 w1=0.54659 w2=0.70855 z0=0.16196
+  -> case IIa (count b, modulus d | a in W_a) ; certified saving >= 1.132407 ; W-value bound 692683/500000 ; consistent (saving <= W): True
+
+RESULT (layer E): all checks PASS. Certified constant c = 2831/2500 = 1.1324
+smallest margins (F, zc, IIa are zero/near-zero BY DEFINITION of z_cut, w1; the rest are structural):
+   +0.000000000  F    beta/2+1/(2zc)-c >= 0              [Prop F, forced supply]  at beta=0.601058
+   +0.000000000  zc   beta-z_cut >= 0                    [Prop F, Supply]  at beta=0.601048
+   +0.000003080  IIa  w1+1/(2(b+eps))-c >= 0             [IIa, IIb-1]  at beta=0.601048
+   +0.000050000  R5A0 4c'-2w2 > 0                        [row 5, a S1, tr<A: denominator]  at beta=0.601048
+   +0.000113833  SB2  1/(2(b+eps))+w2-w1/4-c >= 0         [Lemma N', non-S1 jumper: rows 5, 8, 9]  at beta=0.999948
+   +0.026326705  L8   1/(2(b+eps))+5w2/6-c >= 0           [row 8, X S1: max(two-pin, Lemma N')]  at beta=0.988563
+   +0.039486337  R5B  1/(2(b+eps))+3w2/4+z0/2-c >= 0      [row 5, a S1, tr>B: Lemma N' with t*q]  at beta=0.988563
+exit 0

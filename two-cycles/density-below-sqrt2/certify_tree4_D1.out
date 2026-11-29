@@ -1,0 +1,67 @@
+LAYER D1 ; c = 686/625 = 1.097600 ; e1 = 1/100000 ; eps = 1/200000 ; k = 320000
+r1 in [0.645133691862, 0.645133691862], r2 in [1.550066308138, 1.550066308138]
+bands: 180988 (beta from 0.64512869 to 1.55006369); cover [R1-eps, R2) which contains (r1, r2): True
+
+per-band inequalities (exact, all 180988 bands):
+  F    beta/2+1/(2zc)-c >= 0              [Prop F, forced supply]          min +0.000000000 at beta=0.645139  OK
+  Fg   gamma=c-1/(2zc) > 0                [Prop F]                         min +0.322560839 at beta=0.645129  OK
+  Fg2  11-gamma >= 0                      [Prop F]                         min +10.224968154 at beta=1.550064  OK
+  zc   beta-z_cut >= 0                    [Prop F, Supply]                 min +0.000000000 at beta=0.645129  OK
+  pos  w1 > 0                                                              min +0.322570839 at beta=0.645129  OK
+  I1   z0-3e1 > 0                         [windows, (H2), Pi0 > 8XL]       min +0.229878977 at beta=0.909284  OK
+  S3   3w2-4w1 >= 0  (B^3 >= A^4)         [Lemma S' hypothesis, exact]     min +0.118874766 at beta=0.986719  OK
+  JJ   3w2/2-2w1 > 0                       [row 9 empty: Y of type S1]     min +0.059437383 at beta=0.986719  OK
+  JJ2  2w2-5w1/2 > 0                       [row 9 empty: Y of type S2]     min +0.176979852 at beta=0.969224  OK
+  JJ3  3w2-4w1 > 0                         [row 9 empty: Y of type T]      min +0.118874766 at beta=0.986719  OK
+  LJ1  1/(2(b+eps))+3w2/2-w1-c >= 0        [row 8a: X type S1, X-count]    min +0.059444815 at beta=0.986719  OK
+  SB1  1/(2(b+eps))+3w2/4-c >= 0           [row 5 Sigma*, a of type S1: Lemma N] min +0.029726124 at beta=0.986719  OK
+  SB2  1/(2(b+eps))+w2-w1/4-c >= 0         [row 5 Sigma*, a of type S2/T: Lemma N] min +0.088497265 at beta=0.969219  OK
+  IIa  w1+1/(2(b+eps))-c >= 0             [IIa, IIb-1]                     min +0.000003993 at beta=0.645129  OK
+  IIIb w2+1/(2(b+eps))-c >= 0             [row 7 LL count]                 min +0.229915953 at beta=0.909279  OK
+  ord  w2-w1 > 0                                                           min +0.229908977 at beta=0.909284  OK
+  info SA(TREE3) z0-dmin-e1  [NOT used; informational]                     min -0.050928463 at beta=1.120959  info
+  LJ2  1/(2(b+eps))+5z0/2-c >= 0           [row 8b: X type S2/T, Y-count, modulus h (TREE3)] min +0.000022633 at beta=0.999984  OK
+per-band failures: 0
+
+band-independent conditions:
+  K1  (k-2)e1 >= c   (refereed SUBEXP Lemma 3)                       OK   3.19998
+  K2  k e1 > 2(w2max+e1)   (claim version of Lemma 3)            OK   (3.2, 3.1001000440454654)
+  lambda = w2max+e1 (largest modulus exponent) <= 2              OK   1.5500500220227327
+  E   eps/(2 beta^2) < e1 at smallest beta                       OK   6.006857008967025e-06
+  Lemma 4 levels t in {beta+eps, z_cut} subset [R1-eps, R2+eps] subset [0.6, 1.7] OK   (0.645128691862034, 1.550071308137966)
+  V_CHECK: l0-0.1 > 0, l0 = 1/(2c) (T3 / Lemma 0 range)          OK   0.3555393586005831
+  V_CHECK: s(l0-0.1) = 1/(2(l0-0.1)) > c (T3)                    OK   1.4063140631406315
+  V_CHECK: Case 3: M-4c > 0                                      OK   5.6096
+  H cases valid for c <= 1.65 (V_CHECK l.30)                     OK   None
+  H step: M-3c >= c                                              OK   6.7072
+  H step: M-5c-eta >= c (Case 2(ii) count 2)                     OK   4.412
+  H step: M-2c-eta >= 0 (Case 2(i) range nonempty)               OK   7.7048
+  H step: 3c <= M+1 (windows <= e^{11S})                         OK   3.2928
+  discard: 2 > c                                                 OK   None
+  T3 threshold 1/(2c) < R1-eps                                   OK   0.4555393586005831
+  first band beta0/2+1/(2beta0) >= c (z_cut = beta there)        OK   3.5068104544516363e-06
+
+binding check at c + 1/10000 = 10977/10000 (every band; the layer must FAIL there):
+  FAILS at c+1e-4: LJ2  1/(2(b+eps))+5z0/2-c >= 0           [row 8b: X type S2/T, Y-count, modulus h (TREE3)] min -6.773e-04 at beta = 1.000076
+  ceiling of this layer lies in [686/625, 10977/10000)
+  TREE3 SA z0-dmin-e1 at c = 686/625: min -0.0509 at beta = 1.1210 (negative: TREE3 Sigma* Step 1 unavailable; TREE4 does not use it)
+
+reference profile E74 (W <= 1274819/1000000):
+  labelling: sigma_a=0.7586 sigma_b=0.7586; band beta=0.758599; z_cut=0.69609 w1=0.43850 w2=0.69607 z0=0.25757
+  -> case IIa (count b, modulus d | a in W_a) ; certified saving >= 1.097606 ; W-value bound 1274819/1000000 ; consistent (saving <= W): True
+  labelling: sigma_a=0.7586 sigma_b=0.7586; band beta=0.758599; z_cut=0.69609 w1=0.43850 w2=0.69607 z0=0.25757
+  -> case IIb-1 (count a, modulus d | b in W_b) ; certified saving >= 1.097606 ; W-value bound 1274819/1000000 ; consistent (saving <= W): True
+
+reference profile A2 (W <= 692683/500000):
+  labelling: sigma_a=0.5825 sigma_b=0.8535; band beta=0.853499; z_cut=0.74532 w1=0.51179 w2=0.74530 z0=0.23352
+  -> case IIa (count b, modulus d | a in W_a) ; certified saving >= 1.097607 ; W-value bound 692683/500000 ; consistent (saving <= W): True
+
+RESULT (layer D1): all checks PASS. Certified constant c = 686/625 = 1.0976
+smallest margins (F, zc, IIa are zero/near-zero BY DEFINITION of z_cut, w1; the rest are structural):
+   +0.000000000  F    beta/2+1/(2zc)-c >= 0              [Prop F, forced supply]  at beta=0.645139
+   +0.000000000  zc   beta-z_cut >= 0                    [Prop F, Supply]  at beta=0.645129
+   +0.000003993  IIa  w1+1/(2(b+eps))-c >= 0             [IIa, IIb-1]  at beta=0.645129
+   +0.000022633  LJ2  1/(2(b+eps))+5z0/2-c >= 0           [row 8b: X type S2/T, Y-count, modulus h (TREE3)]  at beta=0.999984
+   +0.029726124  SB1  1/(2(b+eps))+3w2/4-c >= 0           [row 5 Sigma*, a of type S1: Lemma N]  at beta=0.986719
+   +0.059437383  JJ   3w2/2-2w1 > 0                       [row 9 empty: Y of type S1]  at beta=0.986719
+   +0.059444815  LJ1  1/(2(b+eps))+3w2/2-w1-c >= 0        [row 8a: X type S1, X-count]  at beta=0.986719

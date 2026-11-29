@@ -1,0 +1,21 @@
+beta = 1: w1 = 0.632410 w2 = 0.790619 z0 = 0.158209
+   L8   sample min of (max of counts - closed form) = +0.000230
+   JJp  sample min of (max of counts - closed form) = +0.000748
+   R5A  sample min of (max of counts - closed form) = +0.000004
+   R5B  sample min of (max of counts - closed form) = +0.001071
+   S2   sample min of (max of counts - closed form) = +0.010256
+   D2   sample min of (max of counts - closed form) = +0.026842
+beta = 9/10: w1 = 0.576854 w2 = 0.732688 z0 = 0.155834
+   L8   sample min of (max of counts - closed form) = +0.000417
+   JJp  sample min of (max of counts - closed form) = +0.000715
+   R5A  sample min of (max of counts - closed form) = +0.000047
+   R5B  sample min of (max of counts - closed form) = +0.000781
+   S2   sample min of (max of counts - closed form) = +0.008625
+   D2   sample min of (max of counts - closed form) = +0.022159
+beta = 6/5: w1 = 0.715743 w2 = 0.939124 z0 = 0.223380
+   L8   sample min of (max of counts - closed form) = +0.000170
+   JJp  sample min of (max of counts - closed form) = +0.001380
+   R5A  sample min of (max of counts - closed form) = +0.001675
+   R5B  sample min of (max of counts - closed form) = +0.000292
+   S2   sample min of (max of counts - closed form) = +0.006925
+   D2   sample min of (max of counts - closed form) = +0.022778

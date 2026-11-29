@@ -1,0 +1,32 @@
+=== TREE6 rows at beta = 1 (the band of beta = 1) ===
+c = 1.21000 : z_cut 0.704225 w2 0.704205 w1 0.710010 z0 -0.005805 K 0.499998
+    F     +0.000000  ok
+    IIa   +0.000008  ok
+    ord   -0.005805  FAILS
+    I1    -0.005835  FAILS
+    IIIb  -0.005797  FAILS
+    T2    +0.035864  ok
+    T3    +0.039986  ok
+    old LL / Lemma T(i) count with standard variables: K + w2 + 2e1 = 1.204223 (needs c = 1.21000)
+    TREE6 windows fail (z0 <= 3e1) for beta in [0.9206, 1.0862] (grid 1e-4)
+c = 1.22472 : z_cut 0.689922 w2 0.689902 w1 0.724730 z0 -0.034828 K 0.499998
+    F     +0.000000  ok
+    IIa   +0.000008  ok
+    ord   -0.034828  FAILS
+    I1    -0.034858  FAILS
+    IIIb  -0.034821  FAILS
+    T2    +0.000024  ok
+    T3    +0.025266  ok
+    old LL / Lemma T(i) count with standard variables: K + w2 + 2e1 = 1.189919 (needs c = 1.22472)
+    TREE6 windows fail (z0 <= 3e1) for beta in [0.8165, 1.2247] (grid 1e-4)
+
+=== TREE5 Sec. 11 limit configuration (beta = 1, c = 1.21) in the TREE7 tree ===
+kappa_a = kappa_b = 1 ; W_b = W_a = [0.710000, 0.999980]
+a's mid prime 0.704220 + a's largest chain prime 0.209715 = 0.913936 in W_b: True
+=> row W(b): count b (top variables at level 1), modulus that divisor: guaranteed saving c = 1.2100 (with its box as class datum: 1.413936)
+   (old count with standard variables at z_cut: K + w2 + 2e1 = 1.204223 < c)
+
+=== reference profile X1 (unequal bodies 0.5708 / 0.7873) at c = 1.22472 ===
+kappa_a = 0.57083, kappa_b = 0.78727 ; W_b = [0.58961, 0.78725]
+a's body prime + a's tail prime t0: 0.60333 in W_b: True  => row W(b), saving c
+kappa_a < B_b, so a_{<=B_b} contains all but < k primes of a: a is never light w.r.t. W_b (rows W(b)/J(b) only)

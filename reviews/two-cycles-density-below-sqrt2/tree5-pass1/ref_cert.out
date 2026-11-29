@@ -1,0 +1,50 @@
+c = 2831/2500 ; e1 = 1/100000 ; eps = 1/200000
+r1 in [0.601052881818298, 0.601052881818298], r2 in [1.663747118181702, 1.663747118181702]
+
+1. continuous certificate (every beta in [r1-eps-1e-12, r2+eps+1e-12]):
+  SB2   certified on the continuum with    570 boxes; smallest value seen +0.000113837 at beta=0.999894
+  L8    certified on the continuum with    400 boxes; smallest value seen +0.026326832 at beta=0.988935
+  JJp   certified on the continuum with    400 boxes; smallest value seen +0.058800542 at beta=0.975651
+  R5B   certified on the continuum with    400 boxes; smallest value seen +0.039486526 at beta=0.988935
+  R5A0  certified on the continuum with    412 boxes; smallest value seen +0.000050000 at beta=0.601048
+  R5A   certified on the continuum with    412 boxes; smallest value seen +0.223387790 at beta=1.052697
+  IIa   certified on the continuum with    400 boxes; smallest value seen +0.000003080 at beta=0.601048
+  IIIb  certified on the continuum with    400 boxes; smallest value seen +0.154319409 at beta=0.938456
+  I1    certified on the continuum with    400 boxes; smallest value seen +0.154282247 at beta=0.938456
+  Fg    certified on the continuum with    400 boxes; smallest value seen +0.300519521 at beta=0.601048
+
+2. identities (exact, at 2000 rational points incl. the first band and beyond r2):
+  F = max(beta/2+1/(2beta)-c, 0) (so F >= 0, = 0 exactly on [r1, r2]); IIa = e1 - eps/(2beta(beta+eps)); gamma = min(c-1/(2beta), beta/2) > 0: mismatches 0
+  E: eps/(2 lo0^2) = 6.920e-06 < e1: True
+
+3. ceiling: SB2 with eps, e1 -> 0 at beta = 1 is 1/s - 5s/8, s = 2c - 1:
+   c = 2831/2500: s^2 = 1.5997190 (8/5 = 1.6), 1/s - 5s/8 = +1.388e-04
+   c = 453/400: s^2 = 1.6002250 (8/5 = 1.6), 1/s - 5s/8 = -1.112e-04
+   c* = 1/2 + sqrt(10)/5: (2c*-1)^2 = 4*10/25 = 8/5 exactly; f(beta) = 5/(8beta) + 1/(2c-beta) - 5c/4 has f(1) = 1/s - 5s/8 and
+   f'(1) = 1/s^2 - 5/8 = 0 at s^2 = 8/5, f'' > 0: the minimum over beta is at beta = 1 exactly at the ceiling.
+   11324/10000 < c* < 11325/10000: True
+
+4. control: the same continuous certificate at c = 11325/10000 (SB2 must fail):
+  SB2   FAIL on [1.011080583821, 1.011080583900]: lower bound -1.847e-12
+  L8    certified on the continuum with    400 boxes; smallest value seen +0.026124486 at beta=0.988977
+  JJp   certified on the continuum with    400 boxes; smallest value seen +0.058595299 at beta=0.975688
+  R5B   certified on the continuum with    400 boxes; smallest value seen +0.039183007 at beta=0.988977
+  R5A0  certified on the continuum with    412 boxes; smallest value seen +0.000050000 at beta=0.600935
+  R5A   certified on the continuum with    412 boxes; smallest value seen +0.222115552 at beta=1.052765
+  IIa   certified on the continuum with    400 boxes; smallest value seen +0.000003077 at beta=0.600935
+  IIIb  certified on the continuum with    400 boxes; smallest value seen +0.154105750 at beta=0.938479
+  I1    certified on the continuum with    400 boxes; smallest value seen +0.154068588 at beta=0.938479
+  Fg    certified on the continuum with    400 boxes; smallest value seen +0.300462975 at beta=0.600935
+
+5. band-independent (c = 11324/10000, k = 340000):
+  K1 (k-2)e1 >= c                                            OK  3.39998
+  K2 k e1 > 2(w2max+e1)                                      OK  3.327484236363405
+  mu range [min w2/2, max w1] inside [0.3, 0.9]              OK  (0.3005139409086488, 0.8318844622497344)
+  Lemma 4 t = beta+eps in [0.6, 1.7]                         OK  (0.6010478818172976, 1.6637521181827024)
+  depth bound w1/z0 (max over continuum, coarse)             OK  3.9973100419404255
+  T3: 1/(2c) < r1 - eps                                      OK  0.4415400918403391
+  T3: l0 - 0.1 > 0 and 1/(2(l0-0.1)) > c                     OK  1.4639569759023683
+  H cases: M - 3c >= c, M - 5c - 1/10 >= c, 3c <= 11, c <= 1.65 OK  None
+  2 > c                                                      OK  None
+
+RESULT: ALL CERTIFIED  (1s)

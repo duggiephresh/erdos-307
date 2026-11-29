@@ -1,0 +1,6 @@
+[A] e=1 two simple poles, l<= 211: max |K|/sqrt(l) = 3.3538 at (l,b,y)=(149, 45, 104)  (claim 4; exact Bombieri D+m-2 = 4 for y!=0)
+    author's quoted form 3 sqrt(l)+1 exceeded in 8 (l,b) pairs; first: (103, 17, 12, np.float64(3.1221075028699734))
+[B] e=1 double pole, l<= 211: max |K|/sqrt(l) = 2.6511 at (151, 18, 37)  (claim 4; Bombieri = 3)
+[C] e=2, l not | j, l<= 53: max |K|/l = 3.9991 at (47, 288, 879)  (claim 4; #crit pts <= 4)
+[D] e=2, l || j, l<= 37: max |K|/l^1.5 = 2.1214 at (l,b',s',y)=(23, 5, 1, 138)  (claim 4; Bombieri 3)
+LOCAL CLAIMS: PASS

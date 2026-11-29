@@ -1,0 +1,3 @@
+[local] K_l(b,s,y) = sum_{x mod l^e, l nmid x(x+s)} e((b inv(x(x+s)) + y x)/l^e); claim |K| <= 4 l^{e/2} gcd(j,l^e)^{1/2}
+  e=1, l<=61: 966291 sums; max |K|/(4 sqrt(l) g^{1/2}) = 0.7263; needed constant (max |K|/(sqrt l g^{1/2})) = 2.9052 at (61, 47, 2, 17)
+  e=2, l<=17 exhaustive with v(b)=v(s)=v: 27168326 sums; needed constant max|K|/(l * l^{v/2}) = 1.9999 at (17, 0, 133, 55, 29) (claim 4)

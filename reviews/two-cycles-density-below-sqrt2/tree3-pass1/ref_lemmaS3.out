@@ -1,0 +1,61 @@
+INT  main (B^3 >= A^4): 26838 instances satisfying the hypotheses; failures 0
+    S1             6672
+    S1+M           4395
+    S1+M@bd        1438
+    S1@bd          2210
+    S2             3698
+    S2+M           1763
+    S2+M@bd        1054
+    S2@bd          2041
+    T              1989
+    T+M            402
+    T+M@bd         220
+    T@bd           956
+INT  control (B^3 < A^4): 35732 instances satisfying the hypotheses; failures 4
+    FAIL:types=[]  4
+    S1             9271
+    S1+M           7200
+    S2             8351
+    S2+M           4963
+    T              4707
+    T+M            1236
+    e.g. sizes=[283, 317, 331, 397, 550688881, 702199051, 617543589953, 27403021874447] A=623115072448 B=17611130669181 -> types=[]
+    e.g. sizes=[191, 397, 2426987, 128253889, 375351203, 667286273, 720166247, 809375131, 14342220620899, 16343856917599] A=462250702477 B=8078329310725 -> types=[]
+    e.g. sizes=[197, 331, 367, 373, 132677483, 542009033] A=401135980004 B=6819700041136 -> types=[]
+ABS  exhaustive a<=12, |set|<=5, main (3b >= 4a): 82 instances satisfying the hypotheses; failures 0
+    S1             47
+    S1+M           7
+    S1+M@bd        8
+    S1@bd          20
+ABS  exhaustive a<=12, |set|<=5, control (3b < 4a): 480 instances satisfying the hypotheses; failures 0
+    S1             245
+    S1+M           168
+    S2             42
+    S2+M           11
+    T              6
+    T+M            8
+ABS  random a<=3000, main: 1034 instances satisfying the hypotheses; failures 0
+    S1             491
+    S1+M           76
+    S1+M@bd        73
+    S1@bd          340
+    S2             21
+    S2+M           2
+    S2+M@bd        3
+    S2@bd          6
+    T              11
+    T+M            7
+    T+M@bd         3
+    T@bd           1
+ABS  random a<=3000, control: 18132 instances satisfying the hypotheses; failures 540
+    FAIL:types=[]  540
+    S1             7631
+    S1+M           5029
+    S2             1638
+    S2+M           1267
+    T              501
+    T+M            1526
+    e.g. sizes=[440, 571, 820, 921, 1099, 1702, 1842, 1907] A=1877 B=1901 -> types=[]
+    e.g. sizes=[1, 76, 401, 661, 1870] A=1931 B=1934 -> types=[]
+    e.g. sizes=[81, 176, 271, 401] A=682 B=741 -> types=[]
+TOTAL main-run failures: 0

@@ -1,0 +1,22 @@
+[1] local sums K_l(b, s, y) = sum_{x mod l^e, (x(x+s), l) = 1} e((b inv(x(x+s)) + y x)/l^e)
+[1a] e = 1, all l <= 43, all (b, s, y): 281231 sums, max |K|/bound = 0.596 OK 
+[1a] CONTROL bound 1.0*sqrt(l) (no constant) violated 98430 times (must be > 0) OK 
+[1b] e = 2 (exhaustive l <= 7, sampled 11..31): 109231 sums, max |K|/bound = 0.887 OK 
+[1b] CONTROL bound 1.0*l*gcd^{1/2} violated 1012 times (must be > 0)     OK 
+[2] phase identity and reduction mod r' (2512 random cases), failures 0  OK 
+[3] r' <= d^2/q1: 21486 triples, violations 0                            OK 
+[4] (E) |T| <= N/q' + tau(q')sqrt(q')(1+log q'): 10080 cases, max ratio 0.969 OK 
+[4] (V) |T|^2 <= 4g1N + 8E N(N/sqrt r' + (2+log r')sqrt r'): 10080 cases, max ratio 0.015 OK 
+[4] MUTATION (V) without N/sqrt(r'), cases r' = 1: 765, violated 18 (must be > 0) OK 
+[5] max_h |S(h)|/#n (an illustration of the regime; the e^{o(S)} constants are not visible at this size):
+     d = 17017, P = 9000, large q' frequencies: 0.026   [inside: q1 = 7*11*13 = 1001, max(q1, d/sqrt q1) = 1001 < P]
+     d = 17017, P = 600 (< max(q1, d/sqrt q1) = 1001 for every q1 | d): 0.100   [control: below threshold]
+[5] CONTROL small q' = 2 (h = q/2, shape2 example): |S|/#n = 1.000 (no saving; must be ~1) OK 
+     small q' = 3: |S|/#n = 0.500 (main term mu(q')/phi(q') = 1/2)
+[6] k = 3 counts: exact max_C M_d(C) vs explicit bound c_3(d)(2tau(d))^3 prod P/d^2 + prod Bnd_i
+     d =  30, P = (120, 150, 170): max_C M =     294, mean prod/d^2 =    3400.0, bound = 3.25e+07 OK 
+     d =  42, P = (200, 220, 260): max_C M =     551, mean prod/d^2 =    6485.3, bound = 8.02e+07 OK 
+     d =  66, P = (300, 330, 350): max_C M =     729, mean prod/d^2 =    7954.5, bound = 1.91e+08 OK 
+     d = 105, P = (400, 450, 500): max_C M =    1669, mean prod/d^2 =    8163.3, bound = 2.55e+08 OK 
+
+RESULT: ALL PASS

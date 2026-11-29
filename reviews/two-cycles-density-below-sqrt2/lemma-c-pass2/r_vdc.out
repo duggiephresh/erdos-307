@@ -1,0 +1,8 @@
+cases: 26672  shift cases: 100838
+(R) violations: 0
+V3 formula mismatches: 0
+per-shift |C_j| bound violations: 0  (max ratio 0.944)
+(E) violations: 0  (max ratio 0.982)
+(V) violations: 0  (max ratio 0.1195)
+MUTATION (V) w/o completion term: violations 137  e.g. (d,q1,q',g1,r',N,ratio) [(105, 1, 1, 1, 1, 50, 2.5), (105, 1, 1, 1, 1, 43, 2.15), (105, 5, 1, 1, 1, 45, 2.25)]
+C1: PASS

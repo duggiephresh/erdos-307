@@ -1,0 +1,21 @@
+J_min_credit-3/4D0           15.75
+J_min_proofsaving-c          -1.4730674846625766
+J_minmargin_vs_3/4D0         0
+LL_min_credit-zeta           1.0
+accepted                     54378
+fam_balancedJ                8422
+fam_edge_out                 5332
+fam_equal                    7603
+fam_few_top                  7772
+fam_kappa_low                8430
+fam_random                   8531
+fam_unequal                  8288
+rejected_lemma1              5622
+row_Ja                       2
+row_Jb                       4
+row_LL                       28
+row_T                        5205
+row_Wa                       4944
+row_Wb                       44195
+problems: 0
+RESULT NO BREAK FOUND

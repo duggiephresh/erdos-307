@@ -1,0 +1,2 @@
+sizes: tested 3203 outcomes {('ok',): 3011, ('TIE',): 192}
+integers: tested 558 violations 0 []

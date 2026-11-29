@@ -1,0 +1,79 @@
+=== fine (Theorem F) : c = 12071/10000, e1 = 1/1000000, eps = 1/2000000, k = 3800000
+  ord : min z0 >= (3+2sqrt2)/(4c) - c - 3e1  (all real beta, middle branch) +1.056241e-05   OK
+  I1  : min (z0 - 3e1)                                                   +7.562411e-06   OK
+  ord : left branch (z_cut = beta, beta <= r1)  z0 >= rU+1/(2rU)-c-3e1   +2.655047e-01   OK
+  ord : right branch (z_cut = beta, beta >= r2) z0 >= r2+1/(2r2)-c-3e1   +9.415893e-01   OK
+  IIIb: >= min z0 + e1 - eps/(2 b0^2)                                    +1.067581e-05   OK
+  IIa : >= e1 - eps/(2 b0^2)                                             +1.134023e-07   OK
+  T3/T2: sqrt(3/2) - 3e1/2 - c  (all u > 0)                              +1.764337e-02   OK
+  F   : first band b0/2 + 1/(2 b0) - c (b0 < r1, decreasing)             +6.365969e-07   OK
+  Fg  : z_cut >= min(b0, 1/(2c - b0)) > 1/(2c)                           +1.167990e-01   OK
+  pos : w1 > 0 iff beta > 1/(2c) - small: b0 - 1/(2c)                    +1.167990e-01   OK
+  K1  : (k-2)e1 - c                                                      +2.592898e+00   OK
+  K2b : k e1 - 2(R2+eps)                                                 +3.362977e-02   OK
+  level(D0) < 2 w1max (D0 < A^2): 2w1max - 2 (Lemma 3 / 4 ranges stay <= 2 anyway) -1.168134e-01   OK
+  band-end exact min near beta*: ord   +1.056241119e-05 at beta = 0.999994  (>= continuous bound: True)
+  band-end exact min near beta*: I1    +7.562411190e-06 at beta = 0.999994  (>= continuous bound: True)
+  band-end exact min near beta*: IIIb  +1.131240847e-05 at beta = 0.999994  (>= continuous bound: True)
+  => ALL OK
+=== main : c = 1207/1000, e1 = 1/100000, eps = 1/200000, k = 380000
+  ord : min z0 >= (3+2sqrt2)/(4c) - c - 3e1  (all real beta, middle branch) +1.835718e-04   OK
+  I1  : min (z0 - 3e1)                                                   +1.535718e-04   OK
+  ord : left branch (z_cut = beta, beta <= r1)  z0 >= rU+1/(2rU)-c-3e1   +2.655170e-01   OK
+  ord : right branch (z_cut = beta, beta >= r2) z0 >= r2+1/(2r2)-c-3e1   +9.414230e-01   OK
+  IIIb: >= min z0 + e1 - eps/(2 b0^2)                                    +1.847083e-04   OK
+  IIa : >= e1 - eps/(2 b0^2)                                             +1.136495e-06   OK
+  T3/T2: sqrt(3/2) - 3e1/2 - c  (all u > 0)                              +1.772987e-02   OK
+  F   : first band b0/2 + 1/(2 b0) - c (b0 < r1, decreasing)             +6.363422e-06   OK
+  Fg  : z_cut >= min(b0, 1/(2c - b0)) > 1/(2c)                           +1.168387e-01   OK
+  pos : w1 > 0 iff beta > 1/(2c) - small: b0 - 1/(2c)                    +1.168387e-01   OK
+  K1  : (k-2)e1 - c                                                      +2.592980e+00   OK
+  K2b : k e1 - 2(R2+eps)                                                 +3.417788e-02   OK
+  level(D0) < 2 w1max (D0 < A^2): 2w1max - 2 (Lemma 3 / 4 ranges stay <= 2 anyway) -1.170739e-01   OK
+  band-end exact min near beta*: ord   +1.835718248e-04 at beta = 0.999914  (>= continuous bound: True)
+  band-end exact min near beta*: I1    +1.535718248e-04 at beta = 0.999914  (>= continuous bound: True)
+  band-end exact min near beta*: IIIb  +1.910713828e-04 at beta = 0.999909  (>= continuous bound: True)
+  => ALL OK
+
+controls (must fail):
+=== control c = 1.20711, e1 = 1e-6 : c = 120711/100000, e1 = 1/1000000, eps = 1/2000000, k = 3800000
+  ord : min z0 >= (3+2sqrt2)/(4c) - c - 3e1  (all real beta, middle branch) -9.437618e-06   FAIL
+  I1  : min (z0 - 3e1)                                                   -1.243762e-05   FAIL
+  ord : left branch (z_cut = beta, beta <= r1)  z0 >= rU+1/(2rU)-c-3e1   +2.655008e-01   OK
+  ord : right branch (z_cut = beta, beta >= r2) z0 >= r2+1/(2r2)-c-3e1   +9.416032e-01   OK
+  IIIb: >= min z0 + e1 - eps/(2 b0^2)                                    -9.324242e-06   FAIL
+  IIa : >= e1 - eps/(2 b0^2)                                             +1.133760e-07   OK
+  T3/T2: sqrt(3/2) - 3e1/2 - c  (all u > 0)                              +1.763337e-02   OK
+  F   : first band b0/2 + 1/(2 b0) - c (b0 < r1, decreasing)             +6.366231e-07   OK
+  Fg  : z_cut >= min(b0, 1/(2c - b0)) > 1/(2c)                           +1.167946e-01   OK
+  pos : w1 > 0 iff beta > 1/(2c) - small: b0 - 1/(2c)                    +1.167946e-01   OK
+  K1  : (k-2)e1 - c                                                      +2.592888e+00   OK
+  K2b : k e1 - 2(R2+eps)                                                 +3.357406e-02   OK
+  level(D0) < 2 w1max (D0 < A^2): 2w1max - 2 (Lemma 3 / 4 ranges stay <= 2 anyway) -1.167855e-01   OK
+  band-end exact min near beta*: ord   -9.437618306e-06 at beta = 1.000003  (>= continuous bound: True)
+  band-end exact min near beta*: I1    -1.243761831e-05 at beta = 1.000003  (>= continuous bound: True)
+  band-end exact min near beta*: IIIb  -8.687616916e-06 at beta = 1.000003  (>= continuous bound: True)
+  => SOMETHING FAILS
+=== control c = 1.2071 with the COARSE e1 = 1e-5 : c = 12071/10000, e1 = 1/100000, eps = 1/200000, k = 380000
+  ord : min z0 >= (3+2sqrt2)/(4c) - c - 3e1  (all real beta, middle branch) -1.643759e-05   FAIL
+  I1  : min (z0 - 3e1)                                                   -4.643759e-05   FAIL
+  ord : left branch (z_cut = beta, beta <= r1)  z0 >= rU+1/(2rU)-c-3e1   +2.654777e-01   OK
+  ord : right branch (z_cut = beta, beta >= r2) z0 >= r2+1/(2r2)-c-3e1   +9.415623e-01   OK
+  IIIb: >= min z0 + e1 - eps/(2 b0^2)                                    -1.530372e-05   FAIL
+  IIa : >= e1 - eps/(2 b0^2)                                             +1.133872e-06   OK
+  T3/T2: sqrt(3/2) - 3e1/2 - c  (all u > 0)                              +1.762987e-02   OK
+  F   : first band b0/2 + 1/(2 b0) - c (b0 < r1, decreasing)             +6.366044e-06   OK
+  Fg  : z_cut >= min(b0, 1/(2c - b0)) > 1/(2c)                           +1.167945e-01   OK
+  pos : w1 > 0 iff beta > 1/(2c) - small: b0 - 1/(2c)                    +1.167945e-01   OK
+  K1  : (k-2)e1 - c                                                      +2.592880e+00   OK
+  K2b : k e1 - 2(R2+eps)                                                 +3.362077e-02   OK
+  level(D0) < 2 w1max (D0 < A^2): 2w1max - 2 (Lemma 3 / 4 ranges stay <= 2 anyway) -1.167954e-01   OK
+  band-end exact min near beta*: ord   -1.643758796e-05 at beta = 0.999995  (>= continuous bound: True)
+  band-end exact min near beta*: I1    -4.643758796e-05 at beta = 0.999995  (>= continuous bound: True)
+  band-end exact min near beta*: IIIb  -8.937610742e-06 at beta = 0.999990  (>= continuous bound: True)
+  => SOMETHING FAILS
+
+ceiling: c* = (1+sqrt2)/2 in [1.207106781187, 1.207106781187]; at c*, (3+2sqrt2)/(4c*) - c* = (1+sqrt2)/2 - c* = 0 exactly; and (2c*-1)^2 = 2.
+margin of 1.2071 below c*: 6.7812e-06 ; 1.2070: 1.0678e-04
+
+RESULT: fine True, main True, controls fail as required: True

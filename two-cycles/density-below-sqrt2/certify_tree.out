@@ -1,0 +1,49 @@
+c = 419/400 = 1.047500 ; r1 in [0.735640657, 0.735640657], r2 in [1.359359343, 1.359359343]
+bands: 6239 (beta from 0.7355407 to 1.3593407), cover (r1, r2): True
+
+per-band inequalities (exact, all 6239 bands):
+  F    beta/2+1/(2zc)-c >= 0                                             min margin +0.0000000 at beta=0.73574  OK
+  Fg   gamma=c-1/(2zc) > 0                                               min margin +0.3677279 at beta=0.73554  OK
+  Fg2  11-gamma >= 0                                                     min margin +10.3203297 at beta=1.35934  OK
+  pos  w1 > 0                                                            min margin +0.3678279 at beta=0.73554  OK
+  I1   z0-e1 > 0 (z0 > 3e1 for H2: z0-3e1)                               min margin +0.3429327 at beta=0.86774  OK
+  I2   3w2-5w1 > 0 [III(a) empty]                                        min margin +0.0011258 at beta=0.99974  OK
+  I2c  3w2-5w1+e1-eps/(2b^2) >= 0 [III(c),(d)]                           min margin +0.0011758 at beta=0.99974  OK
+  IIa  w1+1/(2(b+eps))-c >= 0 [IIa, IIb-1]                               min margin +0.0000076 at beta=0.73554  OK
+  IIb2 dmin+1/(2w1)-c >= 0 [Sigma1]                                      min margin +0.0001000 at beta=0.87684  OK
+  S1   1/(2w1)+min(zeta,2(zeta-(w1-z0)))-c >= 0 [Sigma2(i), new]         min margin +0.2072539 at beta=1.09794  OK
+  S2   2z0-w1-dmin-e1 > 0 [Sigma2(ii) empty, new; also gives w1-z0 < zeta] min margin +0.0236157 at beta=1.07664  OK
+  IIIb w2+1/(2(b+eps))-c >= 0 [III(b), V<=U]                             min margin +0.3432663 at beta=0.86774  OK
+  IIIb' min(w2,2z0)+1/(2(b+eps))-c >= 0 [III(b), V>U]                    min margin +0.1810006 at beta=0.97224  OK
+  T    beta-w1 > 0 [III(c),(d) theta-split]                              min margin +0.3677127 at beta=0.73554  OK
+  zc   z_cut <= beta                                                     min margin +0.0000000 at beta=0.73554  OK
+  ord  w1 < w2                                                           min margin +0.3432327 at beta=0.86774  OK
+per-band failures: 0
+
+band-independent conditions:
+  K1  (k-2)e1 >= c                                               OK   2.72
+  K2  k e1 > 2(w2max+e1)                                         OK   2.7184496280221895
+  lambda = w2max+e1 (largest modulus exponent) <= 2              OK   1.3592248140110947
+  theta0max = max w1/beta < 1                                    OK   0.5487328797044316
+  E   eps/(2 beta^2) < e1 at smallest beta                       OK   9.241801536102294e-05
+  Lemma 4 smoothness levels t in [w1min, R2+eps] subset (0.36, 1.37) OK   (0.3678279228998041, 1.359459343295)
+  H step: M-3c >= c                                              OK   6.8575
+  H step: M-5c-eta >= c (Case 2(ii) count 2)                     OK   4.6625
+  H step: 3c <= M+1 (windows <= e^{11S})                         OK   3.1425
+  discard: 2 > c                                                 OK   None
+  T3 threshold 1/(2c) < R1-eps                                   OK   0.477326968973747
+
+binding check: at c = 10477/10000, band beta = 1: 3w2-5w1 = -0.000874 (negative => III(a) not empty, tree fails)
+
+reference profile A2: beta3(b) = 0.8535 lies in band j=1179 [0.85344, 0.85354); z_cut=0.80544, W_a=[w1, w2+e1]=[0.46174, 0.80534]
+  b has k primes at 0.8535 > z_cut: Supply holds: True
+  a's body prime 0.5825 is a divisor of a in W_a: True  -> cell IIa (count b, modulus d=0.5825-prime)
+  certified saving of that cell: >= c = 1.0475 ; reference value of the profile <= 1.385366 ; consistent: True
+
+RESULT: all checks PASS. Certified Layer-A constant c_A = 419/400 = 1.0475
+binding cells (smallest margins; F, zc, IIa, IIb2 are zero/near-zero BY DEFINITION of z_cut, w1, d_min -- the structural binding inequality is I2):
+   +0.0000000  F    beta/2+1/(2zc)-c >= 0  at beta=0.73574
+   +0.0000000  zc   z_cut <= beta  at beta=0.73554
+   +0.0000076  IIa  w1+1/(2(b+eps))-c >= 0 [IIa, IIb-1]  at beta=0.73554
+   +0.0001000  IIb2 dmin+1/(2w1)-c >= 0 [Sigma1]  at beta=0.87684
+structural binding: I2 (III(a) emptiness / III(c),(d) values) margin +0.0011258 at beta=0.99974

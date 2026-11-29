@@ -1,0 +1,57 @@
+c = 10773/10000 = 1.077300 ; e1 = 1/100000 ; eps = 1/200000 ; k = 296000
+r1 in [0.676581532744, 0.676581532744], r2 in [1.478018467256, 1.478018467256]
+bands: 160289 (beta from 0.67657653 to 1.47801653); cover [R1-eps, R2) which contains (r1, r2): True
+
+per-band inequalities (exact, all 160289 bands):
+  F    beta/2+1/(2zc)-c >= 0              [Prop F, forced supply]          min +0.000000000 at beta=0.676587  OK
+  Fg   gamma=c-1/(2zc) > 0                [Prop F]                         min +0.338285305 at beta=0.676577  OK
+  Fg2  11-gamma >= 0                      [Prop F]                         min +10.260991734 at beta=1.478017  OK
+  zc   beta-z_cut >= 0                    [Prop F, Supply]                 min +0.000000000 at beta=0.676577  OK
+  pos  w1 > 0                                                              min +0.338295305 at beta=0.676577  OK
+  I1   z0-3e1 > 0                         [windows, (H2)]                  min +0.275194331 at beta=0.892467  OK
+  STR  2z0-w1 >= 0                        [Lemma S (structure), exact]     min +0.000231622 at beta=0.999952  OK
+  LJ   1/(2(b+eps))+2z0-c >= 0            [case LJ count]                  min +0.000239122 at beta=0.999952  OK
+  JJ   w2/2-(w1-z0) > 0                   [case JJ empty]                  min +0.142523370 at beta=0.968472  OK
+  SA   z0-dmin-e1 > 0                     [case Sigma: divisor exists, H1] min +0.050727483 at beta=1.111407  OK
+  IIa  w1+1/(2(b+eps))-c >= 0             [IIa, IIb-1]                     min +0.000004539 at beta=0.676577  OK
+  IIb2 dmin+1/(2w1)-c >= 0                [Sigma count]                    min +0.000010000 at beta=0.815417  OK
+  IIIb w2+1/(2(b+eps))-c >= 0             [case LL count]                  min +0.275231193 at beta=0.892462  OK
+  ord  w2-w1 > 0                                                           min +0.275224331 at beta=0.892467  OK
+per-band failures: 0
+
+band-independent conditions:
+  K1  (k-2)e1 >= c   (refereed SUBEXP Lemma 3)                       OK   2.95998
+  K2  k e1 > 2(w2max+e1)   (claim version of Lemma 3)            OK   (2.96, 2.9560084825039152)
+  lambda = w2max+e1 (largest modulus exponent) <= 2              OK   1.4780042412519576
+  E   eps/(2 beta^2) < e1 at smallest beta                       OK   5.4614271944787075e-06
+  Lemma 4 levels t in [w1min, R2+eps] subset [0.3, 1.5]          OK   (0.3382953049851642, 1.478023467256003)
+  H step: M-3c >= c                                              OK   6.7681
+  H step: M-5c-eta >= c (Case 2(ii) count 2)                     OK   4.5135
+  H step: M-2c-eta >= 0 (Case 2(i) range nonempty)               OK   7.7454
+  H step: 3c <= M+1 (windows <= e^{11S})                         OK   3.2319
+  discard: 2 > c                                                 OK   None
+  T3 threshold 1/(2c) < R1-eps                                   OK   0.464123271140815
+  first band beta0/2+1/(2beta0) >= c (z_cut = beta there)        OK   2.9613868342849826e-06
+
+binding check: at c = 5387/5000, band beta = 1: 2z0-w1 = 2w2-3w1 = -3.684e-04 (negative => Lemma S unavailable, tree fails)
+  (2c-1)^2 - 4/3 at c=10773/10000: -2.322e-04 (<0), at c=10774/10000: +2.297e-04 (>0); ceiling c* = 1/2+1/sqrt(3) = 1.0773503
+  STR minimum attained at beta = 0.999952 (expected ~1)
+
+reference profile E74 (W <= 1274819/1000000):
+  labelling: sigma_a=0.7586 sigma_b=0.7586; band beta=0.758597; z_cut=0.71633 w1=0.41820 w2=0.71631 z0=0.29811
+  -> case IIa (count b, modulus d | a in W_a) ; certified saving >= 1.077306 ; W-value bound 1274819/1000000 ; consistent (saving <= W): True
+  labelling: sigma_a=0.7586 sigma_b=0.7586; band beta=0.758597; z_cut=0.71633 w1=0.41820 w2=0.71631 z0=0.29811
+  -> case IIb-1 (count a, modulus d | b in W_b) ; certified saving >= 1.077306 ; W-value bound 1274819/1000000 ; consistent (saving <= W): True
+
+reference profile A2 (W <= 692683/500000):
+  labelling: sigma_a=0.5825 sigma_b=0.8535; band beta=0.853497; z_cut=0.76858 w1=0.49148 w2=0.76856 z0=0.27707
+  -> case IIa (count b, modulus d | a in W_a) ; certified saving >= 1.077307 ; W-value bound 692683/500000 ; consistent (saving <= W): True
+
+RESULT: all checks PASS. Certified constant c_B = 10773/10000 = 1.0773
+smallest margins (F, IIa, IIb2 are zero/near-zero BY DEFINITION of z_cut, w1, d_min; the structural binding is STR/LJ):
+   +0.000000000  F    beta/2+1/(2zc)-c >= 0              [Prop F, forced supply]  at beta=0.676587
+   +0.000000000  zc   beta-z_cut >= 0                    [Prop F, Supply]  at beta=0.676577
+   +0.000004539  IIa  w1+1/(2(b+eps))-c >= 0             [IIa, IIb-1]  at beta=0.676577
+   +0.000010000  IIb2 dmin+1/(2w1)-c >= 0                [Sigma count]  at beta=0.815417
+   +0.000231622  STR  2z0-w1 >= 0                        [Lemma S (structure), exact]  at beta=0.999952
+   +0.000239122  LJ   1/(2(b+eps))+2z0-c >= 0            [case LJ count]  at beta=0.999952

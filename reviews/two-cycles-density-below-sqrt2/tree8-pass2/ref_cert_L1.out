@@ -1,0 +1,9 @@
+REFEREE certificate, layer 1, c = 7071/5000 = 1.4142000, e1 = 1/1000000, k = 4500000, SL = GAP = 1e-9
+K1   (k-2)e1 - c >= 0                                                  +3.086e+00  OK
+LL   1/(2k)+k-4e1 >= c  for all k   [disc 2-(c+4e1)^2, x4]             +2.705e-05  OK
+WIN  z_X - 2e1 > 0 for all k        [same discriminant, strict]        +2.705e-05  OK
+K1c  k e1 - c - 3 >= 0  (Lemma C error over D0 <= e^{3S})              +8.580e-02  OK
+J1   row J, kappa <= 2: 1/(2k)+k-4e1 >= c  (= LL discriminant)         +2.705e-05  OK
+J1'  row J, kappa >= 2: 1/4 + (3/4)(2-2e1) - c >= 0                    +3.358e-01  OK
+binding check: c = 1.41421  LL/J1/WIN discriminant -1.238e-06 (FAILS as expected)
+RESULT: ALL PASS

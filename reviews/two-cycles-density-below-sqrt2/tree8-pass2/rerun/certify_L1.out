@@ -1,0 +1,26 @@
+TREE8 certificate, LAYER 1 ; c = 7071/5000 = 1.4142000 ; e1 = 1/1000000 ; k = 4500000
+kappa range of rows W, J, LL: (1/(2c), 11] = (0.3535568, 11]
+
+--- common closed forms (exact) ---
+LL  (c + 4e1)^2 <= 2              [row LL: 1/(2k) + k - 4e1 >= c]  +0.000027046  OK 
+WIN (c + 4e1)^2 <  2              [z_X >= 2e1 for all k: (H1)s, Pi0 > 8XL] +0.000027046  OK 
+K1  (k-2)e1 - c >= 0              [Lemma 3 error terms, every Count G] +3.085798000  OK 
+D   2 - c > 0                     [row 0]                          +0.585800000  OK 
+H   (M-eta)/6 - c >= 0            [row 1]                          +0.235800000  OK 
+H'  M - 4c > 0                    [row 1]                          +4.343200000  OK 
+H'' M - 2c - eta >= 0             [row 1]                          +7.071600000  OK 
+H3  11 - 3c >= 0                  [row 1]                          +6.757400000  OK 
+L4  1/(2c) > 0                    [Lemma 4(a) on a compact range]  +0.353556781  OK 
+
+--- LAYER 1 ---
+K1c k e1 - c - 3 >= 0             [Lemma C error, moduli D0 <= e^{3S}] +0.085800000  OK 
+J1  (c + 4e1)^2 <= 2              [row J, kappa <= 2: max(T', J^vdC)] +0.000027046  OK 
+J1' 1/4 + (3/4)(2 - 2e1) - c >= 0  [row J, kappa >= 2: T' (increasing in kappa)] +0.335798500  OK 
+J1/LL/WIN box certificate: 1250 boxes                              +0.000000014  OK 
+
+--- binding check (Layer 1) ---
+  c = 1.41421 : (c + 4e1)^2 - 2 = +1.238e-06 (FAIL)
+  c = 1.41430 : (c + 4e1)^2 - 2 = +2.558e-04 (FAIL)
+ceiling of Layer 1 (e1 -> 0): sqrt 2 = 1.4142136, where J1, LL and WIN coincide (kappa = 1/sqrt 2).
+
+RESULT: ALL PASS

@@ -1,0 +1,5 @@
+jumpers checked: 5589 (integers 3362, abstract 2227)
+(J2) depth >= 2 instances: 2317, violations 0 ; CONTROL 6/7: failures 67 (must be > 0)
+(M2) j = 1, |Pi| >= 2 instances: 398, violations 0 ; CONTROL t p0^3 < A: failures 232 (must be > 0)
+MUTATION p0 := max Pi in (M2): 398 instances, violations 208 (must be > 0)
+RESULT: ALL PASS

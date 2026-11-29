@@ -1,0 +1,12 @@
+MAIN (B^3 >= A^4, expect none)
+  part 1 integers: 1544 instances; types {'S1': 1544}; violations 0
+  part 2 abstract: 2571 instances; types {'S1': 1637, 'T': 694, 'S2': 240}; violations 0
+CONTROL (B^3 < A^4, expect violations)
+  part 1 integers: 1863082 instances; types {'S1': 1231947, 'S2': 158189, 'types=[]': 144608, 'T': 328338}; violations 144608
+    e.g. A=31 B=5487/100 n-primes=(2, 3, 5, 29) -> types=[]
+    e.g. A=49 B=7399/100 n-primes=(2, 3, 5, 37) -> types=[]
+    e.g. A=49 B=7399/100 n-primes=(2, 3, 5, 41) -> types=[]
+  part 2 abstract: 22362 instances; types {'S2': 3801, 'S1': 10760, 'types=[]': 577, 'T': 7224}; violations 577
+    e.g. a=0.6886 b=0.7431 levels=[0.0835, 0.0847, 0.2783, 0.5981] -> types=[]
+    e.g. a=0.3964 b=0.4372 levels=[0.0583, 0.0586, 0.1822, 0.3225] -> types=[]
+    e.g. a=0.3777 b=0.4001 levels=[0.0562, 0.083, 0.1764, 0.1822, 0.1832, 0.1859, 0.3443] -> types=[]

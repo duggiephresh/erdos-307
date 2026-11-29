@@ -1,0 +1,38 @@
+A. c = 419/400  R1 = 0.7356406567055948  R2 = 1.3593593432944053
+   bands: 6239  covers [ 0.7355406567055948 , 1.3594406567055948 ) contains (r1,r2): True
+   F1 window 1/(2zc)+gamma-c>=0                  min +0.00000000 at beta=0.73554
+   F2 1/(2zc)+beta/2-c>=0                        min +0.00000000 at beta=0.73574
+   F3 1/zc-c+beta-c>=0                           min +0.00000000 at beta=0.73574
+   Fg gamma in (0,11]                            min +0.36772792 at beta=0.73554
+   I1 z0-3e1>0 (H2 in rows 5,6; W_b ratio)       min +0.34293273 at beta=0.86774
+   ord w1<w2 and w1<zc                           min +0.34323273 at beta=0.86774
+   IIa w1+1/(2(b+eps))-c>=0                      min +0.00000759 at beta=0.73554
+   IIb2 dmin+1/(2w1)-c>=0                        min +0.00010000 at beta=0.87684
+   dmin>0                                        min +0.00010000 at beta=0.73554
+   S1 row6 saving - c>=0                         min +0.20725388 at beta=1.09794
+   S2 zeta-dmin-(w1-z0)>0                        min +0.02361565 at beta=1.07664
+   I2 z0-2(w1-z0)>0                              min +0.00112582 at beta=0.99974
+   IIIb  w2+1/(2(b+eps))-c                       min +0.34326633 at beta=0.86774
+   IIIb' min(w2,2z0)+1/(2(b+eps))-c              min +0.18100063 at beta=0.97224
+   III(c,d) 1/(2(b+eps))+inner-c>=0              min +0.00117580 at beta=0.99974
+   III(c,d) inner = 3w2-4w1 (algebra)            min +0.00000000 at beta=0.73554
+   T beta-w1>0 (theta0<1)                        min +0.36771273 at beta=0.73554
+   2.72 >= w1 (min(delta,2.72) step)             min +2.04022538 at beta=1.35934
+   per-band failures: 0
+   band-independent:
+     K1 (k-2)e1=2.72 >= c: True
+     K2 k e1=2.7202 > 2(w2max+e1)=2.718450: True
+     K2 with old k=26602: False
+     theta0max=0.548733 (exact (c+e1)^2/2=0.548733) -> lambda range [0.4513,1]
+     E: max eps/(2b^2)=9.242e-05 < e1: True
+     Lemma4 t-range [w1min, bmax+eps] = [0.36783, 1.35944]
+     H-step: M-3c=6.8575, M-5c-eta=4.6625, 3c<=11: True
+
+B. continuous-beta interval bound (parameters vary inside each band; extra robustness, not needed by proof)
+   I2 interval lower bound min +0.0008757 at beta=0.99974  OK
+   S2 interval lower bound min +0.0234228 at beta=1.07654  OK
+
+C. I2 (band grid eps=1e-4) stays positive up to c in [1.0476125, 1.0476126]
+
+D. Lemma 7 step 2 random test: 4000 valid trials, 0 violations
+   exhaustive (subsets of primes<60, size<=4, K = minimal step-1 constant): 3213 sets, 0 violations

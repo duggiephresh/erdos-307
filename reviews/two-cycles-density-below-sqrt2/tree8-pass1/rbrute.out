@@ -1,0 +1,7 @@
+jumpers 29002 (narrow windows 27843): S1 1167, M2 109, depth>=2 27726
+violations of U1-U4, q1-below-top, N' structure, (J2), (M2), (S1 3/4): 0
+CONTROL (J2) with 6/7 fails: 14543 (must be > 0)
+CONTROL (S1) with 5/6 fails: 1167 (must be > 0)
+CONTROL (M2) t p0^3 < A fails: 107 (must be > 0)
+MUTATION p0 := max Pi in (M2) fails: 67 (must be > 0)
+RESULT PASS

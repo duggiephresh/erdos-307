@@ -1,0 +1,45 @@
+=== c = 5663/5000 = 1.1326, band beta = 0.9999968: w1 = 0.632608, w2 = 0.790367, z0 = 0.157758; TREE5 SB2 = K + w2 - w1/4 - c = -0.000386 ===
+  X levels: P1 = 0.316284, P2 = 0.316294, q = 0.474103, big primes 1, 1, 1.1
+  X no divisor in [w1, w2+e1]: True ; X_{<=B} >= A: True ; Lemma U: j = 1, m = 2, t = [], Pi = [0.316284, 0.316294], q = [0.474103]
+  Y light: Y_{<=B} = 0.316294 < w1: True
+  Lemma 1 at every cutoff: True (tightest slack -1.00e-07 at level 0.000000); Lemma 7 chain condition X: True, Y: True
+  savings (c needed):
+    TREE5 Lemma N' with d = tq (exact best pin on Y_{<P1})                                           1.132244  (vs c: -0.000356)
+    TREE5 guaranteed bound SB2: K + w2 - w1/4                                                        1.132214  (vs c: -0.000386)
+    Lemma N' with d~ = h = tP1P2 (TREE3 8b modulus, symmetric pin)                                   1.290720  (vs c: +0.158120)
+    row 8: count X, modulus v = Y_{<=B}, pins q@B, P2@Q, P1@P2 (multi-pin 8a)                        1.290376  (vs c: +0.157776)
+    Lemma T case (i): Y has >= k primes above e^{lam S}, lam = l0 + 2e1 (l0 = level p0 q): K + l0    1.290386  (vs c: +0.157786)
+    Lemma T case (ii): Y lam-smooth: 1/(2 lam) + [Lemma N' d = tq, exact]                            1.264830  (vs c: +0.132230)
+    Lemma T case (ii) guaranteed for every jumper: 1/(2 lam) + 3 l0/4                                1.225376  (vs c: +0.092776)
+    Lemma T at this configuration: min(case i, case ii)                                              1.264830  (vs c: +0.132230)
+
+=== c = 229/200 = 1.1450, band beta = 0.9999988: w1 = 0.645009, w2 = 0.775173, z0 = 0.130164; TREE5 SB2 = K + w2 - w1/4 - c = -0.031081 ===
+  X levels: P1 = 0.322485, P2 = 0.322495, q = 0.452708, big primes 1, 1, 1.1
+  X no divisor in [w1, w2+e1]: True ; X_{<=B} >= A: True ; Lemma U: j = 1, m = 2, t = [], Pi = [0.322485, 0.322495], q = [0.452708]
+  Y light: Y_{<=B} = 0.322495 < w1: True
+  Lemma 1 at every cutoff: True (tightest slack -1.00e-07 at level 0.000000); Lemma 7 chain condition X: True, Y: True
+  savings (c needed):
+    TREE5 Lemma N' with d = tq (exact best pin on Y_{<P1})                                           1.113949  (vs c: -0.031051)
+    TREE5 guaranteed bound SB2: K + w2 - w1/4                                                        1.113919  (vs c: -0.031081)
+    Lemma N' with d~ = h = tP1P2 (TREE3 8b modulus, symmetric pin)                                   1.306220  (vs c: +0.161220)
+    row 8: count X, modulus v = Y_{<=B}, pins q@B, P2@Q, P1@P2 (multi-pin 8a)                        1.275181  (vs c: +0.130181)
+    Lemma T case (i): Y has >= k primes above e^{lam S}, lam = l0 + 2e1 (l0 = level p0 q): K + l0    1.275191  (vs c: +0.130191)
+    Lemma T case (ii): Y lam-smooth: 1/(2 lam) + [Lemma N' d = tq, exact]                            1.258935  (vs c: +0.113935)
+    Lemma T case (ii) guaranteed for every jumper: 1/(2 lam) + 3 l0/4                                1.226379  (vs c: +0.081379)
+    Lemma T at this configuration: min(case i, case ii)                                              1.258935  (vs c: +0.113935)
+
+=== Stage C (analysis, not a proof): TREE5 Sec. 11 LL configuration, beta = 1, with the smoothness split ===
+  c = 12071/10000: w1 = 0.707110, w2 = 0.707094 (z0 = -0.000016); Lemma 1 at every cutoff: True
+    present shapes (TREE5 Sec. 11): <= K + w2 + 2e1 = 1.207111  (+0.000011)
+    split at theta = z_cut + 2e1: here b has < k primes above theta (supply at z_cut + e1, 3 body primes),
+      so the LL count of b (modulus f_a, pin f_b) gains: 1/(2 theta) + level f_a + pin = 1.414174  (+0.207074)
+    other branch (b has >= k primes above level 1 - e1): count b, modulus r_a * a_{<=Z} (level <= 1 - 2e1), pin b_{<=Z}:
+      best over cutoffs Z: 1.490758  (+0.283658)
+  c = 121/100: w1 = 0.710010, w2 = 0.704205 (z0 = -0.005805); Lemma 1 at every cutoff: True
+    present shapes (TREE5 Sec. 11): <= K + w2 + 2e1 = 1.204223  (-0.005777)
+    split at theta = z_cut + 2e1: here b has < k primes above theta (supply at z_cut + e1, 3 body primes),
+      so the LL count of b (modulus f_a, pin f_b) gains: 1/(2 theta) + level f_a + pin = 1.414185  (+0.204185)
+    other branch (b has >= k primes above level 1 - e1): count b, modulus r_a * a_{<=Z} (level <= 1 - 2e1), pin b_{<=Z}:
+      best over cutoffs Z: 1.486425  (+0.276425)
+  => this configuration is not an obstruction once the split is allowed; but at z0 <= 0 (A >= B) the tree itself
+     (windows W_a, W_b, Lemma U with A < B, I1) is undefined, so no certificate above (2c-1)^2 = 2 is claimed.

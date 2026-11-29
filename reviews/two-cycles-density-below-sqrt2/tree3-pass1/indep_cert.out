@@ -1,0 +1,45 @@
+c = 10873/10000, root scale 1e15: R1 = 0.660426142754091, R2 = 1.514173857245909, bands = 170751
+   S3 3w2-4w1             min +0.202792102 at beta = 0.977461  OK
+   JJ 3w2/2-2w1           min +0.101396051 at beta = 0.977461  OK
+   JJ2 2w2-5w1/2          min +0.230400929 at beta = 0.960126  OK
+   LJ1                    min +0.101403435 at beta = 0.977461  OK
+   LJ2                    min +0.072465036 at beta = 0.990601  OK
+   I1 z0-3e1              min +0.252754762 at beta = 0.900751  OK
+   IIa                    min +0.000004268 at beta = 0.660421  OK
+   IIb2                   min +0.000010000 at beta = 0.796871  OK
+   IIIb                   min +0.252791681 at beta = 0.900746  OK
+   F                      min +0.000000000 at beta = 0.660431  OK
+   Fg gamma               min +0.330207340 at beta = 0.660421  OK
+   Fg2 11-gamma           min +10.242914429 at beta = 1.514171  OK
+   zc b-zc                min +0.000000000 at beta = 0.660421  OK
+   extra b-w1             min +0.326903562 at beta = 0.707106  OK
+   extra 3.09-(w2+e1)     min +1.575842366 at beta = 1.514171  OK
+   E e1-eps/(2b^2)        min +0.000004268 at beta = 0.660421  OK
+   SA z0-dmin-e1          min +0.000150807 at beta = 1.116071  OK
+   K1 (k-2)e1 >= 3.09 >= c OK  3.09998
+   K2 k e1 > 2(w2max+e1)  OK  3.028315267390209
+   lambda = w2max+e1      OK  1.5141576336951046
+c = 10873/10000, root scale 1e18: R1 = 0.660426142754092, R2 = 1.514173857245908, bands = 170751
+   S3 3w2-4w1             min +0.202792102 at beta = 0.977461  OK
+   JJ 3w2/2-2w1           min +0.101396051 at beta = 0.977461  OK
+   JJ2 2w2-5w1/2          min +0.230400929 at beta = 0.960126  OK
+   LJ1                    min +0.101403435 at beta = 0.977461  OK
+   LJ2                    min +0.072465036 at beta = 0.990601  OK
+   I1 z0-3e1              min +0.252754762 at beta = 0.900751  OK
+   IIa                    min +0.000004268 at beta = 0.660421  OK
+   IIb2                   min +0.000010000 at beta = 0.796871  OK
+   IIIb                   min +0.252791681 at beta = 0.900746  OK
+   F                      min +0.000000000 at beta = 0.660431  OK
+   Fg gamma               min +0.330207340 at beta = 0.660421  OK
+   Fg2 11-gamma           min +10.242914429 at beta = 1.514171  OK
+   zc b-zc                min +0.000000000 at beta = 0.660421  OK
+   extra b-w1             min +0.326903562 at beta = 0.707106  OK
+   extra 3.09-(w2+e1)     min +1.575842366 at beta = 1.514171  OK
+   E e1-eps/(2b^2)        min +0.000004268 at beta = 0.660421  OK
+   SA z0-dmin-e1          min +0.000150807 at beta = 1.116071  OK
+   K1 (k-2)e1 >= 3.09 >= c OK  3.09998
+   K2 k e1 > 2(w2max+e1)  OK  3.0283152673902127
+   lambda = w2max+e1      OK  1.5141576336951064
+control c = 1.0874: SA min -3.499724e-04 at beta = 1.116116 (fails as claimed)
+SA ceiling (this e1, eps): c in [1.0873297, 1.0873313]
+RESULT: ALL OK

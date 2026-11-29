@@ -1,0 +1,5 @@
+R5A  min(best available count - c) = +0.033999 ; min(best - closed form) = +0.033999
+R5B  min(best available count - c) = +0.040531 ; min(best - closed form) = +0.000211
+L8   min(best available count - c) = +0.026397 ; min(best - closed form) = +0.000022
+JJ   min(best available count - c) = +0.060409 ; min(best - closed form) = +0.000207
+(all should be >= 0; sampling, not a proof)

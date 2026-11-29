@@ -1,0 +1,24 @@
+beta=0.95 w1=0.6061 w2=0.7606 z0=0.1545
+   R5A conditional: min of (Sigma_mu - c) over grid points with N_r < c: +0.29350  vs closed form +0.28364  bound <= min: True  (R5A row below compares max(N_r,Sigma)-c, which need only be >= 0)
+   L8   grid min of (best count - c) +0.02831   closed form (bound - c) +0.02771   bound <= min: True
+   R5A  grid min of (best count - c) +0.03960   closed form (bound - c) +0.28364   bound <= min: False
+   R5B  grid min of (best count - c) +0.04336   closed form (bound - c) +0.04156   bound <= min: True
+   JJ   grid min of (best count - c) +0.06579   closed form (bound - c) +0.05940   bound <= min: True
+beta=1.00 w1=0.6324 w2=0.7906 z0=0.1582
+   R5A conditional: min of (Sigma_mu - c) over grid points with N_r < c: +0.24806  vs closed form +0.23846  bound <= min: True  (R5A row below compares max(N_r,Sigma)-c, which need only be >= 0)
+   L8   grid min of (best count - c) +0.02774   closed form (bound - c) +0.02645   bound <= min: True
+   R5A  grid min of (best count - c) +0.03564   closed form (bound - c) +0.23846   bound <= min: False
+   R5B  grid min of (best count - c) +0.04157   closed form (bound - c) +0.03967   bound <= min: True
+   JJ   grid min of (best count - c) +0.06571   closed form (bound - c) +0.05939   bound <= min: True
+beta=1.06 w1=0.6607 w2=0.8300 z0=0.1693
+   R5A conditional: min of (Sigma_mu - c) over grid points with N_r < c: +0.23197  vs closed form +0.22364  bound <= min: True  (R5A row below compares max(N_r,Sigma)-c, which need only be >= 0)
+   L8   grid min of (best count - c) +0.03141   closed form (bound - c) +0.03096   bound <= min: True
+   R5A  grid min of (best count - c) +0.03431   closed form (bound - c) +0.22364   bound <= min: False
+   R5B  grid min of (best count - c) +0.04779   closed form (bound - c) +0.04643   bound <= min: True
+   JJ   grid min of (best count - c) +0.07219   closed form (bound - c) +0.06554   bound <= min: True
+beta=1.30 w1=0.7478 w2=1.0365 z0=0.2887
+   R5A conditional: min of (Sigma_mu - c) over grid points with N_r < c: +9.00000  vs closed form +0.53401  bound <= min: True  (R5A row below compares max(N_r,Sigma)-c, which need only be >= 0)
+   L8   grid min of (best count - c) +0.11651   closed form (bound - c) +0.11593   bound <= min: True
+   R5A  grid min of (best count - c) +0.08313   closed form (bound - c) +0.53401   bound <= min: False
+   R5B  grid min of (best count - c) +9.00000   closed form (bound - c) +0.17390   bound <= min: True
+   JJ   grid min of (best count - c) +9.00000   closed form (bound - c) +0.15912   bound <= min: True

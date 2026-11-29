@@ -1,0 +1,69 @@
+LAYER T ; c = 12071/10000 = 1.207100 ; e1 = 1/1000000 ; eps = 1/2000000 ; k = 3800000
+r1 in [0.531015382515, 0.531015382515], r2 in [1.883184617485, 1.883184617485]
+bands: 2704340 (beta from 0.53101488 to 1.88318438); cover [R1-eps, R2) which contains (r1, r2): True
+
+per-band inequalities (exact, all 2704340 bands):
+  F    beta/2+1/(2zc)-c >= 0              [Prop F, forced supply]          min +0.000000000 at beta=0.531016  OK
+  Fg   gamma=c-1/(2zc) > 0                [Prop F]                         min +0.265506805 at beta=0.531015  OK
+  Fg2  11-gamma >= 0                      [Prop F]                         min +10.058407809 at beta=1.883184  OK
+  zc   beta-z_cut >= 0                    [Prop F, Supply]                 min +0.000000000 at beta=0.531015  OK
+  pos  w1 > 0                                                              min +0.265507805 at beta=0.531015  OK
+  ord  w2-w1 > 0                          [A < B: Lemma U]                 min +0.000010562 at beta=0.999994  OK
+  I1   z0-3e1 > 0                         [windows, (H2), Pi0 > 8XL]       min +0.000007562 at beta=0.999994  OK
+  IIa  w1+1/(2(b+eps))-c >= 0             [rows 4, 6]                      min +0.000000113 at beta=0.531015  OK
+  IIIb w2+1/(2(b+eps))-c >= 0             [row 7 LL; Lemma T case (i)]     min +0.000011312 at beta=0.999994  OK
+  T3   1/(2(b+eps))+3(b+eps-2e1)/4-c >= 0 [Lemma T case (ii), lam >= beta+eps] min +0.017643371 at beta=0.816496  OK
+  info T2 left end 1/(2(w2+2e1))+3w2/4-c  [>= AM-GM bound, band-indep.]    min +0.017643371 at beta=1.189455  info
+  info TREE5 SB2 1/(2(b+eps))+w2-w1/4-c  [NOT used]                        min -0.180843823 at beta=1.065913  info
+  info TREE5 L8  1/(2(b+eps))+5w2/6-c    [NOT used]                        min -0.120063626 at beta=1.053778  info
+per-band failures: 0
+
+band-independent conditions:
+  K1  (k-2)e1 >= c   (refereed SUBEXP Lemma 3)                       OK   3.799998
+  K2  k e1 > 2(w2max+e1)   (claim version of Lemma 3)            OK   (3.8, 3.7663655683814397)
+  lambda = max(w2max+e1, R2+eps) (largest modulus exponent; IIa, Lemma T (i)) <= 2 OK   1.88318511748512
+  K2b k e1 > 2(R2+eps)   (claim version, Lemma T (i) moduli <= e^{(beta+eps)S}) OK   3.76637023497024
+  T2  (c+3e1/2)^2 <= 3/2  (AM-GM: 1/(2u)+3u/4 >= sqrt(3/2) for u = l+2e1 > 0) OK   1.45709403130225
+  Lemma 4 level lam (Lemma T (ii)) in [w2min, R2+eps] subset [0.5, 2] OK   (0.53101288251488, 1.88318511748512)
+  E   eps/(2 beta^2) < e1 at smallest beta                       OK   8.865977455095964e-07
+  Lemma 4 levels t in {beta+eps, z_cut} subset [R1-eps, R2+eps] subset [0.5, 2] OK   (0.53101488251488, 1.88318511748512)
+  V_CHECK: l0-0.1 > 0, l0 = 1/(2c) (T3 / Lemma 0 range)          OK   0.3142158893215144
+  V_CHECK: s(l0-0.1) = 1/(2(l0-0.1)) > c (T3)                    OK   1.5912626222679216
+  V_CHECK: Case 3: M-4c > 0                                      OK   5.1716
+  H cases valid for c <= 1.65 (V_CHECK l.30)                     OK   None
+  H step: M-3c >= c                                              OK   6.3787
+  H step: M-5c-eta >= c (Case 2(ii) count 2)                     OK   3.8645
+  H step: M-2c-eta >= 0 (Case 2(i) range nonempty)               OK   7.4858
+  H step: 3c <= M+1 (windows <= e^{11S})                         OK   3.6213
+  discard: 2 > c                                                 OK   None
+  T3 threshold 1/(2c) < R1-eps                                   OK   0.4142158893215144
+  first band beta0/2+1/(2beta0) >= c (z_cut = beta there)        OK   6.365969116639667e-07
+
+binding check at c_next = 120711/100000 (every band; the layer must FAIL there):
+  FAILS at c_next: I1   z0-3e1 > 0                         [windows, (H2), Pi0 > 8XL]     min -1.244e-05 at beta = 1.000003
+  FAILS at c_next: ord  w2-w1 > 0                          [A < B: Lemma U]               min -9.438e-06 at beta = 1.000003
+  FAILS at c_next: IIIb w2+1/(2(b+eps))-c >= 0             [row 7 LL; Lemma T case (i)]   min -8.688e-06 at beta = 1.000003
+  ceiling of this layer lies in [12071/10000, 120711/100000)
+  info T2 left end 1/(2(w2+2e1))+3w2/4-c  [>= AM-GM bound, band-indep.] at c = 12071/10000: min +0.017643 at beta = 1.189455 (not used by TREE6)
+  info TREE5 SB2 1/(2(b+eps))+w2-w1/4-c  [NOT used] at c = 12071/10000: min -0.180844 at beta = 1.065913 (not used by TREE6)
+  info TREE5 L8  1/(2(b+eps))+5w2/6-c    [NOT used] at c = 12071/10000: min -0.120064 at beta = 1.053778 (not used by TREE6)
+
+reference profile E74 (W <= 1274819/1000000):
+  labelling: sigma_a=0.7586 sigma_b=0.7586; band beta=0.758600; z_cut=0.60401 w1=0.54799 w2=0.60401 z0=0.05602
+  -> case III (rows 7-9; each row saves >= c) ; certified saving >= 1.207100 ; W-value bound 1274819/1000000 ; consistent (saving <= W): True
+  labelling: sigma_a=0.7586 sigma_b=0.7586; band beta=0.758600; z_cut=0.60401 w1=0.54799 w2=0.60401 z0=0.05602
+  -> case III (rows 7-9; each row saves >= c) ; certified saving >= 1.207100 ; W-value bound 1274819/1000000 ; consistent (saving <= W): True
+
+reference profile A2 (W <= 692683/500000):
+  labelling: sigma_a=0.5825 sigma_b=0.8535; band beta=0.853500; z_cut=0.64074 w1=0.62128 w2=0.64074 z0=0.01946
+  -> case IIa (count b, modulus d | a in W_a) ; certified saving >= 1.207101 ; W-value bound 692683/500000 ; consistent (saving <= W): True
+
+RESULT (layer T): all checks PASS. Certified constant c = 12071/10000 = 1.2071
+smallest margins (F, zc, IIa are zero/near-zero BY DEFINITION of z_cut, w1; the rest are structural):
+   +0.000000000  F    beta/2+1/(2zc)-c >= 0              [Prop F, forced supply]  at beta=0.531016
+   +0.000000000  zc   beta-z_cut >= 0                    [Prop F, Supply]  at beta=0.531015
+   +0.000000113  IIa  w1+1/(2(b+eps))-c >= 0             [rows 4, 6]  at beta=0.531015
+   +0.000007562  I1   z0-3e1 > 0                         [windows, (H2), Pi0 > 8XL]  at beta=0.999994
+   +0.000010562  ord  w2-w1 > 0                          [A < B: Lemma U]  at beta=0.999994
+   +0.000011312  IIIb w2+1/(2(b+eps))-c >= 0             [row 7 LL; Lemma T case (i)]  at beta=0.999994
+   +0.017643371  T3   1/(2(b+eps))+3(b+eps-2e1)/4-c >= 0 [Lemma T case (ii), lam >= beta+eps]  at beta=0.816496

@@ -1,0 +1,6 @@
+referee certificate, layer 1, c = 7071/5000, e1 = 1/1000000, k = 4500000, slack s = 1/1000000000
+K1  (k-2)e1 >= c                                             OK +3.086e+00
+K1c k e1 >= c + 3 (Lemma C error over <= e^{3S} moduli)      OK +8.580e-02
+LL/WIN (c+4e1)^2 <= 2 (squared form)                         OK +2.705e-05
+J1' 1/4 + (3/4)(2 - 2e1) >= c                                OK 
+RESULT ALL PASS

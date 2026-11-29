@@ -1,0 +1,14 @@
+J : disc of 3/4K^2-(c+1.5e1)K+1/2 <= 0  (Lemma T' saving >= c, all K>0) OK  (2.4179775e-05)
+LL: disc of K^2-(c+4e1)K+1/2 <= 0                                      OK  (0.4999629424)
+WIN: disc of K^2-(c+3e1)K+1/2 < 0                                      OK  (0.4999874375)
+LL true saving margin sqrt2-4e1-c > 0.18 (rational bracket)            OK  (0.18945356)
+W : 1/(2K) + (c - 1/(2K)) = c (identity)                               OK  (0)
+K1: (k-2)e1 >= c                                                       OK  (0.07526)
+H : (M-eta)/6 >= c ; M-4c>0 ; M-2c-eta>=0 ; 3c<=11                     OK  (0.42528)
+D : 2 > c                                                              OK  (0.77528)
+J at K in [51031/62500, 816497/1000000]: +9.871e-06 +9.871e-06
+c = 15309/12500: J disc margin +2.418e-05
+c = 122473/100000: J disc margin -3.150e-07
+sample c = 12247/10000: e1 = 1.5e-05, k = 81884: J True K1 True
+sample c = 153093/125000: e1 = 2.9e-07, k = 4218409: J True K1 True
+RESULT ALL OK

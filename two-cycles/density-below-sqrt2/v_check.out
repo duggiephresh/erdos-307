@@ -1,0 +1,72 @@
+=== theta = 1.04 (BASE) = 26/25 = 1.04 ===
+  ELEM eta=(1-theta)/4 = -0.010000  (negative: artefact, replaced by eta=1/10)
+  OK   T3: l0-0.1 > 0 (Lemma 0 range [l0-0.1,M] in (0,inf))           +0.380769
+  OK   T3: s(l0-0.1) = 1/(2(l0-0.1)) > theta                          +0.273131
+  OK   T3: s(l0) = theta (identity)                                   +0.000000
+  OK   Case1/Prop3.1: gamma < theta <= M+1 (D1 <= e^{11S})            +9.960000
+  roots of t^2-2theta t+1: r1 in [0.7543428629,0.7543428629], r2 in [1.3256571371,1.3256571371]
+  FAIL Case1 margin l.144 at t=1 (ELEM claims >= 4eta > 0)            -0.040000
+  FAIL Case1 margin l.145 at t=1 (ELEM claims >= 8eta > 0)            -0.080000
+  OK   Case1 margin l.144 at t=r1lo (outside band)                    +0.000000
+  OK   Case1 margin l.144 at t=r2hi (outside band)                    +0.000000
+  OK   Case1 margin l.145 = 2*margin l.144 (identity, t=7/5)          +0.000000
+  OK   T3 threshold l0 < r1 (no gap between T3 and band)              +0.273574
+  OK   Case2(i): range M-2theta-eta >= 0 nonempty                     +7.820000
+  OK   Case2(i): M-mu-theta >= theta+eta at mu=M-2theta-eta (identity) +0.000000
+  OK   Case2(i): F' window start theta <= M+1                         +9.960000
+  OK   Case2(ii) Count1: M-3theta >= theta                            +6.880000
+  OK   Case2(ii) Count2: M-5theta-eta >= theta                        +4.700000
+  OK   Case2(ii) Count2: M-5theta-eta >= theta+eta (ELEM's form)      +3.560000
+  OK   Case2(ii)/3: windows 3theta <= M+1                             +7.880000
+  OK   Case2(ii): branch nonempty M-2theta-eta < M                    +2.180000
+  OK   Case3: M-3theta >= theta                                       +5.840000
+  => all non-Case-1-band conditions OK: True;  Case 1 margins at t=1 hold: (False, False)
+
+=== theta = 1.0773 (TREE2) = 10773/10000 = 1.0773 ===
+  ELEM eta=(1-theta)/4 = -0.019325  (negative: artefact, replaced by eta=1/10)
+  OK   T3: l0-0.1 > 0 (Lemma 0 range [l0-0.1,M] in (0,inf))           +0.364123
+  OK   T3: s(l0-0.1) = 1/(2(l0-0.1)) > theta                          +0.295861
+  OK   T3: s(l0) = theta (identity)                                   +0.000000
+  OK   Case1/Prop3.1: gamma < theta <= M+1 (D1 <= e^{11S})            +9.922700
+  roots of t^2-2theta t+1: r1 in [0.6765815327,0.6765815327], r2 in [1.4780184673,1.4780184673]
+  FAIL Case1 margin l.144 at t=1 (ELEM claims >= 4eta > 0)            -0.077300
+  FAIL Case1 margin l.145 at t=1 (ELEM claims >= 8eta > 0)            -0.154600
+  OK   Case1 margin l.144 at t=r1lo (outside band)                    +0.000000
+  OK   Case1 margin l.144 at t=r2hi (outside band)                    +0.000000
+  OK   Case1 margin l.145 = 2*margin l.144 (identity, t=7/5)          +0.000000
+  OK   T3 threshold l0 < r1 (no gap between T3 and band)              +0.212458
+  OK   Case2(i): range M-2theta-eta >= 0 nonempty                     +7.745400
+  OK   Case2(i): M-mu-theta >= theta+eta at mu=M-2theta-eta (identity) +0.000000
+  OK   Case2(i): F' window start theta <= M+1                         +9.922700
+  OK   Case2(ii) Count1: M-3theta >= theta                            +6.768100
+  OK   Case2(ii) Count2: M-5theta-eta >= theta                        +4.513500
+  OK   Case2(ii) Count2: M-5theta-eta >= theta+eta (ELEM's form)      +3.336200
+  OK   Case2(ii)/3: windows 3theta <= M+1                             +7.768100
+  OK   Case2(ii): branch nonempty M-2theta-eta < M                    +2.254600
+  OK   Case3: M-3theta >= theta                                       +5.690800
+  => all non-Case-1-band conditions OK: True;  Case 1 margins at t=1 hold: (False, False)
+
+=== theta = 1.0774 (control) = 5387/5000 = 1.0774 ===
+  ELEM eta=(1-theta)/4 = -0.019350  (negative: artefact, replaced by eta=1/10)
+  OK   T3: l0-0.1 > 0 (Lemma 0 range [l0-0.1,M] in (0,inf))           +0.364080
+  OK   T3: s(l0-0.1) = 1/(2(l0-0.1)) > theta                          +0.295924
+  OK   T3: s(l0) = theta (identity)                                   +0.000000
+  OK   Case1/Prop3.1: gamma < theta <= M+1 (D1 <= e^{11S})            +9.922600
+  roots of t^2-2theta t+1: r1 in [0.6764127683,0.6764127683], r2 in [1.4783872317,1.4783872317]
+  FAIL Case1 margin l.144 at t=1 (ELEM claims >= 4eta > 0)            -0.077400
+  FAIL Case1 margin l.145 at t=1 (ELEM claims >= 8eta > 0)            -0.154800
+  OK   Case1 margin l.144 at t=r1lo (outside band)                    +0.000000
+  OK   Case1 margin l.144 at t=r2hi (outside band)                    +0.000000
+  OK   Case1 margin l.145 = 2*margin l.144 (identity, t=7/5)          +0.000000
+  OK   T3 threshold l0 < r1 (no gap between T3 and band)              +0.212333
+  OK   Case2(i): range M-2theta-eta >= 0 nonempty                     +7.745200
+  OK   Case2(i): M-mu-theta >= theta+eta at mu=M-2theta-eta (identity) +0.000000
+  OK   Case2(i): F' window start theta <= M+1                         +9.922600
+  OK   Case2(ii) Count1: M-3theta >= theta                            +6.767800
+  OK   Case2(ii) Count2: M-5theta-eta >= theta                        +4.513000
+  OK   Case2(ii) Count2: M-5theta-eta >= theta+eta (ELEM's form)      +3.335600
+  OK   Case2(ii)/3: windows 3theta <= M+1                             +7.767800
+  OK   Case2(ii): branch nonempty M-2theta-eta < M                    +2.254800
+  OK   Case3: M-3theta >= theta                                       +5.690400
+  => all non-Case-1-band conditions OK: True;  Case 1 margins at t=1 hold: (False, False)
+

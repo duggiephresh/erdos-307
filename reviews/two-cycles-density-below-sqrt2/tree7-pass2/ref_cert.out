@@ -1,0 +1,16 @@
+J   min_k 1/(2k)+3/4(k-2e1) - c                            +0.0000098714 OK
+LL  min_k 1/(2k)+k-4e1 - c                                 +0.1894535624 OK
+WIN min_k k+1/(2k)-c-3e1 (>0 strictly)                     +0.1894635624 OK
+K1  (k-2)e1 - c                                            +0.0752600000 OK
+LLpin zeta >= 1/(2c)-4e1 > 0                               +0.4082165811 OK
+H2  R_k >= e^{3e1 S}: 1/(2c) - 3e1 > 0                     +0.4082265811 OK
+H   (10-1/10)/6 - c                                        +0.4252800000 OK
+H   10 - 4c > 0, 11 - 3c >= 0                              +5.1011200000 OK
+D   2 - c                                                  +0.7752800000 OK
+grid J   (200000 cells, covering [1/(2c),10]) min cell bound +0.0000096464 OK
+     at kappa ~ 0.816496
+grid LL  min cell bound                                    +0.1894437688 OK
+grid WIN min cell bound                                    +0.1894537688 OK
+  sensitivity c=1.224729: J margin +8.714e-07
+  sensitivity c=1.22473: J margin -1.286e-07
+RESULT: ALL PASS

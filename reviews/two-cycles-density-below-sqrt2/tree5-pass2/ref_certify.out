@@ -1,0 +1,43 @@
+c = 2831/2500 = 1.132400 ; r1 in [0.601052881818298, 0.601052881818298] ; r2 in [1.663747118181702, 1.663747118181702]
+
+PART A (continuous, every real beta in [0.601042882, 1.663747118]): PASS, 278 certified intervals
+   SB2    certified lower bound >= +0.000001452  (worst interval [0.966347, 0.968423])
+   IIa    certified lower bound >= +0.000003080  (worst interval [0.601043, 0.601059])
+   R5A0   certified lower bound >= +0.000007828  (worst interval [0.601043, 0.601059])
+   mu_lo  certified lower bound >= +0.000511441  (worst interval [0.601043, 0.601059])
+   L8     certified lower bound >= +0.025313974  (worst interval [0.924836, 0.933138])
+   R5B    certified lower bound >= +0.037967397  (worst interval [0.924836, 0.933138])
+   JJp    certified lower bound >= +0.055803838  (worst interval [0.833509, 0.866719])
+   mu_hi  certified lower bound >= +0.068116441  (worst interval [1.663715, 1.663747])
+   I1     certified lower bound >= +0.143098435  (worst interval [0.833509, 0.866719])
+   ord    certified lower bound >= +0.143128435  (worst interval [0.833509, 0.866719])
+   IIIb   certified lower bound >= +0.143135107  (worst interval [0.833509, 0.866719])
+   R5A    certified lower bound >= +0.181342868  (worst interval [1.132395, 1.165605])
+   Fg     certified lower bound >= +0.300512600  (worst interval [0.601043, 0.601059])
+   Fg2    certified lower bound >= +10.168126441  (worst interval [1.663715, 1.663747])
+
+PART B (own grid: 212540 bands, beta_0 = 0.601047881818, last = 1.663742881818): failures 0
+   F      min +0.000000000 at beta = 0.601058
+   zc     min +0.000000000 at beta = 0.601048
+   IIa    min +0.000003080 at beta = 0.601048
+   R5A0   min +0.000050000 at beta = 0.601048
+   SB2    min +0.000113833 at beta = 0.999948
+   mu_lo  min +0.000513941 at beta = 0.601048
+   L8     min +0.026326705 at beta = 0.988563
+   R5B    min +0.039486337 at beta = 0.988563
+   JJp    min +0.058800135 at beta = 0.974998
+   mu_hi  min +0.068117206 at beta = 1.663743
+   I1     min +0.154282124 at beta = 0.938113
+   ord    min +0.154312124 at beta = 0.938113
+   IIIb   min +0.154319283 at beta = 0.938108
+   R5A    min +0.223387328 at beta = 1.052998
+   Fg     min +0.300519521 at beta = 0.601048
+   Fg2    min +10.168128559 at beta = 1.663743
+
+PART D (item 4 identities SB1 = S3/4 + d, LJ1 = S3/2 + d, JJ = S3/2, K - c = -w1 + d; d = e1 - eps/(2b(b+eps))), exact at every band: 0 mismatches
+
+PART C: SB2 min near beta=1 at c: +1.1383e-04 (beta 0.999948); at c+1e-4: -1.3617e-04 (beta 1.000035) -> fails above, as claimed
+   ceiling of SB2 with the epsilons (grid): c in [1.132445526, 1.132445532]; eps->0 closed form 1/2 + sqrt(10)/5 = 1.132455532
+   at eps->0, beta=1: SB2 = 1/s - 5s/8 (s = 2c - 1) vanishes iff s^2 = 8/5: check 1/s - 5s/8 = (8 - 5 s^2)/(8 s) -> 8 - 5*(8/5) = 0
+
+RESULT: ALL PASS

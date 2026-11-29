@@ -1,0 +1,23 @@
+MAIN  B^3 >= A^4  (expect N1, N2 violations = 0)
+  part 1 integers (16 primes, 120 (A,B)): 1544 instances; types {'S1': 1544}
+     N1 violations 0 ; N2 violations 0 ; min N2 margin (units of log A) {'S1': 0.094152}
+     Lemma S' typing failures 0 ; control C1 (h = n_<q, S1) fails 1544 ; control C2 (exponent 0.8, S1) fails 0
+  part 2 targeted integers: 1934 instances; types {'S1': 789, 'T': 1140, 'S2': 5}
+     N1 violations 0 ; N2 violations 0 ; min N2 margin (units of log A) {'S1': 0.000461, 'T': 0.00777, 'S2': 0.008159}
+     Lemma S' typing failures 0 ; control C1 (h = n_<q, S1) fails 403 ; control C2 (exponent 0.8, S1) fails 752
+  part 3 abstract exact levels: 4906 instances; types {'S1': 4684, 'S2': 129, 'T': 93}
+     N1 violations 0 ; N2 violations 0 ; min N2 margin (units of log A) {'S1': 0.000184, 'S2': 0.00742, 'T': 0.016113}
+     Lemma S' typing failures 0 ; control C1 (h = n_<q, S1) fails 2304 ; control C2 (exponent 0.8, S1) fails 1604
+CONTROL  B^3 < A^4  (Lemma S' typing must fail somewhere)
+  part 1 integers (16 primes, 120 (A,B)): 572329 instances; types {'S1': 363277, 'S2': 41753, 'FAIL types=[]': 52081, 'T': 115218}
+     N1 violations 0 ; N2 violations 0 ; min N2 margin (units of log A) {'S1': 0.008764, 'S2': 0.006156, 'T': 0.103688}
+     Lemma S' typing failures 52081 ; control C1 (h = n_<q, S1) fails 151586 ; control C2 (exponent 0.8, S1) fails 63833
+  part 2 targeted integers: 7476 instances; types {'T': 5725, 'S1': 1676, 'S2': 31, 'FAIL types=[]': 44}
+     N1 violations 0 ; N2 violations 0 ; min N2 margin (units of log A) {'T': 0.04012, 'S1': 0.00021, 'S2': 0.037705}
+     Lemma S' typing failures 44 ; control C1 (h = n_<q, S1) fails 818 ; control C2 (exponent 0.8, S1) fails 1304
+  part 3 abstract exact levels: 25605 instances; types {'S1': 16803, 'T': 5236, 'S2': 3432, 'FAIL types=[]': 134}
+     N1 violations 0 ; N2 violations 0 ; min N2 margin (units of log A) {'S1': 7.1e-05, 'T': 0.038081, 'S2': 0.00618}
+     Lemma S' typing failures 134 ; control C1 (h = n_<q, S1) fails 8899 ; control C2 (exponent 0.8, S1) fails 3967
+
+RESULT: main-run violations (N1 + N2 + typing) = 0
+exit 0

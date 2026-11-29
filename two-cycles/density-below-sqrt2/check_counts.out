@@ -1,0 +1,4 @@
+samples per type {'S1': 200556, 'S2': 2297, 'T': 20285} ; violations of the closed-form bounds: 0
+  S1: min (G - bound) = +0.000003  at (beta, w1, w2) = (1.5137, 0.757, 1.5131)
+  S2: min (G - bound) = +0.001433  at (beta, w1, w2) = (0.8663, 0.5102, 0.7644)
+  T: min (G - bound) = +0.000000  at (beta, w1, w2) = (0.9981, 0.5863, 0.8499)

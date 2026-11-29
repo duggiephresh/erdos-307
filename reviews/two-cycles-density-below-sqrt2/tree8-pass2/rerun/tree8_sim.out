@@ -1,0 +1,30 @@
+=== LAYER 0 tree at c = 1.29099 : 34830 configurations accepted (Lemma 1 at every cutoff) ===
+rows fired: {'JJ': 88, 'JL-J2': 1572, 'JL-M2': 1235, 'JL-S1': 3037, 'LL': 41, 'W': 28857}
+  row JJ     worst (actual count value - proof bound) = +0.0858
+  row JL-J2  worst (actual count value - proof bound) = +0.0018
+  row JL-S1  worst (actual count value - proof bound) = +0.0080
+  row LL     worst (actual count value - proof bound) = -0.0020
+  row JJ     smallest row value - c = +0.1167 (value 1.4077)
+  row JL-J2  smallest row value - c = -0.0008 (value 1.2902)
+  row JL-M2  smallest row value - c = +0.0208 (value 1.3118)
+  row JL-S1  smallest row value - c = +0.0533 (value 1.3443)
+  row LL     smallest row value - c = +0.1293 (value 1.4203)
+violations of structural facts / count formulas (beyond TOL): 0
+
+=== LAYER 1 tree at c = 1.41420 : 35416 configurations accepted (Lemma 1 at every cutoff) ===
+rows fired: {'J': 15363, 'LL': 134, 'W': 19919}
+  row J      worst (actual count value - proof bound) = +0.0010
+  row LL     worst (actual count value - proof bound) = +0.0000
+  row J      smallest row value - c = -0.0069 (value 1.4073)
+  row LL     smallest row value - c = -0.0037 (value 1.4105)
+violations of structural facts / count formulas (beyond TOL): 0
+
+=== CONTROL: constructed JL-S1 configuration at kappa = 0.775 (Layer-0 binding point, kappa* = sqrt(3/5)) ===
+Lemma 1 at every cutoff: True
+  c = 1.29099 : row JL-S1, row value 1.29016, c - value = +0.00083, violations [] 
+  c = 1.30000 : row JL-S1, row value 1.29016, c - value = +0.00984, violations [] CONTROL FAILS AS REQUIRED
+  Layer 1 at c = 1.41420 : row J, value 1.41816 (bound 1.41216)
+
+MUTATION M1 (S1 formula min(2rho, zeta) - tau used for |Pi| >= 2): applicable cases 380, violated 130  (must be > 0)
+MUTATION M2 (CJ formula without -tau): applicable cases 1246, violated 56  (must be > 0)
+MUTATION M3 (LL counts the larger part): applicable cases 29, violated 27  (must be > 0)

@@ -1,0 +1,5 @@
+referee adversarial level model: c = 1.29099, model e1 = 0.002, k_model = 3, N = 600000
+row counts: {'rej_L1': 469153, 'W': 111472, 'JL(b)': 9747, 'JL(a)': 9615, 'T': 13}
+  JL-M2  min proof bound = (1.3096787917711674, 0.7875, 0.7844, 0, 0.2233, [0.5631])
+  JL-S1  min proof bound = (1.2893589487359232, 0.7746, 0.7716, 0.127, 0.3863, [0.3873])
+violations of facts used by the proof: 0

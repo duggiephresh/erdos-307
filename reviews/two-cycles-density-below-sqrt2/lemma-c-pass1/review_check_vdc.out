@@ -1,0 +1,5 @@
+[vdc] V1 exact: |T|^2 <= (N/H + g1)(N + 2 sum|C_j|); V1 rounded: <= 4 g1 N + 8 g1 sum|C_j|;
+      V5: |C_j| <= tau(g1)(N/r' + 2 + log r') 4^{w(r')} r'^{1/2} gcd(j,r')^{1/2};  (V) final.
+  V1: 10094 cases, max ratio exact 0.5000, rounded 0.2500
+  V5: 35894 shifts, max ratio 0.3797 at (d,q',q1,j,N)=(165, 11, 11, 1, 77)
+  (V): 10094 cases, max ratio 0.0152;  violations total: 0

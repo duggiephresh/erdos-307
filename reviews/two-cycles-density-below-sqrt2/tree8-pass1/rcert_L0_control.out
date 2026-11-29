@@ -1,0 +1,12 @@
+referee certificate, layer 0, c = 1291/1000, e1 = 1/1000000, k = 1300000, slack s = 1/1000000000
+K1  (k-2)e1 >= c                                             OK +8.998e-03
+LL/WIN (c+4e1)^2 <= 2 (squared form)                         OK +3.333e-01
+J2  (c + 5e1/3)^2 <= 5/3                                     FAIL -1.864e-05
+S1-Aii closed form (3c + 5e1)^2 <= 15                        FAIL -1.677e-04
+S1-B closed form (c + 3e1)^2 <= 5/3                          FAIL -2.208e-05
+JJ  (sqrt2 + sqrt(3/2))/2 - 7e1/4 >= c                       OK +2.848e-02
+S1-B   (kappa,mu) with slack FAIL at [0.7773285427143777, 0.7773285427240298, 0.7773265417131782, 0.777326541718459] FAIL 
+S1-Aii (kappa) with slack FAIL at [0.7771913326459414, 0.7771913326465447] FAIL 
+S1-Ai  (kappa,tau) with slack: 109 leaves                    OK +1.709e-05
+JL-M2  5-D with slack: 7585 leaves                           OK +4.057e-05
+RESULT SOME FAIL

@@ -1,0 +1,45 @@
+c = 5437/5000, band beta = 1.116066: z_cut=0.944525 w1=0.639408 w2=0.944505 z0=0.305097 d_min=0.305437 ; d_min - z0 = +0.000340 (> 0: SA fails) ; eta = 3.40e-05
+
+=== E1: a of type S1 (t one prime) ===
+  a: no divisor in W_a=[w1, w2+e1]: True ; small primes of a (levels) = [0.167083, 0.472257, 0.472291, 0.472295, 0.472298, 0.472302, 0.472305, 0.472308, 0.472312]
+  a jumps at q (level 0.472291); h = a_{<q} levels [0.167083, 0.472257], level(h) = 0.639340 < w1: True, level(hq) = 1.111631 > w2: True
+  Lemma S' type: S1 (t, P, q), its defining inequalities verified exactly: True ; S3 (3w2 >= 4w1): True
+     tau = level t = 0.167083
+     pi = level P = 0.472257
+     rho = level q = 0.472291
+     pi - tau (gap at P) = 0.305175
+  largest prefix gap of a below q: 0.305175 at the prime of level 0.472257 ; TREE3 Step 1 needs >= d_min+e1 = 0.305447: False
+     (window forces a gap >= z0 = 0.305097; here gap - z0 = +7.80e-05, d_min + e1 - gap = +2.72e-04)
+  b: divisor in [d_min, level(q) - e1] = [0.305437, 0.472281]: False  (b small part total delta = 0.305175, 23 chain primes)
+  Lemma 1 at every cutoff (incl. Cor. C', and Lemma 7 which is derived from it): True ; tightest slack -1.00e-07 at level 0.000000 (>= -TOL: the chain bottom = primes of level o(1))
+  band: b third-largest level 1.116066 in [beta, beta+eps): True ; a third-largest 0.472312 <= beta: True
+  savings at E1 (levels; c is what is needed):
+    TREE3 Sigma* without its divisor: modulus b_{<P} (level delta) + 1/(2w1)                 1.087148   (vs c = 1.0874: -0.0003)
+    (i)  + pin sigma(t) at cutoff Pi (modulus = all of b_{<=Pi}): delta + min(tau, pi-tau) + 1/(2w1) 1.254231   (vs c = 1.0874: +0.1668)
+    (i') + pin P at cutoff Q (b_{<=Q} = b_{<P}): delta + min(pi, rho-pi) + 1/(2w1)           1.087182   (vs c = 1.0874: -0.0002)
+    (ii) count b, modulus h = tP (TREE3 8b choice), pin f | b_{<=Pi}: tau+pi + best gain + 1/(2(b+eps)) 1.323469   (vs c = 1.0874: +0.2361)
+    (ii)+(iii) count b, modulus d = t*q (Lemma N), pin f | b_{<=Pi}: tau+rho + best gain + 1/(2(b+eps)) 1.323503   (vs c = 1.0874: +0.2361)
+    best pin gain available: min(phi, pi - phi) = 0.236129 (pi/2 = 0.236129)
+
+=== E2: a of type T, t = 1 ===
+  a: no divisor in W_a=[w1, w2+e1]: True ; small primes of a (levels) = [0.305209, 0.305226, 0.334148, 0.639319, 0.639332, 0.639344, 0.639357, 0.63937, 0.639383]
+  a jumps at q (level 0.334148); h = a_{<q} levels [0.305209, 0.305226], level(h) = 0.610434 < w1: True, level(hq) = 0.944583 > w2: True
+  Lemma S' type: T (t = 1, P, q', q), its defining inequalities verified exactly: True ; S3 (3w2 >= 4w1): True
+     pi = level P (gap prime, gap = pi) = 0.305209
+     rho' = level q' = 0.305226
+     rho = level q = 0.334148
+  largest prefix gap of a below q: 0.305209 at the prime of level 0.305209 ; TREE3 Step 1 needs >= d_min+e1 = 0.305447: False
+     (window forces a gap >= z0 = 0.305097; here gap - z0 = +1.12e-04, d_min + e1 - gap = +2.38e-04)
+  b: divisor in [d_min, level(q) - e1] = [0.305437, 0.334138]: False  (b small part total delta = 0.305209, 23 chain primes)
+  Lemma 1 at every cutoff (incl. Cor. C', and Lemma 7 which is derived from it): True ; tightest slack -1.00e-07 at level 0.000000 (>= -TOL: the chain bottom = primes of level o(1))
+  band: b third-largest level 1.116066 in [beta, beta+eps): True ; a third-largest 0.639383 <= beta: True
+  savings at E2:
+    TREE3 Sigma* without its divisor: modulus b_{<P} (level delta) + 1/(2w1)                 1.087182   (vs c = 1.0874: -0.0002)
+    (i)  pin sigma(t): t = 1, gain 0                                                         1.087182   (vs c = 1.0874: -0.0002)
+    (i') pin P at cutoff Q' (box of q'): gain min(pi, rho'-pi)                               1.087199   (vs c = 1.0874: -0.0002)
+    (i'') pin q' at cutoff Q: gain min(rho', rho-rho')                                       1.116105   (vs c = 1.0874: +0.0287)
+    (i''') both pins: gain (rho'-pi) + (rho-rho')                                            1.116122   (vs c = 1.0874: +0.0287)
+    (ii) count b, modulus h = P q' (TREE3 8b), pin f | b_{<=Pi}                              1.211039   (vs c = 1.0874: +0.1236)
+    (ii)+(iii) count b, modulus d = q' q (Lemma N, t = 1), pin f | b_{<=Pi}                  1.239978   (vs c = 1.0874: +0.1526)
+  note: in E2 rho - rho' can be pushed to 0 (rho' -> w1/2) at the cost of rho' - pi -> w1/2 - pi; the two pins together
+  give rho - pi >= w1/2 - d_min - e1 = +0.014257 here (needed: d_min - delta).

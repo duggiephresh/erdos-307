@@ -1,0 +1,12 @@
+integers: subsets<=6 of first 16 primes x 60 (A,B) jumpers  124506  violations 0  types(j,m) (1, 1):70769, (1, 2):10609, (1, 3):96, (2, 1):34031, (2, 2):5093, (2, 3):59, (3, 1):3652, (3, 2):169, (4, 1):28
+    controls failing (must be > 0): C1 prod q_i > B 124506, C2 T4 with 0.8 57078, C3 X_{<q_j} = t 124506, C4 D0 < A^{3/2} 9973, C5 p0 > q_j 124506
+integers: random subsets<=11 of primes<2000      jumpers   69685  violations 0  types(j,m) (1, 1):30378, (1, 2):3259, (2, 1):34182, (2, 2):1466, (2, 3):6, (3, 1):385, (3, 2):8, (4, 1):1
+    controls failing (must be > 0): C1 prod q_i > B 69685, C2 T4 with 0.8 33008, C3 X_{<q_j} = t 69685, C4 D0 < A^{3/2} 244, C5 p0 > q_j 69685
+levels: A=1, B/A in [0.001, 0.05]                jumpers   75018  violations 0  types(j,m) (1, 1):36931, (1, 2):11492, (1, 3):1501, (1, 4):193, (1, 5):24, (1, 6):1, (2, 1):17506, (2, 2):2882, (2, 3):130, (2, 4):5, (3, 1):3621, (3, 2):269, (3, 3):15, (4, 1):404
+    controls failing (must be > 0): C1 prod q_i > B 75018, C2 T4 with 0.8 24281, C3 X_{<q_j} = t 75018, C4 D0 < A^{3/2} 4318, C5 p0 > q_j 75018
+levels: A=1, B/A in [0.05, 0.9]                  jumpers    9348  violations 0  types(j,m) (1, 1):7735, (1, 2):902, (1, 3):47, (1, 4):4, (2, 1):609, (2, 2):18, (3, 1):33
+    controls failing (must be > 0): C1 prod q_i > B 9348, C2 T4 with 0.8 5740, C3 X_{<q_j} = t 9348, C4 D0 < A^{3/2} 2931, C5 p0 > q_j 9348
+levels: constructed nested, depth<=8, m<=7       jumpers   26834  violations 0  types(j,m) (1, 1):5114, (1, 2):2180, (1, 3):1365, (1, 4):775, (1, 5):479, (1, 6):356, (1, 7):252, (2, 1):8322, (2, 2):780, (2, 3):298, (2, 4):177, (2, 5):99, (2, 6):83, (2, 7):53
+    controls failing (must be > 0): C1 prod q_i > B 26834, C2 T4 with 0.8 1587, C3 X_{<q_j} = t 26834, C5 p0 > q_j 26834
+TOTAL jumpers 305391, violations of T1-T4/U2b 0
+rc=0

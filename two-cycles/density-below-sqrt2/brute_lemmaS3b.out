@@ -1,0 +1,5 @@
+MAIN B^3>=A^4: 6333 instances; types {'T': 6230, 'S1': 80, 'S2': 23}; violations 0
+CONTROL B^3<A^4: 15454 instances; types {'T': 14677, 'S2': 99, 'S1': 523, 'types=[]': 155}; violations 155
+   e.g. A=926966008 B=25675378813 primes=[29, 227, 14149, 63277] -> types=[]
+   e.g. A=554486006 B=11997826996 primes=[23, 29, 13171, 41681] -> types=[]
+   e.g. A=483059408 B=21125746979 primes=[53, 73, 16567, 25439] -> types=[]

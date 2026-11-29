@@ -1,0 +1,9 @@
+c = 6/5: w1 = 0.700010 w2 = 0.714266 z0 = +0.014256 (tree defined needs z0 > 3e1: True); Lemma 1 worst slack -1.0e-07 at level 0.000000
+   light: a_{<=B} 0.357143 < w1: True, b_{<=B} 0.357143 < w1: True; no divisor a in [w1,w2+e1]: True, b in [w1,w2]: True
+   K + w2 + 2e1 - c = +0.014283 ;  IIIb - z0 - (e1 - eps/(2b(b+eps))) = 0
+c = 12071/10000: w1 = 0.707110 w2 = 0.707094 z0 = -0.000016 (tree defined needs z0 > 3e1: False); Lemma 1 worst slack -1.0e-07 at level 0.000000
+   light: a_{<=B} 0.353557 < w1: True, b_{<=B} 0.353557 < w1: True; no divisor a in [w1,w2+e1]: True, b in [w1,w2]: True
+   K + w2 + 2e1 - c = +0.000011 ;  IIIb - z0 - (e1 - eps/(2b(b+eps))) = 0
+c = 121/100: w1 = 0.710010 w2 = 0.704205 z0 = -0.005805 (tree defined needs z0 > 3e1: False); Lemma 1 worst slack -1.0e-07 at level 0.000000
+   light: a_{<=B} 0.352113 < w1: True, b_{<=B} 0.352113 < w1: True; no divisor a in [w1,w2+e1]: True, b in [w1,w2]: True
+   K + w2 + 2e1 - c = -0.005777 ;  IIIb - z0 - (e1 - eps/(2b(b+eps))) = 0

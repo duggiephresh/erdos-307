@@ -1,0 +1,105 @@
+====================================================================================================
+MODE D1, c = 686/625 = 1.097600
+(G) own grid: R1 = 0.645133691862035, R2 = 1.550066308137965, 180988 bands
+    LJ2  s+5z0/2-c>=0      min +2.263328832e-05 at beta = 0.999984  OK
+    SB1  s+3w2/4-c>=0      min +2.972612367e-02 at beta = 0.986719  OK
+    JJ   3w2/2-2w1>0       min +5.943738283e-02 at beta = 0.986719  OK
+    LJ1  s+3w2/2-w1-c>=0   min +5.944481509e-02 at beta = 0.986719  OK
+    SB2  s+w2-w1/4-c>=0    min +8.849726495e-02 at beta = 0.969219  OK
+    S3   3w2-4w1>=0        min +1.188747657e-01 at beta = 0.986719  OK
+    JJ3  3w2-4w1>0         min +1.188747657e-01 at beta = 0.986719  OK
+    JJ2  2w2-5w1/2>0       min +1.769798525e-01 at beta = 0.969224  OK
+    I1   z0-3e1>0          min +2.298789770e-01 at beta = 0.909284  OK
+    IIIb s+w2-c>=0         min +2.299159533e-01 at beta = 0.909279  OK
+    F                      min +0.000000000e+00 at beta = 0.645139  OK
+    zc                     min +0.000000000e+00 at beta = 0.645129  OK
+    IIa                    min +3.993189546e-06 at beta = 0.645129  OK
+    Fg                     min +3.225608391e-01 at beta = 0.645129  OK
+    Fg2                    min +1.022496815e+01 at beta = 1.550064  OK
+    grid all OK: True  (19.3s)
+    K1 (k-2)e1 >= c                                         OK
+    K2 k e1 > 2(w2max+e1)  [3.200000 > 3.100100]            OK
+    lambda <= 2                                             OK
+    E eps/(2 beta0^2) < e1                                  OK
+    IIa identity eps1 - eps/(2b(b+eps)) > 0 at beta0        OK
+    T3 1/(2c) < R1-eps                                      OK
+    first band b0/2+1/(2b0) >= c                            OK
+    H: 10-3c >= c                                           OK
+    H: 10-5c-1/10 >= c+1/10 (ELEM form)                       OK
+    H: 3c <= 11                                             OK
+    H valid c <= 1.65                                       OK
+    ELEM: 1/(2c)-0.1 > 0                                      OK
+    ELEM: 1/(2(1/(2c)-0.1)) > c                               OK
+    2 > c                                                   OK
+(C) continuous beta in [R1-eps, R2+eps], rigorous interval bounds:
+    I1   z0-3e1>0          OK   smallest certified lower bound +2.293e-01 on [0.9091287, 0.9101287]  (905 intervals)
+    S3   3w2-4w1>=0        OK   smallest certified lower bound +1.168e-01 on [0.9861287, 0.9871287]  (905 intervals)
+    JJ   3w2/2-2w1>0       OK   smallest certified lower bound +5.841e-02 on [0.9861287, 0.9871287]  (905 intervals)
+    JJ2  2w2-5w1/2>0       OK   smallest certified lower bound +1.757e-01 on [0.9691287, 0.9701287]  (905 intervals)
+    JJ3  3w2-4w1>0         OK   smallest certified lower bound +1.168e-01 on [0.9861287, 0.9871287]  (905 intervals)
+    LJ1  s+3w2/2-w1-c>=0   OK   smallest certified lower bound +5.842e-02 on [0.9861287, 0.9871287]  (905 intervals)
+    SB1  s+3w2/4-c>=0      OK   smallest certified lower bound +2.921e-02 on [0.9861287, 0.9871287]  (905 intervals)
+    SB2  s+w2-w1/4-c>=0    OK   smallest certified lower bound +8.783e-02 on [0.9691287, 0.9701287]  (905 intervals)
+    IIIb s+w2-c>=0         OK   smallest certified lower bound +2.293e-01 on [0.9091287, 0.9101287]  (905 intervals)
+    LJ2  s+5z0/2-c>=0      OK   smallest certified lower bound +1.418e-08 on [1.0031287, 1.0031599]  (2605 intervals)
+    F, zc, IIa, Fg, Fg2: identities / monotone in beta, checked analytically (see REVIEW.md)
+    (0.3s)
+(B) at c + 1e-4 = 10977/10000: failing inequalities (exact point values):
+    FAIL LJ2  s+5z0/2-c>=0      -6.773e-04 at beta = 1.000141
+    float ceiling of the inequality list (eps terms kept): 1.0976032
+    closed form at beta=1 without eps terms: 1.0976143
+RESULT D1: ALL PASS
+====================================================================================================
+MODE D2, c = 11123/10000 = 1.112300
+(G) own grid: R1 = 0.625256583044181, R2 = 1.599343416955819, 194819 bands
+    SB1  s+3w2/4-c>=0      min +1.273757890e-04 at beta = 0.999932  OK
+    JJ   3w2/2-2w1>0       min +2.397522228e-04 at beta = 0.999937  OK
+    LJ1  s+3w2/2-w1-c>=0   min +2.472519077e-04 at beta = 0.999932  OK
+    S3   3w2-4w1>=0        min +4.795044456e-04 at beta = 0.999937  OK
+    JJ3  3w2-4w1>0         min +4.795044456e-04 at beta = 0.999937  OK
+    SB2  s+w2-w1/4-c>=0    min +5.082027633e-02 at beta = 0.982202  OK
+    JJ2  2w2-5w1/2>0       min +1.016257355e-01 at beta = 0.982202  OK
+    I1   z0-3e1>0          min +1.976344091e-01 at beta = 0.921462  OK
+    IIIb s+w2-c>=0         min +1.976714647e-01 at beta = 0.921457  OK
+    F                      min +0.000000000e+00 at beta = 0.625262  OK
+    zc                     min +0.000000000e+00 at beta = 0.625252  OK
+    IIa                    min +3.605200449e-06 at beta = 0.625252  OK
+    Fg                     min +3.126218967e-01 at beta = 0.625252  OK
+    Fg2                    min +1.020032921e+01 at beta = 1.599342  OK
+    grid all OK: True  (19.3s)
+    K1 (k-2)e1 >= c                                         OK
+    K2 k e1 > 2(w2max+e1)  [3.200000 > 3.198657]            OK
+    lambda <= 2                                             OK
+    E eps/(2 beta0^2) < e1                                  OK
+    IIa identity eps1 - eps/(2b(b+eps)) > 0 at beta0        OK
+    T3 1/(2c) < R1-eps                                      OK
+    first band b0/2+1/(2b0) >= c                            OK
+    H: 10-3c >= c                                           OK
+    H: 10-5c-1/10 >= c+1/10 (ELEM form)                       OK
+    H: 3c <= 11                                             OK
+    H valid c <= 1.65                                       OK
+    ELEM: 1/(2c)-0.1 > 0                                      OK
+    ELEM: 1/(2(1/(2c)-0.1)) > c                               OK
+    2 > c                                                   OK
+(C) continuous beta in [R1-eps, R2+eps], rigorous interval bounds:
+    I1   z0-3e1>0          OK   smallest certified lower bound +1.970e-01 on [0.9212516, 0.9222516]  (975 intervals)
+    S3   3w2-4w1>=0        OK   smallest certified lower bound +1.367e-06 on [1.0022516, 1.0025016]  (1191 intervals)
+    JJ   3w2/2-2w1>0       OK   smallest certified lower bound +6.834e-07 on [1.0022516, 1.0025016]  (1191 intervals)
+    JJ2  2w2-5w1/2>0       OK   smallest certified lower bound +1.003e-01 on [0.9812516, 0.9822516]  (975 intervals)
+    JJ3  3w2-4w1>0         OK   smallest certified lower bound +1.367e-06 on [1.0022516, 1.0025016]  (1191 intervals)
+    LJ1  s+3w2/2-w1-c>=0   OK   smallest certified lower bound +2.913e-07 on [0.9985016, 0.9987516]  (1171 intervals)
+    SB1  s+3w2/4-c>=0      OK   smallest certified lower bound +2.376e-06 on [0.9997516, 1.0000016]  (1151 intervals)
+    SB2  s+w2-w1/4-c>=0    OK   smallest certified lower bound +5.017e-02 on [0.9812516, 0.9822516]  (975 intervals)
+    IIIb s+w2-c>=0         OK   smallest certified lower bound +1.971e-01 on [0.9212516, 0.9222516]  (975 intervals)
+    F, zc, IIa, Fg, Fg2: identities / monotone in beta, checked analytically (see REVIEW.md)
+    (0.3s)
+(B) at c + 1e-4 = 2781/2500: failing inequalities (exact point values):
+    FAIL S3   3w2-4w1>=0        -3.205e-04 at beta = 1.000005
+    FAIL JJ3  3w2-4w1>0         -3.205e-04 at beta = 1.000005
+    FAIL JJ   3w2/2-2w1>0       -1.603e-04 at beta = 1.000005
+    FAIL LJ1  s+3w2/2-w1-c>=0   -1.528e-04 at beta = 1.000005
+    FAIL SB1  s+3w2/4-c>=0      -7.263e-05 at beta = 1.000005
+    float ceiling of the inequality list (eps terms kept): 1.1123599
+    closed form at beta=1 without eps terms: 1.1123724
+RESULT D2: ALL PASS
+exit 0

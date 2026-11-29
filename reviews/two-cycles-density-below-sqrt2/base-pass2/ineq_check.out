@@ -1,0 +1,46 @@
+r1 in [0.7543428629, 0.7543428629]   r2 in [1.3256571371, 1.3256571371]
+NOTE: BASE §3 line 280 states r1 = 0.7542430...; true r1 = 0.7543429 (0.7542430 is r1 - eps)
+I1  z0 - e1 > 0                                  certified > 0 on [0.7542429, 1.3256571];      1 boxes; min certified lower bound +0.091014 near beta=0.75424
+I2  3w2 - 5w1 > 0                                certified > 0 on [0.7542429, 1.3256571];     27 boxes; min certified lower bound +0.007524 near beta=1.03995
+I3a z0-e1-2dmin >= 0                             certified > 0 on [0.7542429, 1.3256571];     27 boxes; min certified lower bound +0.002720 near beta=1.11138
+I3b z0-e1-(w1-z0)-dmin > 0                       certified > 0 on [0.7542429, 1.3256571];     19 boxes; min certified lower bound +0.025729 near beta=1.03995
+IIIb' min(w2,2z0)+1/(2(b+eps))-c0 >= 0           certified > 0 on [0.7542429, 1.3256571];      7 boxes; min certified lower bound +0.012486 near beta=0.89710
+III(c)/(d) 1/(2(b+eps))+min_rho f - c0 > 0       certified > 0 on [0.7542429, 1.3256571];     27 boxes; min certified lower bound +0.007581 near beta=1.03995
+
+Pointwise grid minima (reporting only):
+  3w2-5w1                                       min +0.076412 at beta=0.99264
+  z0-e1-2dmin                                   min +0.036237 at beta=1.19155
+  2z0-w1-dmin-e1                                min +0.094043 at beta=1.07175
+  min(w2,2z0)+1/(2(b+eps))-c0                   min +0.227472 at beta=0.96532
+  z0-e1                                         min +0.360664 at beta=0.86155
+  w1 - z0 (III(c) interval nonempty iff >0)     min +0.000324 at beta=0.75424
+  w1/beta (theta0)                              min +0.500075 at beta=1.32566
+  max theta0 = w1/beta on grid: 0.540904  (analytic max (c0+e1)^2/2 = 0.540904 at beta = 1/(c0+e1))
+
+Algebraic checks:
+  IIa/IIb-1: w1+1/(2(b+eps))-c0 = e1 - eps/(2b(b+eps)) >= 1.2120e-05 > 0 (min at beta=BLO): True
+  IIb2 (Sigma_1): dmin + 1/(2w1) - c0 >= e1 = 1e-4 pointwise BY DEFINITION of dmin (table's +1.4e-5 is a box artefact)
+  F: identity c0 on [r1,r2]; first band beta in [r1-eps,r1): beta/2+1/(2beta)-c0 >= 0 (value at r1-eps: 3.7880e-05)
+  F first band is in fact vacuous: its beta3 in [r1-eps, r1) is outside the open interval (r1,r2), so Case 1 handles it.
+  E: eps/(2 beta^2) <= 8.7892e-05 < e1: True
+  T: max w1 = w1(BHI) = 0.662929 < min beta = 0.754243: True
+  Lemma 3 modulus exponent lambda = max(w2)+e1 <= 1.3255571
+  K1: (k-2) e1 = 2.66 >= c0: True ;  K2: k e1 = 2.6602 > 2*lambda = 2.6511143: True
+
+(H1) exponent gaps (variable level - modulus level, need >= e1), worst case over the range:
+  IIa: zc - (w2+e1)                                            min gap +0.000100  OK
+  Sigma1: z0 - (z0-e1)                                         min gap +0.000100  OK
+  IIb-1: (w2+e1) - w2                                          min gap +0.000100  OK
+  III(b) direct, mod u^2 (u<e^{w1 S}): zc - w1                 min gap +0.360964  OK
+  III(b) swap, mod v^2 (v<e^{w1 S}): (w2+e1) - w1              min gap +0.360864  OK
+  III(c), mod v^2: (w2+e1) - w1                                min gap +0.360864  OK
+  III(d), mod u^2: zc - w1                                     min gap +0.360964  OK
+
+ALL CERTIFIED: True
+
+Second pass: the document's stated margins
+I2  3w2-5w1 >= 0.0764                            certified > 191/2500 on [0.7542429, 1.3256571];   2835 boxes; min certified lower bound +0.076400 near beta=0.99404
+I3a z0-2dmin >= 0.0363  [q has -e1, so thr 0.0362] certified > 181/5000 on [0.7542429, 1.3256571];   1121 boxes; min certified lower bound +0.036200 near beta=1.19313
+I3b z0-(w1-z0)-dmin >= 0.0941 [thr 0.0940 with -e1] certified > 47/500 on [0.7542429, 1.3256571];   1299 boxes; min certified lower bound +0.094001 near beta=1.06928
+IIIb' >= 0.2273                                  certified > 2273/10000 on [0.7542429, 1.3256571];    635 boxes; min certified lower bound +0.227300 near beta=0.96113
+III(c)/(d) >= 0.0764 (doc: c0+0.0764)            certified > 191/2500 on [0.7542429, 1.3256571];   1335 boxes; min certified lower bound +0.076400 near beta=0.99025

@@ -1,0 +1,11 @@
+k=26602: (k-2)e1 = 2.66 >= c0: True
+k*e1 = 2.6602 > 2(w2max+e1) = 2.6511143: True
+min k for k*e1>2(w2max+e1): 26512 ; min k for (k-2)e1>=c0: 10402
+lambda = w2max+e1 = 1.3255571 (largest modulus exponent)
+theta0 = w1/beta < 1 on range: max w1 = 0.662929 < min beta = 0.754243: True
+max theta0 <= w1(HI)/LO = 0.878933
+w1 < beta (needed for theta/(2w1)+(1-theta)/(2(b+eps)) >= 1/(2(b+eps))): True
+eps/(2 beta^2) < e1 on range: True (value 8.789e-05)
+forced-supply identity b/2 + (2c0-b)/2 == c0 exact at sample points: True (it is an algebraic identity)
+below r1 (beta=r1-eps): beta/2+1/(2beta)-c0 = 3.788e-05 >= 0: True
+gamma = beta/2 in (0, 11]: True; gamma below r1 = c0-1/(2beta) = 0.377084 > 0

@@ -1,0 +1,56 @@
+[count] exact max_C M_d(C;P,...,P) (k copies of the box (P,2P]); mean = #n^k/d^2;
+        ERR = max_C |M(C) - M_small(C)| / #n^k, M_small = contribution of q'(h) <= Y; lemma: ERR <~ e^{o(S)} (Q/P)^{k/3}
+  d=  143 primes=[11, 13] Q=39.7 (q1=13)
+     P/Q=0.5  P=   19 #n=   16 | k=2 max=5 max/mean=399 ERR=1.95e-02 (Q/P)^{k/3}=1.63e+00 | k=3 max=21 max/mean=105 ERR=5.08e-03 (Q/P)^{k/3}=2.09e+00 | k=4 max=100 max/mean=31.2 ERR=1.48e-03 (Q/P)^{k/3}=2.67e+00
+     P/Q=1    P=   39 #n=   32 | k=2 max=5 max/mean=99.8 ERR=4.83e-03 (Q/P)^{k/3}=1.01e+00 | k=3 max=28 max/mean=17.5 ERR=8.06e-04 (Q/P)^{k/3}=1.02e+00 | k=4 max=248 max/mean=4.84 ERR=1.88e-04 (Q/P)^{k/3}=1.02e+00
+     P/Q=2    P=   79 #n=   67 | k=2 max=8 max/mean=36.4 ERR=1.73e-03 (Q/P)^{k/3}=6.32e-01 | k=3 max=63 max/mean=4.28 ERR=1.61e-04 (Q/P)^{k/3}=5.02e-01 | k=4 max=1624 max/mean=1.65 ERR=3.17e-05 (Q/P)^{k/3}=3.99e-01
+     P/Q=4    P=  158 #n=  133 | k=2 max=15 max/mean=17.3 ERR=7.99e-04 (Q/P)^{k/3}=3.98e-01 | k=3 max=300 max/mean=2.61 ERR=7.86e-05 (Q/P)^{k/3}=2.51e-01 | k=4 max=1.772e+04 max/mean=1.16 ERR=7.73e-06 (Q/P)^{k/3}=1.58e-01
+     P/Q=8    P=  317 #n=  266 | k=2 max=24 max/mean=6.94 ERR=2.86e-04 (Q/P)^{k/3}=2.50e-01 | k=3 max=1260 max/mean=1.37 ERR=1.80e-05 (Q/P)^{k/3}=1.25e-01 | k=4 max=2.599e+05 max/mean=1.06 ERR=2.93e-06 (Q/P)^{k/3}=6.26e-02
+  d=  323 primes=[17, 19] Q=74.1 (q1=19)
+     P/Q=0.5  P=   37 #n=   33 | k=2 max=5 max/mean=479 ERR=4.58e-03 (Q/P)^{k/3}=1.59e+00 | k=3 max=28 max/mean=81.3 ERR=7.70e-04 (Q/P)^{k/3}=2.00e+00 | k=4 max=154 max/mean=13.5 ERR=1.20e-04 (Q/P)^{k/3}=2.52e+00
+     P/Q=1    P=   74 #n=   66 | k=2 max=7 max/mean=168 ERR=1.60e-03 (Q/P)^{k/3}=1.00e+00 | k=3 max=46 max/mean=16.7 ERR=1.50e-04 (Q/P)^{k/3}=1.00e+00 | k=4 max=528 max/mean=2.9 ERR=1.82e-05 (Q/P)^{k/3}=1.00e+00
+     P/Q=2    P=  148 #n=  131 | k=2 max=16 max/mean=97.3 ERR=9.23e-04 (Q/P)^{k/3}=6.31e-01 | k=3 max=102 max/mean=4.73 ERR=3.58e-05 (Q/P)^{k/3}=5.01e-01 | k=4 max=4068 max/mean=1.44 ERR=4.23e-06 (Q/P)^{k/3}=3.98e-01
+     P/Q=4    P=  296 #n=  264 | k=2 max=22 max/mean=32.9 ERR=3.06e-04 (Q/P)^{k/3}=3.97e-01 | k=3 max=375 max/mean=2.13 ERR=1.08e-05 (Q/P)^{k/3}=2.50e-01 | k=4 max=5.126e+04 max/mean=1.1 ERR=9.77e-07 (Q/P)^{k/3}=1.58e-01
+     P/Q=8    P=  592 #n=  528 | k=2 max=32 max/mean=12 ERR=1.05e-04 (Q/P)^{k/3}=2.50e-01 | k=3 max=1908 max/mean=1.35 ERR=3.37e-06 (Q/P)^{k/3}=1.25e-01 | k=4 max=7.665e+05 max/mean=1.03 ERR=2.73e-07 (Q/P)^{k/3}=6.26e-02
+  d=  899 primes=[29, 31] Q=161.5 (q1=31)
+     P/Q=0.5  P=   80 #n=   74 | k=2 max=11 max/mean=1.62e+03 ERR=2.01e-03 (Q/P)^{k/3}=1.60e+00 | k=3 max=52 max/mean=104 ERR=1.27e-04 (Q/P)^{k/3}=2.02e+00 | k=4 max=579 max/mean=15.6 ERR=1.81e-05 (Q/P)^{k/3}=2.55e+00
+     P/Q=1    P=  161 #n=  150 | k=2 max=13 max/mean=467 ERR=5.77e-04 (Q/P)^{k/3}=1.00e+00 | k=3 max=97 max/mean=23.2 ERR=2.75e-05 (Q/P)^{k/3}=1.00e+00 | k=4 max=1801 max/mean=2.88 ERR=2.32e-06 (Q/P)^{k/3}=1.00e+00
+     P/Q=2    P=  322 #n=  301 | k=2 max=13 max/mean=116 ERR=1.42e-04 (Q/P)^{k/3}=6.31e-01 | k=3 max=169 max/mean=5.01 ERR=4.96e-06 (Q/P)^{k/3}=5.01e-01 | k=4 max=1.248e+04 max/mean=1.23 ERR=2.89e-07 (Q/P)^{k/3}=3.98e-01
+     P/Q=4    P=  645 #n=  603 | k=2 max=52 max/mean=116 ERR=1.42e-04 (Q/P)^{k/3}=3.97e-01 | k=3 max=891 max/mean=3.28 ERR=2.83e-06 (Q/P)^{k/3}=2.50e-01 | k=4 max=1.82e+05 max/mean=1.11 ERR=1.39e-07 (Q/P)^{k/3}=1.58e-01
+     P/Q=8    P= 1291 #n= 1205 | k=2 max=64 max/mean=35.6 ERR=4.28e-05 (Q/P)^{k/3}=2.50e-01 | k=3 max=3132 max/mean=1.45 ERR=5.52e-07 (Q/P)^{k/3}=1.25e-01 | k=4 max=2.649e+06 max/mean=1.02 ERR=1.93e-08 (Q/P)^{k/3}=6.25e-02
+  d=  105 primes=[3, 5, 7] Q=22.9 (q1=21)
+     P/Q=0.5  P=   11 #n=    5 | k=2 max=2 max/mean=882 ERR=7.99e-02 (Q/P)^{k/3}=1.63e+00 | k=3 max=6 max/mean=529 ERR=4.79e-02 (Q/P)^{k/3}=2.08e+00 | k=4 max=24 max/mean=423 ERR=3.83e-02 (Q/P)^{k/3}=2.66e+00
+     P/Q=1    P=   22 #n=   11 | k=2 max=2 max/mean=182 ERR=1.65e-02 (Q/P)^{k/3}=1.03e+00 | k=3 max=9 max/mean=74.5 ERR=6.69e-03 (Q/P)^{k/3}=1.04e+00 | k=4 max=48 max/mean=36.1 ERR=3.19e-03 (Q/P)^{k/3}=1.06e+00
+     P/Q=2    P=   45 #n=   21 | k=2 max=4 max/mean=100 ERR=8.99e-03 (Q/P)^{k/3}=6.38e-01 | k=3 max=18 max/mean=21.4 ERR=1.85e-03 (Q/P)^{k/3}=5.09e-01 | k=4 max=132 max/mean=7.48 ERR=5.77e-04 (Q/P)^{k/3}=4.07e-01
+     P/Q=4    P=   91 #n=   42 | k=2 max=8 max/mean=50 ERR=4.43e-03 (Q/P)^{k/3}=3.99e-01 | k=3 max=60 max/mean=8.93 ERR=7.05e-04 (Q/P)^{k/3}=2.52e-01 | k=4 max=840 max/mean=2.98 ERR=1.66e-04 (Q/P)^{k/3}=1.59e-01
+     P/Q=8    P=  183 #n=   83 | k=2 max=26 max/mean=41.6 ERR=3.60e-03 (Q/P)^{k/3}=2.50e-01 | k=3 max=222 max/mean=4.28 ERR=2.83e-04 (Q/P)^{k/3}=1.25e-01 | k=4 max=8328 max/mean=1.93 ERR=7.16e-05 (Q/P)^{k/3}=6.26e-02
+  d=  385 primes=[5, 7, 11] Q=55.0 (q1=55)
+     P/Q=0.5  P=   27 #n=   17 | k=2 max=2 max/mean=1.03e+03 ERR=6.91e-03 (Q/P)^{k/3}=1.61e+00 | k=3 max=9 max/mean=272 ERR=1.83e-03 (Q/P)^{k/3}=2.04e+00 | k=4 max=48 max/mean=85.2 ERR=5.68e-04 (Q/P)^{k/3}=2.58e+00
+     P/Q=1    P=   55 #n=   35 | k=2 max=2 max/mean=242 ERR=1.63e-03 (Q/P)^{k/3}=1.00e+00 | k=3 max=18 max/mean=62.2 ERR=4.13e-04 (Q/P)^{k/3}=1.00e+00 | k=4 max=144 max/mean=14.2 ERR=8.92e-05 (Q/P)^{k/3}=1.00e+00
+     P/Q=2    P=  110 #n=   68 | k=2 max=4 max/mean=128 ERR=8.59e-04 (Q/P)^{k/3}=6.30e-01 | k=3 max=30 max/mean=14.1 ERR=8.91e-05 (Q/P)^{k/3}=5.00e-01 | k=4 max=468 max/mean=3.24 ERR=1.52e-05 (Q/P)^{k/3}=3.97e-01
+     P/Q=4    P=  220 #n=  137 | k=2 max=10 max/mean=79 ERR=5.24e-04 (Q/P)^{k/3}=3.97e-01 | k=3 max=87 max/mean=5.02 ERR=2.70e-05 (Q/P)^{k/3}=2.50e-01 | k=4 max=3426 max/mean=1.44 ERR=3.02e-06 (Q/P)^{k/3}=1.57e-01
+     P/Q=8    P=  440 #n=  275 | k=2 max=22 max/mean=43.1 ERR=2.81e-04 (Q/P)^{k/3}=2.50e-01 | k=3 max=312 max/mean=2.22 ERR=8.12e-06 (Q/P)^{k/3}=1.25e-01 | k=4 max=4.499e+04 max/mean=1.17 ERR=9.77e-07 (Q/P)^{k/3}=6.25e-02
+  d= 1001 primes=[7, 11, 13] Q=104.9 (q1=91)
+     P/Q=0.5  P=   52 #n=   38 | k=2 max=4 max/mean=2.78e+03 ERR=2.77e-03 (Q/P)^{k/3}=1.60e+00 | k=3 max=15 max/mean=274 ERR=2.72e-04 (Q/P)^{k/3}=2.02e+00 | k=4 max=96 max/mean=46.1 ERR=4.50e-05 (Q/P)^{k/3}=2.55e+00
+     P/Q=1    P=  104 #n=   75 | k=2 max=5 max/mean=891 ERR=8.88e-04 (Q/P)^{k/3}=1.01e+00 | k=3 max=27 max/mean=64.1 ERR=6.30e-05 (Q/P)^{k/3}=1.01e+00 | k=4 max=252 max/mean=7.98 ERR=6.97e-06 (Q/P)^{k/3}=1.01e+00
+     P/Q=2    P=  209 #n=  150 | k=2 max=7 max/mean=312 ERR=3.10e-04 (Q/P)^{k/3}=6.32e-01 | k=3 max=49 max/mean=14.5 ERR=1.35e-05 (Q/P)^{k/3}=5.02e-01 | k=4 max=1128 max/mean=2.23 ERR=1.23e-06 (Q/P)^{k/3}=3.99e-01
+     P/Q=4    P=  419 #n=  302 | k=2 max=10 max/mean=110 ERR=1.08e-04 (Q/P)^{k/3}=3.97e-01 | k=3 max=121 max/mean=4.4 ERR=3.39e-06 (Q/P)^{k/3}=2.50e-01 | k=4 max=1.058e+04 max/mean=1.27 ERR=2.74e-07 (Q/P)^{k/3}=1.58e-01
+     P/Q=8    P=  839 #n=  603 | k=2 max=18 max/mean=49.6 ERR=4.83e-05 (Q/P)^{k/3}=2.50e-01 | k=3 max=480 max/mean=2.19 ERR=1.19e-06 (Q/P)^{k/3}=1.25e-01 | k=4 max=1.407e+05 max/mean=1.07 ERR=6.73e-08 (Q/P)^{k/3}=6.25e-02
+  d= 1155 primes=[3, 5, 7, 11] Q=112.7 (q1=105)
+     P/Q=0.5  P=   56 #n=   25 | k=2 max=2 max/mean=4.27e+03 ERR=3.20e-03 (Q/P)^{k/3}=1.59e+00 | k=3 max=12 max/mean=1.02e+03 ERR=7.67e-04 (Q/P)^{k/3}=2.01e+00 | k=4 max=48 max/mean=164 ERR=1.22e-04 (Q/P)^{k/3}=2.54e+00
+     P/Q=1    P=  112 #n=   46 | k=2 max=2 max/mean=1.26e+03 ERR=9.45e-04 (Q/P)^{k/3}=1.00e+00 | k=3 max=12 max/mean=164 ERR=1.23e-04 (Q/P)^{k/3}=1.01e+00 | k=4 max=96 max/mean=28.6 ERR=2.07e-05 (Q/P)^{k/3}=1.01e+00
+     P/Q=2    P=  225 #n=   94 | k=2 max=4 max/mean=604 ERR=4.52e-04 (Q/P)^{k/3}=6.31e-01 | k=3 max=30 max/mean=48.2 ERR=3.53e-05 (Q/P)^{k/3}=5.01e-01 | k=4 max=312 max/mean=5.33 ERR=3.27e-06 (Q/P)^{k/3}=3.98e-01
+     P/Q=4    P=  450 #n=  187 | k=2 max=8 max/mean=305 ERR=2.27e-04 (Q/P)^{k/3}=3.97e-01 | k=3 max=63 max/mean=12.9 ERR=8.79e-06 (Q/P)^{k/3}=2.50e-01 | k=4 max=2184 max/mean=2.38 ERR=1.07e-06 (Q/P)^{k/3}=1.58e-01
+     P/Q=8    P=  901 #n=  375 | k=2 max=26 max/mean=247 ERR=1.84e-04 (Q/P)^{k/3}=2.50e-01 | k=3 max=240 max/mean=6.07 ERR=3.69e-06 (Q/P)^{k/3}=1.25e-01 | k=4 max=2.626e+04 max/mean=1.77 ERR=4.67e-07 (Q/P)^{k/3}=6.26e-02
+  d= 1763 primes=[41, 43] Q=268.9 (q1=43)
+     P/Q=0.5  P=  134 #n=  128 | k=2 max=11 max/mean=2.09e+03 ERR=6.71e-04 (Q/P)^{k/3}=1.59e+00 | k=3 max=109 max/mean=162 ERR=5.17e-05 (Q/P)^{k/3}=2.01e+00 | k=4 max=859 max/mean=9.95 ERR=2.88e-06 (Q/P)^{k/3}=2.53e+00
+     P/Q=1    P=  268 #n=  255 | k=2 max=15 max/mean=717 ERR=2.30e-04 (Q/P)^{k/3}=1.00e+00 | k=3 max=193 max/mean=36.2 ERR=1.13e-05 (Q/P)^{k/3}=1.00e+00 | k=4 max=3787 max/mean=2.78 ERR=5.74e-07 (Q/P)^{k/3}=1.00e+00
+     P/Q=2    P=  537 #n=  512 | k=2 max=21 max/mean=249 ERR=7.98e-05 (Q/P)^{k/3}=6.31e-01 | k=3 max=325 max/mean=7.53 ERR=2.10e-06 (Q/P)^{k/3}=5.01e-01 | k=4 max=2.768e+04 max/mean=1.25 ERR=8.11e-08 (Q/P)^{k/3}=3.98e-01
+     P/Q=4    P= 1075 #n= 1025 | k=2 max=50 max/mean=148 ERR=4.73e-05 (Q/P)^{k/3}=3.97e-01 | k=3 max=1410 max/mean=4.07 ERR=9.88e-07 (Q/P)^{k/3}=2.50e-01 | k=4 max=4.012e+05 max/mean=1.13 ERR=4.17e-08 (Q/P)^{k/3}=1.58e-01
+     P/Q=8    P= 2150 #n= 2049 | k=2 max=66 max/mean=48.9 ERR=1.54e-05 (Q/P)^{k/3}=2.50e-01 | k=3 max=4686 max/mean=1.69 ERR=2.23e-07 (Q/P)^{k/3}=1.25e-01 | k=4 max=5.737e+06 max/mean=1.01 ERR=3.72e-09 (Q/P)^{k/3}=6.25e-02
+  d= 2310 primes=[2, 3, 5, 7, 11] Q=179.8 (q1=165)
+     P/Q=0.5  P=   89 #n=   17 | k=2 max=2 max/mean=3.69e+04 ERR=6.92e-03 (Q/P)^{k/3}=1.60e+00 | k=3 max=6 max/mean=6.52e+03 ERR=1.22e-03 (Q/P)^{k/3}=2.02e+00 | k=4 max=36 max/mean=2.3e+03 ERR=4.31e-04 (Q/P)^{k/3}=2.55e+00
+     P/Q=1    P=  179 #n=   35 | k=2 max=2 max/mean=8.71e+03 ERR=1.63e-03 (Q/P)^{k/3}=1.00e+00 | k=3 max=12 max/mean=1.49e+03 ERR=2.79e-04 (Q/P)^{k/3}=1.00e+00 | k=4 max=72 max/mean=256 ERR=4.76e-05 (Q/P)^{k/3}=1.01e+00
+     P/Q=2    P=  359 #n=   75 | k=2 max=4 max/mean=3.79e+03 ERR=7.11e-04 (Q/P)^{k/3}=6.31e-01 | k=3 max=18 max/mean=228 ERR=4.24e-05 (Q/P)^{k/3}=5.01e-01 | k=4 max=192 max/mean=32.4 ERR=5.71e-06 (Q/P)^{k/3}=3.98e-01
+     P/Q=4    P=  719 #n=  149 | k=2 max=6 max/mean=1.44e+03 ERR=2.70e-04 (Q/P)^{k/3}=3.97e-01 | k=3 max=42 max/mean=67.8 ERR=1.23e-05 (Q/P)^{k/3}=2.50e-01 | k=4 max=936 max/mean=10.1 ERR=1.47e-06 (Q/P)^{k/3}=1.58e-01
+     P/Q=8    P= 1438 #n=  298 | k=2 max=14 max/mean=841 ERR=1.57e-04 (Q/P)^{k/3}=2.50e-01 | k=3 max=135 max/mean=27.2 ERR=4.67e-06 (Q/P)^{k/3}=1.25e-01 | k=4 max=8736 max/mean=5.91 ERR=7.47e-07 (Q/P)^{k/3}=6.25e-02

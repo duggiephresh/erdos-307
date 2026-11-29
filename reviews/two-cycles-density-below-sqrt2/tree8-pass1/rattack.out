@@ -1,0 +1,4 @@
+S1: smallest max(T',CJ) found = 1.312622 (target 1.290994) at kappa,mu,rho,pi,tau = [0.75796, 0.75796, 0.44295, 0.31501, 0.105]
+   below target: False
+M2: smallest max(T',CJ) found = 1.309323 (target 1.300000) at kappa,mu,rho,pi,tau = [0.76027, 0.76027, 0.54305, 0.21722, 0.0]
+   below target: False

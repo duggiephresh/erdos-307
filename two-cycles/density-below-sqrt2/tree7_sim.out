@@ -1,0 +1,12 @@
+accepted configurations (Lemma 1 at every cutoff): 19445
+rows fired: {'W': 18917, 'J': 483, 'LL': 45}
+  row J   worst (actual - proof bound) = +0.0013   (actual 1.2242, bound 1.2230)
+  row LL  worst (actual - proof bound) = -0.0030   (actual 1.5090, bound 1.5120)
+  row W   worst (actual - proof bound) = +0.0002   (actual 1.2249, bound 1.2247)
+violations of the proof bounds (beyond TOL): 0
+
+T-prime-extremal configuration: Lemma 1 at every cutoff: True
+  c = 1.2247 : row J(b), count value 1.22375, proof bound 1.22175, c - value = +0.00095  (model: e1 = 0.002, unit 0.001; the proof bound is what is tested)
+  c = 1.2500 : row J(b), count value 1.22375, proof bound 1.22175, c - value = +0.02625  CONTROL FAILS AS REQUIRED
+  alternative count (count a = the jumper; modulus b_{<B} = 408 units; pin on q at zeta = B_a): 1.42425
+MUTATION (LL counts the larger part): LL cases 21, bound violated 20  (must be > 0)

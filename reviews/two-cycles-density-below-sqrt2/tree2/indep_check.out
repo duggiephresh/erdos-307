@@ -1,0 +1,25 @@
+Part 1: 160289 band ends, R1 = 0.676581532743997, R2 = 1.478018467256003, failures 0
+   STR 2w2-3w1>=0               min +0.000231622 at beta 0.999952
+   LJ s+2z0-c>=0                min +0.000239122 at beta 0.999952
+   SA z0-dmin-e1>0              min +0.050727483 at beta 1.111407
+   JJ 3w2/2-2w1>0               min +0.142523370 at beta 0.968472
+   IIa w1+s-c>=0                min +0.000004539 at beta 0.676577
+   IIb2 dmin+1/(2w1)-c>=0       min +0.000010000 at beta 0.815417
+   IIIb w2+s-c>=0               min +0.275231193 at beta 0.892462
+   I1 z0-3e1>0                  min +0.275194331 at beta 0.892467
+   F b/2+1/(2zc)-c>=0           min +0.000000000 at beta 0.676587
+   Fg 0<c-1/(2zc)<=11           min +0.338285305 at beta 0.676577
+   zc<=b                        min +0.000000000 at beta 0.676577
+   w1<b (q-range nonempty etc)  min +0.336903562 at beta 0.707107
+Part 2 (every eps-box of [R1-eps, R2+eps], 160290 boxes): rigorous lower bounds
+   STR  >= +0.000224121 (box at 0.999952) OK
+   LJ   >= +0.000231621 (box at 0.999952) OK
+   SA   >= +0.050722888 (box at 1.111402) OK
+   JJ   >= +0.142518039 (box at 0.968467) OK
+Part 3: K1 (k-2)e1 = 2.95998 >= c: True ; K2 k e1 = 2.96 > 2(w2max+e1) = 2.9560085: True ; lambda = 1.4780042
+   E: eps/(2 beta0^2) = 5.461e-06 < e1: True ; first-band w1 = 0.338295, last-band w1 = 0.739019
+   STR at beta = 1 closed form 3/2 + 2/(2c-1) - 3c - 7e1 = +0.000231628
+   c = 10773/10000 : (2c-1)^2 - 4/3 = -2.322e-04
+   c = 21547/20000 : (2c-1)^2 - 4/3 = -1.243e-06
+   c = 5387/5000 : (2c-1)^2 - 4/3 = +2.297e-04
+RESULT: PASS

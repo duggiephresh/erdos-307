@@ -1,0 +1,8 @@
+integers: subsets<=6 of first 16 primes, 132 (A,B)         instances   98853  violations 0  types {'S1': 64801, 'j=1,m=2': 8714, 'j=1,m=3': 124, 'j=2,m=1': 19905, 'j=2,m=2': 1471, 'j=2,m=3': 7, 'j=3,m=1': 3389, 'j=3,m=2': 295, 'j=4,m=1': 143, 'j=4,m=2': 2, 'j=5,m=1': 2}
+                                                           controls: C1 6455, C2 521, C3 98853, C4 11097
+integers: random subsets<=9 of primes<400, random (A,B)    instances    3661  violations 0  types {'S1': 95, 'j=1,m=2': 4, 'j=2,m=1': 3350, 'j=2,m=2': 102, 'j=2,m=3': 1, 'j=3,m=1': 104, 'j=3,m=2': 4, 'j=4,m=1': 1}
+                                                           controls: C1 9, C2 23, C3 3661, C4 31
+abstract levels, A=1, B in (1.02,1.9), clustered           instances    8959  violations 0  types {'S1': 5902, 'j=1,m=2': 1237, 'j=1,m=3': 117, 'j=1,m=4': 13, 'j=1,m=5': 6, 'j=1,m=6': 2, 'j=1,m=7': 1, 'j=2,m=1': 1422, 'j=2,m=2': 88, 'j=2,m=3': 21, 'j=2,m=4': 2, 'j=3,m=1': 122, 'j=3,m=2': 7, 'j=3,m=3': 2, 'j=4,m=1': 15, 'j=5,m=1': 2}
+                                                           controls: C1 548, C2 13, C3 8959, C4 854
+abstract levels, constructed nested jumpers (depth<=4)     instances    5624  violations 0  types {'S1': 2562, 'j=1,m=2': 720, 'j=1,m=3': 127, 'j=1,m=4': 13, 'j=1,m=5': 2, 'j=2,m=1': 1351, 'j=2,m=2': 156, 'j=2,m=3': 20, 'j=2,m=4': 2, 'j=3,m=1': 468, 'j=3,m=2': 40, 'j=3,m=3': 3, 'j=4,m=1': 134, 'j=4,m=2': 12, 'j=5,m=1': 14}
+                                                           controls: C1 315, C2 22, C3 5624, C4 375

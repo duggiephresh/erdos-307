@@ -1,0 +1,4 @@
+set 1 (subsets of first 14 primes, 276 windows incl. B = A^12): {'jumpers': 39783, 'viol': 0, 'C1fail': 14084, 'C2fail': 39783, 'depth1': 20531, 'depth2': 14769, 'depth3': 4233, 'depth4': 250}
+set 2 (random subsets of primes < 100, random windows): {'jumpers': 45029, 'viol': 0, 'C1fail': 876, 'C2fail': 45029, 'depth2': 21742, 'depth3': 18847, 'depth1': 1299, 'depth5': 85, 'depth4': 3056}
+controls must fail somewhere: C1 (exponent 0.8) 14084 / 876 ; C2 (t = n_{<q_j}) 39783 / 45029
+RESULT NO VIOLATIONS

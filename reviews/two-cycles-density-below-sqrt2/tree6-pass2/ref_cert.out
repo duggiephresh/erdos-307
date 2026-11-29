@@ -1,0 +1,12 @@
+c = 1.2070     e1 = 1/100000   k = 380000     I1:OK ord:OK E:OK T2T3:OK K1:OK L4range:OK L3range:OK  ALL PASS
+    z0 lower bound +1.8357e-04  I1 margin +1.5357e-04  T2/T3 margin +1.7730e-02  E 8.864e-06  R1 0.5310939 R2 1.8829061
+c = 1.2071     e1 = 1/1000000  k = 3800000    I1:OK ord:OK E:OK T2T3:OK K1:OK L4range:OK L3range:OK  ALL PASS
+    z0 lower bound +1.0562e-05  I1 margin +7.5624e-06  T2/T3 margin +1.7643e-02  E 8.866e-07  R1 0.5310154 R2 1.8831846
+c = 1.20711    e1 = 1/1000000  k = 3800000    I1:FAIL ord:FAIL E:OK T2T3:OK K1:OK L4range:OK L3range:OK  ALL FAIL
+    z0 lower bound -9.4376e-06  I1 margin -1.2438e-05  T2/T3 margin +1.7633e-02  E 8.866e-07  R1 0.5310075 R2 1.8832125
+c = 1.2071068  e1 = 1/10000000 k = 38000000   I1:FAIL ord:FAIL E:OK T2T3:OK K1:OK L4range:OK L3range:OK  ALL FAIL
+    z0 lower bound -3.3763e-07  I1 margin -6.3763e-07  T2/T3 margin +1.7638e-02  E 8.866e-08  R1 0.5310100 R2 1.8832036
+c = 1.20710    e1 = 1/100000   k = 380000     I1:FAIL ord:FAIL E:OK T2T3:OK K1:OK L4range:OK L3range:OK  ALL FAIL
+    z0 lower bound -1.6438e-05  I1 margin -4.6438e-05  T2/T3 margin +1.7630e-02  E 8.866e-06  R1 0.5310154 R2 1.8831846
+I1 ceiling at e1 = 1e-05: c < 1.207076782  (ceiling e1 -> 0: (1+sqrt2)/2 = 1.207106781)
+I1 ceiling at e1 = 1e-06: c < 1.207103781  (ceiling e1 -> 0: (1+sqrt2)/2 = 1.207106781)

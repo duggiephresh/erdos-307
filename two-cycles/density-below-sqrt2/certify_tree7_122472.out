@@ -1,0 +1,34 @@
+TREE7 certificate ; c = 15309/12500 = 1.2247200 ; e1 = 1/100000 ; k = 130000
+kappa range for rows W, J, LL: (1/(2c), KMAX] = (0.4082566, 11]
+
+--- (a) closed forms (exact) ---
+J   (c + 3e1/2)^2 <= 3/2          [Lemma T', rows J(a), J(b)]  +0.000024180  OK 
+LL  (c + 4e1)^2 <= 2              [row LL]                     +0.499962942  OK 
+WIN (c + 3e1)^2 < 2               [z_X > e1: Lemma T' H1, Pi0>8XL] +0.499987438  OK 
+K1  (k-2)e1 - c >= 0              [Lemma 3 error terms]        +0.075260000  OK 
+D   2 - c > 0                     [row 0, discard b <= x e^{-2S}] +0.775280000  OK 
+H   (M-eta)/6 - c >= 0            [row 1: M-5c-eta >= c]       +0.425280000  OK 
+H'  M - 4c > 0                    [row 1, Case 3]              +5.101120000  OK 
+H'' M - 2c - eta >= 0             [row 1]                      +7.450560000  OK 
+H3  11 - 3c >= 0                  [row 1, SMOOTH Lemma 2 windows]  +7.325840000  OK 
+L4  1/(2c) > 0 (Lemma 4 range [1/(2c), KMAX+1] compact)        +0.408256581  OK 
+
+--- (b) box certificate on (1/(2c), KMAX] (independent of AM-GM) ---
+boxes: 1130, all PASS
+  min box margin J    +2.041e-08  at kappa in [0.8211885, 0.8212289]
+  min box margin LL   +1.377e-01  at kappa in [0.4910046, 0.5737526]
+  min box margin WIN  +1.377e-01  at kappa in [0.4910046, 0.5737526]
+
+--- (c) point values at the extremal kappa (exact rationals near the minimisers) ---
+  J    at kappa = 1633/2000 : +0.000009871
+  LL   at kappa = 7071/10000 : +0.189453562
+  WIN  at kappa = 7071/10000 : +0.189463562
+
+--- (d) binding check: the same list at c + 10^-5 and at c = 1.2248 ---
+  c = 1.22473 : J -3.150e-07 (FAIL)  LL +4.999e-01  WIN +5.000e-01
+  c = 1.22480 : J -1.718e-04 (FAIL)  LL +4.998e-01  WIN +4.998e-01
+
+ceiling of this tree (e1 -> 0): sqrt(3/2) = 1.2247448714 (row J at kappa = sqrt(2/3) = 0.8164966);
+next: sqrt 2 = 1.4142136 (LL, WIN); then H members 1.65.
+
+RESULT: ALL PASS
