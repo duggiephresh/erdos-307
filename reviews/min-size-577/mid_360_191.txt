@@ -1,0 +1,2 @@
+X=360 t=191/100 leaves: v2_nomod4=9 v2_mod4=5 ref=9 ref|mod4=5  AGREE
+   v2: X=360 n=72 mod4=1 shard=0/1 threads=1 nodes=485836877 dof_solves=111562310 leaves=5 linprune=58732320 massprune=219394439 time=19.927s

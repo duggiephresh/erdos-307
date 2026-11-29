@@ -1,0 +1,2 @@
+|U|=73 max=563 T-2=1.184557e-03 Legendre=True c%4=2 N'-2N square=False N'+2N square=False SOLUTION=False
+|U|=70 max=569 T-2=9.805084e-04 Legendre=True c%4=2 N'-2N square=False N'+2N square=False SOLUTION=False

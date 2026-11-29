@@ -1,0 +1,2 @@
+X=331 t=187/100 leaves: v2_nomod4=188 v2_mod4=37 ref=188 ref|mod4=37  AGREE
+   v2: X=331 n=67 mod4=1 shard=0/1 threads=1 nodes=480501855 dof_solves=117977764 leaves=37 linprune=63253300 massprune=206102108 time=19.061s

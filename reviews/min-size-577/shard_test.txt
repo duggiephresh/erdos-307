@@ -1,0 +1,8 @@
+X=331 n=67 mod4=0 shard=0/1 threads=1 nodes=679679234 dof_solves=167890955 leaves=188 linprune=91455833 massprune=292018471 time=28.686s
+X=331 t=187/100 --no-mod4 split=1: ref=     188 union=     188 uniq=     188 diff=       0
+X=331 t=187/100 --no-mod4 split=3: ref=     188 union=     188 uniq=     188 diff=       0
+X=331 t=187/100 --no-mod4 split=25: ref=     188 union=     188 uniq=     188 diff=       0
+X=360 n=72 mod4=0 shard=0/1 threads=1 nodes=670762717 dof_solves=155157662 leaves=9 linprune=85915492 massprune=304628713 time=27.411s
+X=360 t=191/100 --no-mod4 split=1: ref=       9 union=       9 uniq=       9 diff=       0
+X=360 t=191/100 --no-mod4 split=3: ref=       9 union=       9 uniq=       9 diff=       0
+X=360 t=191/100 --no-mod4 split=25: ref=       9 union=       9 uniq=       9 diff=       0

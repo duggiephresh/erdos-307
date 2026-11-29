@@ -1,6 +1,6 @@
 # Minimum size of a prime solution of #307
 
-Setting. A prime solution is a pair of disjoint finite sets P, Q of primes solving #307 in the form of `CLAIMS.md` (C1–C3), with U = P ∪ Q, N = ∏U, A = ∏P, B = ∏Q. Two results are recorded here. Neither decides #307.
+Setting. A prime solution is a pair of disjoint finite sets P, Q of primes solving #307 in the form of `CLAIMS.md` (C1–C3), with U = P ∪ Q, N = ∏U, A = ∏P, B = ∏Q. Three results are recorded here (Theorem B′ strengthens Theorem B). None decides #307.
 
 Notation: T(U) = Σ_{u∈U} 1/u, σ_P = Σ_{p∈P} 1/p, σ_Q = Σ_{q∈Q} 1/q, N′ = Σ_{u∈U} N/u. All scripts run from this folder.
 
@@ -78,3 +78,37 @@ leaf reached the exact mass check. Hence no solution has max(P ∪ Q) ≤ 500, i
 **Cost.** The search grows by about a factor 100–150 for every +50 in X; X = 550 would take on the order of several core-days.
 
 **Scope.** Theorem B bounds the largest prime from below by a finite computation. It is not a statement about the structure of solutions, and it uses only (M) and (L).
+
+## Theorem B′ (largest prime ≥ 577)
+
+**Statement.** Every prime solution has max(P ∪ Q) ≥ 577.
+
+**Reduction.** The odd primes up to 571 have Σ 1/p = 1.61525 < 2 (exact), so by (M) a support inside the primes ≤ 571 contains 2.
+It is enough to show that no set U with 2 ∈ U ⊆ {primes ≤ 571} satisfies (M), (L) and the mod-4 rule below; the next prime
+after 571 is 577.
+
+**Mod-4 rule.** If 2 ∈ U, then c := #{odd p ∈ U : p ≡ 1 (mod 4)} ≡ 2 (mod 4). Proof (`reviews/min-size-577/REVIEW.md`, §2):
+by (R), N′ = A² + B² ≡ 4 + 1 = 5 (mod 8) with A even; with N = 2M one has N′ ≡ M(1 + 2Σ_{odd p∈U} p) (mod 8); the product of all
+the conditions (L), with quadratic reciprocity, fixes M mod 8 in terms of the counts of primes in each class mod 8; solving
+gives 2c ≡ 4 (mod 8). Checked over all residue-count classes by `reviews/min-size-577/check_mod4_rule.py` (output `mod4_rule.txt`:
+0 violating classes). This condition is not implied by the Legendre system.
+
+**Search (`maxprime_mod4.c`).** A complete depth-first search over U = {2} ∪ S, S any subset of the 104 odd primes ≤ 571 (it covers
+max U ≤ X, not only max U = X). Prunes: *mass* in exact integer arithmetic (w_p = ⌈10^16/p⌉, target ⌊10^16(2 − ½)⌋ for the odd
+part, so a pruned node has T(U) < 2); *Legendre* conditions (L) as GF(2) equations with high-bit pivoting; the *mod-4* rule as a
+parity row at the root and in full at each leaf. Surviving leaves are printed and checked exactly.
+
+**Run record (`run571.out`).** Command `./maxprime_mod4 571 --threads 14 --split-depth 25`;
+`DONE X=571 mod4=1 shard=0/1 nodes=3485326143838 leaves=2 time=18833.934s` (3,485,326,143,838 nodes, 2 leaves). The two leaves
+(|U| = 73, max 563; |U| = 70, max 569) pass (M), (L) and the mod-4 rule, but for neither is N′ − 2N or N′ + 2N a square
+(`check_run571_leaves.py run571.out`, output `check_run571_leaves.out`), whereas a solution has N′ ± 2N = (A ± B)². Hence no solution
+has max(P ∪ Q) ≤ 571.
+
+**Review.** `reviews/min-size-577/REVIEW.md`: SOUND. Cross-checked against `maxprime.c` (with a lowered target) and the
+independent brute force `reviews/min-size/brute.c` on nine cases (identical leaf sets), shards and threads (identical), UBSan,
+assertions and ThreadSanitizer (clean); at X = 500 it reproduces Theorem B (0 leaves). Two minor defects, neither affecting the
+X = 571 run: (1) a shift by 64 bits (undefined behaviour) in `check_full_64`, reachable only at a lowered mass target, since at
+X = 571 with target 2 the mass check fails first; (2) no NULL check after `realloc` (a failure would crash, not skip work).
+`maxprime_mod4_fixed.c` applies the one-line fix of (1); the run record was produced by `maxprime_mod4.c` as published.
+`verify_leaves.py` reads file arguments, not standard input.
+

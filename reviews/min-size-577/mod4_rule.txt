@@ -1,0 +1,3 @@
+mod-4 rule: residue classes violating c=2 mod 4 under (i)+(ii): 0
+N' mod 8 formula: 2000 random checks OK
+odd primes <= 571: 104; sum 1/p = 1.615251 (< 2: True)
