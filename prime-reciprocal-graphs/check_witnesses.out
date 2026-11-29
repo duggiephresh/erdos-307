@@ -1,0 +1,33 @@
+== witnesses/chi3_22.json
+  primes: 22 (all prime, distinct: True), max 79; edges: 106 (distinct, no loops)
+  sum over edges of 1/(pq) = 1  (equals 1: True)
+  bipartite: no; odd cycle of length 3: [3, 2, 5] (checked: True)
+  listed colour classes: 3, partition of the vertices: True, proper: True
+  chromatic number used: 3 (exact); S = sum 1/p = 1.769223775; S^2 = 3.130152766 >= 2chi/(chi-1) = 3.000000: True
+  rank of adjacency over Q: 22
+  ALL CHECKS PASS: True
+== witnesses/bipartite_89.json
+  primes: 89 (all prime, distinct: True), max 461; edges: 1807 (distinct, no loops)
+  sum over edges of 1/(pq) = 1  (equals 1: True)
+  bipartite: yes (BFS 2-colouring, sides of 44 and 45 primes)
+  chromatic number used: 2 (exact); S = sum 1/p = 2.084226659; S^2 = 4.344000768 >= 2chi/(chi-1) = 4.000000: True
+  rank of adjacency over Q: 88; biadjacency rank 44; stars on the smaller side: 44  => edges partition into exactly 44 complete bipartite subgraphs, no fewer
+  listed parts agree with the BFS sides: True
+  ALL CHECKS PASS: True
+== witnesses/bipartite_rank10_107.json
+  primes: 107 (all prime, distinct: True), max 991; edges: 608 (distinct, no loops)
+  sum over edges of 1/(pq) = 1  (equals 1: True)
+  bipartite: yes (BFS 2-colouring, sides of 10 and 97 primes)
+  chromatic number used: 2 (exact); S = sum 1/p = 2.108600399; S^2 = 4.446195641 >= 2chi/(chi-1) = 4.000000: True
+  rank of adjacency over Q: 20; biadjacency rank 10; stars on the smaller side: 10  => edges partition into exactly 10 complete bipartite subgraphs, no fewer
+  listed parts agree with the BFS sides: True
+  ALL CHECKS PASS: True
+== witnesses/bipartite_rank9_166.json
+  primes: 166 (all prime, distinct: True), max 5527; edges: 842 (distinct, no loops)
+  sum over edges of 1/(pq) = 1  (equals 1: True)
+  bipartite: yes (BFS 2-colouring, sides of 9 and 157 primes)
+  chromatic number used: 2 (exact); S = sum 1/p = 2.130649494; S^2 = 4.539667267 >= 2chi/(chi-1) = 4.000000: True
+  rank of adjacency over Q: 18; biadjacency rank 9; stars on the smaller side: 9  => edges partition into exactly 9 complete bipartite subgraphs, no fewer
+  listed parts agree with the BFS sides: True
+  ALL CHECKS PASS: True
+RESULT: ALL PASS

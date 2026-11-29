@@ -22,3 +22,6 @@ import K1
 #print axioms Erdos307.MinSize.allOdd_card_ge_1414
 #print axioms Erdos307.TwoCycleWindow.theorem2
 #print axioms Erdos307.TwoCycleWindow.theorem2_sig
+#print axioms Erdos307.PrimeReciprocalGraph.turan_chromatic_mass
+#print axioms Erdos307.PrimeReciprocalGraph.turan_chromatic_mass'
+#print axioms Erdos307.PrimeReciprocalGraph.prime_reciprocal_sum_ge_two

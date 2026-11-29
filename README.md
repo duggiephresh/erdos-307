@@ -90,6 +90,7 @@ reciprocity/         C38-C41 (report and numeric checks)
 kloosterman/         C71 (short Kloosterman sums to cube-free moduli; used by C72-C73 in two-cycles/)
 heuristic-constant/  C6
 sieve-barrier/       C7, C8 (NOTE.md)
+prime-reciprocal-graphs/  C78 (graphs on primes with reciprocal edge sum 1)
 explore307/          structured prime sets and near-miss data (not a claim)
 ```
 

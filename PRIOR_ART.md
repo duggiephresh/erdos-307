@@ -87,6 +87,7 @@ second-hand).
 
 ## Others cited in specific rows
 
+- T. S. Motzkin and E. G. Straus, Canad. J. Math. 17 (1965), 533–540 (statement from secondary sources, original not read): the maximum of Σ_{uv∈E} x_u x_v over the simplex is (1 − 1/ω)/2, ω the clique number. C78(a) is the weaker colouring form (χ in place of ω), proved in Lean here. Heath-Brown (1978), Graham–Ringrose and Irving (2015): the q-analogue of van der Corput, of which Lemma C of C77 is an instance. Bombieri, Amer. J. Math. 88 (1966), Thm. 5 (Weil bound for rational functions; quoted in its standard form, original not re-read): C77.
 - Ufnarovski–Åhlander, J. Integer Seq. 6 (2003), Art. 03.3.4 (Conjecture 4 = #307).
 - Ufnarovski–Åhlander (same paper, read): squarefreeness and disjoint supports of 2-cycle members (C52). The method of C52 is modelled on Erdős 1955
   (amicable numbers, o(x)) and Pomerance's improvements (second-hand). Not found in the literature checked; not read: Barbeau 1961, Westrick, Kovič 2012,

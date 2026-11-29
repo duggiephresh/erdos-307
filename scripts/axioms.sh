@@ -39,7 +39,8 @@ run this-repo "$HERE/lean" $'import Erdos307\nimport K1' \
   Erdos307.K1.card_mod8_general Erdos307.K1.value_card_pos Erdos307.K1.value_card_neg \
   Erdos307.K1.odd_giugaNumber_card Erdos307.K1.odd_ppn_card \
   Erdos307.K1.erdos307_all_odd_laws Erdos307.K1.erdos307_all_odd_card_mod8 \
-  Erdos307.K1.erdos307_all_odd_mod16
+  Erdos307.K1.erdos307_all_odd_mod16 \
+  Erdos307.PrimeReciprocalGraph.turan_chromatic_mass Erdos307.PrimeReciprocalGraph.prime_reciprocal_sum_ge_two
 
 run unit-fraction-solutions "$SIBLINGS/unit-fraction-solutions/lean" 'import Erdos307' \
   Erdos307.coprime_one_notMem_solved \

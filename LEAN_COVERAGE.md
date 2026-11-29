@@ -23,6 +23,7 @@ Build: `cd lean && lake exe cache get && lake build`, then `lake env lean Axioms
 | C41 | `Erdos307.K1.odd_giugaNumber_card`, `giugaNumber_eq`, `odd_ppn_card` | `lean/K1/Corollaries.lean` |
 | C56 (cardinality bound only) | `Erdos307.MinSize.allOdd_card_ge_1414` | `lean/Erdos307/MinSize/` (`Main.lean`; see `README.md` there). Not in Lean: the product bound 10^2523.9. |
 | C62 (squarefreeness as a hypothesis) | `Erdos307.TwoCycleWindow.theorem2`, `theorem2_sig`, `prop31`, `core`, `gap_split_mul` | `lean/Erdos307/TwoCycleWindow/` (`Main.lean`; see `README.md` there). Not in Lean: squarefreeness of 2-cycle members (Ufnarovski–Åhlander Theorems 4, 5), the local congruences, the counting of `two-cycles/WINDOW.md` §§4–7 and Theorem E. The derivative is defined by its closed formula; `theorem2_sig` does not use it. |
+| C78 (a) | `Erdos307.PrimeReciprocalGraph.turan_chromatic_mass`, `turan_chromatic_mass'`, `chromatic_mass_le`, `prime_reciprocal_sum_ge_two` | `lean/Erdos307/PrimeReciprocalGraph.lean` (added 2026-11-29; axioms printed then: `propext`, `Classical.choice`, `Quot.sound`; `scripts/axioms_output.txt` predates it). |
 
 The commit is the one that contains this file (the K1 and antichain sources were added in the first commit of
 version 0.1.0).
