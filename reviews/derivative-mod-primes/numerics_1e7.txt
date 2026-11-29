@@ -1,0 +1,45 @@
+N = 1e+07
+  A369658 3!|n,3|n'                        emp 0.218152  pred 0.222222  diff -0.004070
+  A369968 5!|n,5|n'                        emp 0.153486  pred 0.160000  diff -0.006514
+  A360109 4!|n,4|n'                        emp 0.124911  pred 0.125000  diff -0.000089
+  A353557 odd,Omega even (=2!|n,2|n')      emp 0.249843  pred 0.250000  diff -0.000157
+  A359430 3|n'                             emp 0.329263  pred 0.333333  diff -0.004070
+  A369967 5|n'                             emp 0.193487  pred 0.200000  diff -0.006514
+  A358680 2|n'                             emp 0.499843  pred 0.500000  diff -0.000157
+  A353494 4|n'                             emp 0.374911  pred 0.375000  diff -0.000089
+  A370118 9|n'                             emp 0.109761  pred 0.111111  diff -0.001350
+  l=2: sum_k delta = 1.000000000000; n'=0 count 0
+    k=0: emp 0.500157  pred 0.500000  ratio 1.0003
+    k=1: emp 0.124932  pred 0.125000  ratio 0.9995
+    k=2: emp 0.187384  pred 0.187500  ratio 0.9994
+    k=3: emp 0.062522  pred 0.062500  ratio 1.0004
+    k=4: emp 0.062541  pred 0.062500  ratio 1.0006
+    k=5: emp 0.023424  pred 0.023438  ratio 0.9994
+    k=6: emp 0.019492  pred 0.019531  ratio 0.9980
+    k=7: emp 0.007813  pred 0.007812  ratio 1.0001
+    k=8: emp 0.005875  pred 0.005859  ratio 1.0027
+  l=3: sum_k delta = 1.000000000000; n'=0 count 0
+    k=0: emp 0.670737  pred 0.666667  ratio 1.0061
+    k=1: emp 0.219502  pred 0.222222  ratio 0.9878
+    k=2: emp 0.048496  pred 0.049383  ratio 0.9820
+    k=3: emp 0.040863  pred 0.041152  ratio 0.9930
+    k=4: emp 0.013604  pred 0.013717  ratio 0.9917
+    k=5: emp 0.003622  pred 0.003658  ratio 0.9901
+    k=6: emp 0.002112  pred 0.002134  ratio 0.9895
+    k=7: emp 0.000715  pred 0.000711  ratio 1.0057
+    k=8: emp 0.000204  pred 0.000203  ratio 1.0019
+  l=5: sum_k delta = 1.000000000000; n'=0 count 0
+    k=0: emp 0.806513  pred 0.800000  ratio 1.0081
+    k=1: emp 0.154800  pred 0.160000  ratio 0.9675
+    k=2: emp 0.030966  pred 0.032000  ratio 0.9677
+    k=3: emp 0.006180  pred 0.006400  ratio 0.9656
+    k=4: emp 0.000982  pred 0.001024  ratio 0.9594
+    k=5: emp 0.000447  pred 0.000461  ratio 0.9703
+    k=6: emp 0.000092  pred 0.000092  ratio 0.9961
+    k=7: emp 0.000016  pred 0.000018  ratio 0.8518
+    k=8: emp 0.000003  pred 0.000004  ratio 0.9494
+  Thm1 l=3,k=1: max |emp-pred|/pred = 0.0183; (log N)^(-l/(l-1)) = 0.0155
+  Thm1 l=3,k=2: max |emp-pred|/pred = 0.0185; (log N)^(-l/(l-1)) = 0.0155
+  Thm1 l=5,k=1: max |emp-pred|/pred = 0.0407; (log N)^(-l/(l-1)) = 0.0310
+  Thm1 l=2,k=2: max |emp-pred|/pred = 0.0007; (log N)^(-l/(l-1)) = 0.0038
+  Thm1 l=2,k=3: max |emp-pred|/pred = 0.0011; (log N)^(-l/(l-1)) = 0.0038
