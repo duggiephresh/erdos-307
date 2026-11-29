@@ -312,8 +312,7 @@ $x\le10^{1000}$, and [W] Theorem E remains the effective bound. An effective ver
 The shape $\sqrt{\log x\,\log_2x}$ is stronger than Pomerance's 2015 bound for amicable numbers,
 $x/\exp\bigl((\tfrac12+o(1))\sqrt{\log x\,\log_3x}\bigr)$ (*On amicable numbers*, Theorem 1.1). This compares two different problems and is not an
 improvement of his theorem. Pollack (arXiv 2610.05661, 2026) has the much stronger amicable bound
-$x\exp\{-(\tfrac12+o(1))\log x\,\log_3x/\log_2x\}$, whose method does not transfer to 2-cycles, because the arithmetic derivative is
-additive, not multiplicative. Nothing here beats the amicable state of the art.
+$x\exp\{-(\tfrac12+o(1))\log x\,\log_3x/\log_2x\}$, whose method does not transfer to 2-cycles, because the logarithmic derivative n′/n is additive (Leibniz rule), not multiplicative like σ(n)/n. Nothing here beats the amicable state of the art.
 
 ## References
 - T. Estermann, *On Kloosterman's sum*, Mathematika 8 (1961) 83–86.

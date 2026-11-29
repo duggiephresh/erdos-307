@@ -6,8 +6,8 @@ Date 2026-11-28. Claim C74 (Theorem U). Status: REFEREED (two independent exact 
 The set counted, $\{n:n''=n\ne n'\}$, is conjecturally empty (it is the set of members of prime solutions of Erdős #307), so this is an
 upper bound for a set believed to be empty. It does not decide #307.
 
-**What is and is not used.** The new ingredient is a count of solutions of $xy\equiv\lambda\pmod q$ in a box, for **any** modulus $q$
-(the box principle of Heath-Brown plus the divisor bound; Lemmas L, R, A, M and Proposition 2 below), applied on top of the free and
+**What is and is not used.** The new ingredient is an extension to arbitrary modulus $q$ of the Cilleruelo–Garaev count of solutions of $xy\equiv a\pmod q$ in a box
+(Geom. Funct. Anal. 21 (2011), 892–904, Thm. 1, after Heath-Brown, for prime $q$; here the box principle plus the divisor bound, under the hypothesis $\gcd(a,q)=1$, the non-unit case being handled by passing to $a^*$ as in Lemma A; Lemmas L, R, A, M and Proposition 2 below), applied on top of the free and
 restricted windows of C69–C70 ([F]). It does **not** use the short Kloosterman bound for cube-free moduli of C71 ([Q]). It **does** use
 Estermann's classical Kloosterman bound, through the $k$-variable count of C61 ([K] Lemma 3, in the form of Lemma C of [F]): that count
 is used in the $K$ options and in the free $k$-prime windows below. So the theorem is not free of Kloosterman sums; only the new lattice
@@ -63,11 +63,11 @@ lemmas use only the box principle and the divisor bound.
 
 Throughout this section $\tau^*(q):=\max_{1\le n\le15q^3}\tau(n)$; $\tau^*(q)=q^{o(1)}$.
 
-**Lemma L.** Let $q\ge2$, $\lambda\in\mathbb Z$, $\gcd(\lambda,q)=1$, $K,L\in\mathbb Z$, integers $1\le M\le N\le q$, and
-$J=\#\{(x,y)\in\mathbb Z^2:K<x\le K+M,\ L<y\le L+N,\ xy\equiv\lambda\ (q)\}$. Then
+**Lemma L.** Let $q\ge2$, $a\in\mathbb Z$, $\gcd(a,q)=1$, $K,L\in\mathbb Z$, integers $1\le M\le N\le q$, and
+$J=\#\{(x,y)\in\mathbb Z^2:K<x\le K+M,\ L<y\le L+N,\ xy\equiv a\ (q)\}$. Then
 $J\le\min\bigl(M,\ 2+2\tau^*(q)(12(MN)^{2/3}q^{-1/3}+1)\bigr)$.
 
-*Proof.* (a) A solution has $x$ a unit mod $q$ ($xy\equiv\lambda$ is a unit), so $x$ fixes $y$ mod $q$, and $N\le q$ consecutive
+*Proof.* (a) A solution has $x$ a unit mod $q$ ($xy\equiv a$ is a unit), so $x$ fixes $y$ mod $q$, and $N\le q$ consecutive
 integers meet a class at most once: $J\le M$. If $8N^2>Mq$, then $(MN)^{2/3}q^{-1/3}>M^{2/3}(Mq/8)^{1/3}q^{-1/3}=M/2$, so
 $J\le M<2(MN)^{2/3}q^{-1/3}$. If $MN>q^2/64$, then $(MN)^{2/3}q^{-1/3}>q/16\ge M/16$ and $J\le M\le16(MN)^{2/3}q^{-1/3}$.
 In both cases the bound holds ($24\tau^*\ge16$). Assume now $8N^2\le Mq$ and $MN\le q^2/64$.
@@ -86,9 +86,9 @@ $u$ is fixed (so $x$, then $y$ is unique) or $v$ is fixed (so $y$, then $x$ is u
 Total $J\le2+2\tau^*(2H/q+1)\le2+2\tau^*(12(MN)^{2/3}q^{-1/3}+1)$. $\square$
 
 
-**Corollary L′.** For $q\ge2$, $\gcd(\lambda,q)=1$, any $K,L$, any integers $M,N\ge1$ (no order):
+**Corollary L′.** For $q\ge2$, $\gcd(a,q)=1$, any $K,L$, any integers $M,N\ge1$ (no order):
 $J\le C\tau^*(q)\bigl(1+MN/q+\min(M,N,(MN)^{2/3}q^{-1/3})\bigr)$ with an absolute $C$ ($C=40$ works).
-*Proof.* By symmetry of $xy\equiv\lambda$ take $M\le N$. If $N\le q$: Lemma L ($\min(M,a+b)\le a+\min(M,b)$). If $M\le q<N$: cut the
+*Proof.* By symmetry of $xy\equiv a$ take $M\le N$. If $N\le q$: Lemma L ($\min(M,s+s')\le s+\min(M,s')$). If $M\le q<N$: cut the
 $y$-range into $\lceil N/q\rceil\le2N/q$ pieces of length $\le q$; each piece meets $\le M$ solutions (each $x$ fixes $y$ mod $q$):
 $J\le2MN/q$. If $q<M$: each $x$ gives $\le N/q+1\le2N/q$ values $y$: $J\le2MN/q$. $\square$
 
@@ -103,8 +103,8 @@ $x=n_2-A$, $y=n_1-A$ (sides $P_2,P_1$; drop $(n_i,d)=1$).
 $1-Cn_1\equiv1$ (mod $\ell$) is a unit mod $\ell^2$, so $n_2\equiv\varphi(n_1):=n_1(Cn_1-1)^{-1}$ (mod $\ell^2$), and by symmetry
 $n_1\equiv\varphi(n_2)$; by CRT the same holds mod $g^2$. Split by $r=n_2$ mod $g^2$ ($\le g^2$ classes); then $n_1\equiv\varphi(r)$
 (mod $g^2$); write $n_2=r+g^2v$, $n_1=\varphi(r)+g^2u$, $v$ in an interval of $\le P_2/g^2+1\le2P_2/g^2$ integers, $u$ in one of
-$\le2P_1/g^2$. Mod $h^2$, $C$ is a unit and (i) gives $(n_1-A)(n_2-A)\equiv A^2$, i.e. $(u+\alpha)(v+\beta)\equiv\lambda'$ (mod $h^2$) with
-$\alpha\equiv(\varphi(r)-A)\overline{g^2}$, $\beta\equiv(r-A)\overline{g^2}$, $\lambda'\equiv A^2\overline{g^4}$ a unit. If $h=1$ the number of $(u,v)$ is
+$\le2P_1/g^2$. Mod $h^2$, $C$ is a unit and (i) gives $(n_1-A)(n_2-A)\equiv A^2$, i.e. $(u+\alpha)(v+\beta)\equiv a'$ (mod $h^2$) with
+$\alpha\equiv(\varphi(r)-A)\overline{g^2}$, $\beta\equiv(r-A)\overline{g^2}$, $a'\equiv A^2\overline{g^4}$ a unit. If $h=1$ the number of $(u,v)$ is
 $\le4P_1P_2/g^4$; if $h\ge2$ Corollary L′ (modulus $h^2\le q$) gives $\le C\tau^*(q)(1+4P_1P_2/(g^4h^2)+(4P_1P_2)^{2/3}g^{-8/3}h^{-2/3})$.
 Summing over $\le g^2$ classes: $\le C\tau^*(q)\cdot4(g^2+P_1P_2/q+(P_1P_2)^{2/3}q^{-1/3})$ (as $q^{1/3}=g^{2/3}h^{2/3}$). With the
 "always" bound this is the claim. $\square$

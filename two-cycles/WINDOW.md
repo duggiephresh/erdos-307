@@ -242,7 +242,7 @@ The shape $\sqrt{\log x\,\log_2x}$ of Corollary 1 (and of C61) is stronger than 
 $x/\exp\bigl((\tfrac12+o(1))\sqrt{\log x\,\log_3x}\bigr)$ (*On amicable numbers*, Theorem 1.1), which has $\log_3x$ in the
 exponent. This compares two different problems and is not an improvement of Pomerance's theorem. Pollack (arXiv 2610.05661, 2026) has the much
 stronger amicable bound $x\exp\{-(\tfrac12+o(1))\log x\,\log_3x/\log_2x\}$. His method does not transfer to 2-cycles, because the
-arithmetic derivative is additive, not multiplicative: $\sigma(n)=\sum_{\ell\mid n}1/\ell$ adds over coprime factors, whereas the
+logarithmic derivative $n'/n$ is additive (Leibniz rule), not multiplicative like $\sigma(n)/n$: $\sigma(n)=\sum_{\ell\mid n}1/\ell$ adds over coprime factors, whereas the
 multiplicative structure of the divisor sum is what that method uses. Nothing here beats the amicable state of the art.
 
 ## 10. Lean

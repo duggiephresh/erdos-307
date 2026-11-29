@@ -172,4 +172,4 @@ lower bound ($0.670201$, $0.775944$); it is not used.
    best constants obtainable from other combinations of the counts, and no closed form is used.
 3. **Shape.** Every term is a combination of $\frac1{2y}$ and terms linear in the levels, so the bounds keep the shape
    $\exp(-c\sqrt{\log x\log_2x})$; only the constant changes. As for C67–C68, the shape is stronger than Pomerance's 2015 amicable bound and far
-   weaker than Pollack's 2026 amicable bound, whose method does not transfer, because the arithmetic derivative is additive, not multiplicative.
+   weaker than Pollack's 2026 amicable bound, whose method does not transfer, because the logarithmic derivative n′/n is additive (Leibniz rule), not multiplicative like σ(n)/n.

@@ -227,8 +227,7 @@ smoothness count can save on them; this is the asymmetric configuration (one hug
 The constants: [W] $1/(2\sqrt2)\approx0.354$; [K] $1/\sqrt6\approx0.408$; Theorem S $\sqrt{3/8}\approx0.612$; Theorem S′ $2/3$. The shape
 $\sqrt{\log x\log_2x}$ is unchanged from [K]; only the constant moves. The shape is stronger than Pomerance's 2015 amicable bound
 $x/\exp((\tfrac12+o(1))\sqrt{\log x\log_3x})$ (a different problem; not an improvement of his theorem). Pollack's 2026 amicable
-bound (arXiv 2610.05661) is far stronger, and its method does not transfer to 2-cycles, because the arithmetic derivative is
-additive, not multiplicative. Nothing here beats the amicable state of the art.
+bound (arXiv 2610.05661) is far stronger, and its method does not transfer to 2-cycles, because the logarithmic derivative n′/n is additive (Leibniz rule), not multiplicative like σ(n)/n. Nothing here beats the amicable state of the art.
 
 Scripts: `../reviews/two-cycles-smooth-cofactors/` holds the exponent checks (`exponents.py`, `lp.py`, `game.py` and outputs).
 
