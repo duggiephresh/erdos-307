@@ -1,0 +1,2 @@
+q<=40, all C: det(v,w) in qZ violations: 0 ; line-count violations: 0 over 7371 cases
+non-primitive v in Lambda whose v/gcd is NOT in Lambda (sampled): 9054 (so dividing by gcd is invalid, as B1 says)

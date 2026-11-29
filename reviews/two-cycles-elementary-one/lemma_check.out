@@ -1,0 +1,16 @@
+== Part A: exhaustive, all q<=40, all C mod q, all 1<=X2<=X1<=XM ==
+cases: 964320  violations: {'triv': 0, 'Lb': 0, 'Lp': 0, 'pred': 0}
+max N/(1+X1 sqrt(X2/q)+X1X2/q), gcd(C,q)=1 : 1.2714 (37, 20, 2, 2, 2)
+max N/(1+X1 sqrt(X2/q)+X1X2/q), gcd(C,q)>1 : 1.2858 (39, 21, 2, 2, 2)
+max N/(1+X1 sqrt(X2/q')), q'>=X2 (prediction form): 1.4094 (37, 16, 5, 5, 4)
+== Part B: replay of Lemma 1's proof (unit C), random instances incl. d^2 ==
+instances: 2500  failed replays: 0
+max N/(1+X1 sqrt(X2/q)+X1X2/q) over replay instances: 0.6324 (487, 101, 1461, 1459, 4368)
+== Part C: replay of Lemma 1' (lattice route), random C including non-units ==
+instances: 2500 (non-unit C: 1474 ) failed replays: 0
+== Part D: square-box claim: N(P;C,q) <= (12 P^1.5 q^-0.5 + 4) tau*(4q^4), P<=q; 2P^2/q, P>q ==
+instances: 1500  violations of the claimed bound: 0  n_z = 0 occurrences: 0
+max #z / ((2sqrt2+1) P^1.5 q^-0.5 + 1): 0.4393 (9, 1, 1, 1, 1)
+== Part E: Lemma 1, common corner: x in (K,K+B1], y in (K,K+B2], replay + bound ==
+instances: 2500  failed replays (n_z=0, #z bound, divisor bound, |n_z|<=4q^2B1^2): 0
+max N/(1+B1 sqrt(B2/q)+B1B2/q): 0.5823 (1231, 983, 6711, 2444, 2399, 4761)

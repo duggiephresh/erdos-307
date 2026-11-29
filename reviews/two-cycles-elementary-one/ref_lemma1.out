@@ -1,0 +1,6 @@
+Part 1: q=4..36, all unit C, all corners K mod q, 1<=B2<=B1<=60: cases 17403300
+  trivial-bound violations: 0
+  violations of the STRONGER bound J <= 2(1+2sqrt2 B1 sqrt(B2/q)+B1B2/q) (tau* replaced by 1): 0
+  max J/(1+B1 sqrt(B2/q)+B1B2/q): 1.4049 at (q,C,K,B1,B2,J)=(35, 9, 14, 3, 3, 3)
+Part 2: independent proof replays: 3000 failures: 0  max J/(1+B1 sqrt(B2/q)+B1B2/q)=0.7619
+Part 3: prime pairs, q=d^2: 300 instances; exceed 2(1+2sqrt2...)(tau*->1): 0  max ratio 0.0870

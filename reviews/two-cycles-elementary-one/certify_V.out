@@ -1,0 +1,9 @@
+(1) reduction to y1=y2=t: 20000 random rational profiles, violations: 0
+(2) branch and bound: V_red >= 1 - 1e-5 on [1/2,10]^2 certified, 8913 boxes visited (exact Fractions); 3133 leaf boxes certified >= 1 exactly
+    outside: min(t) <= 1/2 gives a trivial term s(t) >= 1; t > 10 is H (handled in Cases 2, 3).
+    (the minimum 1 is attained on the whole segment t_b = 1, t_a in [1/2,1] and its mirror, so a box
+     certificate cannot reach exactly 1; the exact statement V_red >= 1 is the hand proof, re-checked in (4).)
+(3) V_red(1,1) = 1  (terms: TRIV 1/2 , LAT2_b 1 )
+    => theta_V <= 1; with the exact lower bound of (4) (hand proof), theta_V = 1 for this option set.
+(4) identity s(t)+t/2-1=(t-1)^2/(2t), case split, V_red>=1: 20000 rational points, failures: 0
+(5) proof margins (Case 1: 1/D1 exact, P2 term >= 4eta, window-top term >= 2eta; H cases, M=10): 20000 random rational instances, failures: 0
