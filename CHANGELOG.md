@@ -4,6 +4,8 @@ Versions follow `VERSION`. Every change of a claim's status is listed here with 
 
 ## Unreleased (2026-11-29)
 
+- `CLAIMS.md`: added C79 (EXACT): sets of distinct odd squarefree semiprimes with reciprocal sum 1 with 827 terms, and with every prime ≤ 283; every such set uses a prime ≥ 257. Credits Problem 76 of The Prime Puzzles & Problems Connection (E. Vantieghem; 2587 terms). New evidence: `prime-reciprocal-graphs/check_odd.py`, `check_odd.out`, `witnesses/odd_*.json`, NOTES section C79.
+
 - `CLAIMS.md`: added C78 (new section I, prime reciprocal graphs: graphs on primes with Σ_{pq∈E} 1/(pq) = 1). (a) LEAN: for a proper χ-colouring and weights f ≥ 0, 2χ·Σ_E f(u)f(v) ≤ (χ − 1)(Σ f)², so a bipartite prime reciprocal graph has Σ 1/p ≥ 2 (the #307 mass barrier); a weighted Turán inequality, weaker than Motzkin–Straus. (b) EXACT: witnesses with chromatic number 3 (22 primes ≤ 79) and bipartite (89 primes ≤ 461; 107 primes with biclique-partition number 10; 166 primes ≤ 5527 with biclique-partition number 9); #307 is the case of biclique-partition number 1. Semiprime sets with reciprocal sum 1 (Johnson; Barbeau) are credited.
 - New evidence: `prime-reciprocal-graphs/` (note, witnesses, exact checker and output); new Lean file `lean/Erdos307/PrimeReciprocalGraph.lean` (imported by `Erdos307.lean`; axioms added to `Axioms.lean`, `scripts/axioms.sh`, `LEAN_COVERAGE.md`).
 - `CLAIMS.md`: C57 now states Theorem B′ (REFEREED): every prime solution has max(P ∪ Q) ≥ 577 (was ≥ 503), by a complete search over the primes ≤ 571 with exact mass pruning, the GF(2) Legendre system and a mod-4 rule (#{odd p ∈ U : p ≡ 1 mod 4} ≡ 2 mod 4 when 2 ∈ U): 3,485,326,143,838 nodes, two leaves, neither a solution.

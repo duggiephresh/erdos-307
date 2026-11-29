@@ -1,0 +1,5 @@
+witnesses/odd_compact.json: terms=827 primes=117 max_prime=827 distinct_odd_semiprimes=True sum_is_1=True
+witnesses/odd_max283.json: terms=1679 primes=60 max_prime=283 distinct_odd_semiprimes=True sum_is_1=True
+witnesses/odd_rank10.json: terms=1323 primes=223 max_prime=3083 distinct_odd_semiprimes=True sum_is_1=True
+all pairs of odd primes <= 251: 53 primes, mass 0.99976781 (< 1)
+all pairs of odd primes <= 257: 54 primes, mass 1.00554072 (>= 1)

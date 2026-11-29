@@ -61,3 +61,24 @@ biclique-partition number 1. No lower bound on the biclique-partition number of 
   in `PRIOR_ART.md`.
 - Relation to tilings: by the orientation lemma C28, a semiprime set whose graph on its large primes contains an odd cycle tiles no
   rectangle of area 1. Bipartite witnesses are not excluded by that lemma; nothing is claimed here about tilings.
+
+## All-odd semiprimes (C79)
+
+Problem 76 of The Prime Puzzles & Problems Connection (posed by E. Vantieghem) asks for odd semiprimes whose
+reciprocals sum to 1. Vantieghem gave solutions with distinct odd squarefree semiprimes: 2775 terms (14 Nov 2020),
+2767 terms (18 Dec 2020) and 2587 terms (7 Jan 2021); his search used semiprimes with greatest prime factor 401–409.
+
+In graph language these are prime reciprocal graphs on odd primes. Three witnesses (`witnesses/odd_*.json`, each a set of
+distinct products p·q of two distinct odd primes with reciprocal sum exactly 1; checked by `check_odd.py`, output `check_odd.out`):
+
+| file | terms | primes | largest prime |
+|---|---|---|---|
+| `odd_compact.json` | 827 | 117 | 827 |
+| `odd_max283.json` | 1679 | 60 | 283 |
+| `odd_rank10.json` | 1323 | 223 | 3083 |
+
+So 827 terms suffice (against 2587 in the posted solutions), and a solution exists with every prime at most 283.
+
+**Elementary floor.** If every prime is at most X, the sum is at most the sum over all pairs of odd primes ≤ X. For X = 251
+(53 primes) that total is 0.99976781 < 1, so every all-odd solution uses a prime ≥ 257 (exact rational check in `check_odd.py`).
+The minimal largest prime therefore lies in [257, 283]. Sharper lower bounds found by computer search are not claimed here.
