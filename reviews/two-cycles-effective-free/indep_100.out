@@ -1,0 +1,19 @@
+[      0s] K=100 X=1.979655 I=332 J=333
+[      0s] Lemma S: 301 y-values, 24 tasks, total branch steps/lam ~ 814427
+[      0s] C1 product bound: 1.943596619810264
+[      2s] f(d) tables built
+[      2s] inst_100_yam.json bt=yam coverage: {'pairs': 83700, 'Fa': 27178, 'Fb': 12737, 'P31': 43785, 'uncovered': 0, 'unc_sample': [], 'ninst': (527, 528)}
+[      6s] inst_100_yam.json: S' computed for 527+528 windows
+[      6s] inst_100_e2.json bt=e2 coverage: {'pairs': 83738, 'Fa': 21901, 'Fb': 12602, 'P31': 49235, 'uncovered': 0, 'unc_sample': [], 'ninst': (482, 298)}
+[      9s] inst_100_e2.json: S' computed for 482+298 windows
+[    417s] Lemma S done
+RESULT K=100 file=inst_100_yam.json bt=yam t0=54 t0a=34
+  coverage {'pairs': 83700, 'Fa': 27178, 'Fb': 12737, 'P31': 43785, 'uncovered': 0, 'unc_sample': [], 'ninst': (527, 528)}
+  parts log10 (upper): {'SmB': 93.9486, 'SmA': 90.5759, 'LPa': 94.3603, 'Fa': 93.5781, 'LPb': 94.7229, 'Fb': 93.4415}
+  CERTIFIED (referee): log10 N(10^100) <= 95.260991  -> rounded up 95.27
+RESULT K=100 file=inst_100_e2.json bt=e2 t0=52 t0a=36
+  coverage {'pairs': 83738, 'Fa': 21901, 'Fb': 12602, 'P31': 49235, 'uncovered': 0, 'unc_sample': [], 'ninst': (482, 298)}
+  parts log10 (upper): {'SmB': 93.6398, 'SmA': 91.4282, 'LPa': 94.714, 'Fa': 92.9026, 'LPb': 95.0349, 'Fb': -inf}
+  CERTIFIED (referee): log10 N(10^100) <= 95.519356  -> rounded up 95.52
+[    418s] done
+EXIT 0

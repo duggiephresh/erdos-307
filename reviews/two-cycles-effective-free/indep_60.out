@@ -1,0 +1,13 @@
+[      0s] K=60 X=1.893132 I=199 J=200
+[      0s] Lemma S: 176 y-values, 24 tasks, total branch steps/lam ~ 261886
+[      0s] C1 product bound: 1.943596619810264
+[      2s] f(d) tables built
+[      2s] inst_60_yam.json bt=yam coverage: {'pairs': 28525, 'Fa': 8098, 'Fb': 2921, 'P31': 17506, 'uncovered': 0, 'unc_sample': [], 'ninst': (283, 283)}
+[      3s] inst_60_yam.json: S' computed for 283+283 windows
+[    135s] Lemma S done
+RESULT K=60 file=inst_60_yam.json bt=yam t0=37 t0a=26
+  coverage {'pairs': 28525, 'Fa': 8098, 'Fb': 2921, 'P31': 17506, 'uncovered': 0, 'unc_sample': [], 'ninst': (283, 283)}
+  parts log10 (upper): {'SmB': 54.9427, 'SmA': 53.672, 'LPa': 56.4556, 'Fa': 54.7895, 'LPb': 56.7065, 'Fb': 53.7758}
+  CERTIFIED (referee): log10 N(10^60) <= 57.209659  -> rounded up 57.21
+[    136s] done
+EXIT 0

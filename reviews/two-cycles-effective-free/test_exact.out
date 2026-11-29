@@ -1,0 +1,14 @@
+sieve 2.8035850524902344
+lam=0.0 t=10000: exact 6083 bound 6280.57 ratio 1.0325 | y=2^24 exact 6083 bound 6280.57 ratio 1.0325
+lam=0.0 t=1000000: exact 607926 bound 632810 ratio 1.0409 | y=2^24 exact 607926 bound 632810 ratio 1.0409
+lam=0.0 t=20000000: exact 1.21586e+07 bound 1.25757e+07 ratio 1.0343 | y=2^24 exact 1.19658e+07 bound 1.23643e+07 ratio 1.0333
+lam=0.0 t=30000000: exact 1.82378e+07 bound 1.88917e+07 ratio 1.0359 | y=2^24 exact 1.74578e+07 bound 1.80716e+07 ratio 1.0352
+lam=8.0 t=10000: exact 1.43406e+06 bound 1.48752e+06 ratio 1.0373 | y=2^24 exact 1.43406e+06 bound 1.48752e+06 ratio 1.0373
+lam=8.0 t=1000000: exact 1.40339e+08 bound 1.47208e+08 ratio 1.0489 | y=2^24 exact 1.40339e+08 bound 1.47208e+08 ratio 1.0489
+lam=8.0 t=20000000: exact 2.8067e+09 bound 2.91767e+09 ratio 1.0395 | y=2^24 exact 2.8065e+09 bound 2.91745e+09 ratio 1.0395
+lam=8.0 t=30000000: exact 4.20975e+09 bound 4.38093e+09 ratio 1.0407 | y=2^24 exact 4.20897e+09 bound 4.38011e+09 ratio 1.0407
+lam=30.0 t=10000: exact 1.38059e+17 bound 1.39546e+17 ratio 1.0108 | y=2^24 exact 1.38059e+17 bound 1.39546e+17 ratio 1.0108
+lam=30.0 t=1000000: exact 2.11471e+19 bound 2.22827e+19 ratio 1.0537 | y=2^24 exact 2.11471e+19 bound 2.22827e+19 ratio 1.0537
+lam=30.0 t=20000000: exact 4.12059e+20 bound 4.365e+20 ratio 1.0593 | y=2^24 exact 4.12059e+20 bound 4.365e+20 ratio 1.0593
+lam=30.0 t=30000000: exact 6.32486e+20 bound 6.68713e+20 ratio 1.0573 | y=2^24 exact 6.32486e+20 bound 6.68713e+20 ratio 1.0573
+ALL OK 9.164184808731079
