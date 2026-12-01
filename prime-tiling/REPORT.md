@@ -21,6 +21,9 @@ Consequences:
 Primes used: 2,3,5,7,11,13,17,19,23,29,31,41,43,53. Primes with n_p < p: 11,13,17,19,23,29,31,41,43,53. Large-large tiles include 187=11*17, 209=11*19, 323=17*19: a triangle 11-17-19, so the graph is not bipartite.
 => Johnson's 48 tiles cannot tile ANY rectangle of area 1 (nor the unit square), in any arrangement. No placement search needed. Same for any set containing an odd cycle among its large primes.
 
+## Correction (2026-12-01)
+The B = 41 result below is wrong. desc.py tests, at each prime M, only the partners smaller than M, but M also pairs with larger primes chosen earlier in the descent, so the test pruned valid branches. witness_41.py gives 61 distinct products pq with p < q <= 41 and sum of 1/(pq) = 1, checked exactly. With primes <= 31 the total area of all pairs is below 1, so that case stands. The results for B = 37, 43 and 47 below come from the same faulty search and are withdrawn.
+
 ## Step 2: exact search
 desc.py: process primes from the largest down; for prime M choose its partner set N among smaller primes subject to Sum_{q in N} 1/q = 0 mod M (necessary: v_M of the rest of the sum is >= 0), then exact check of total area = 1 with bound pruning. Exhaustive over all T1 tile sets (distinct sizes, p != q) on prime sets {primes <= B}:
 - B = 23, 31, 37: 0 area solutions (for <= 31 the total area of all pairs is already < 1).
