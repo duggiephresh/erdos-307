@@ -1,0 +1,12 @@
+== 1. (VdC) single-step inequality ==
+  max lhs/rhs over trials = 0.5000  (must be <= 1)
+== 2. Holder recursion C_j -> 16.000000 (fixed point 16; monotone from 1) ==
+  step-constant violations: 0
+== 3. Complete sums, K'=3 ==
+  type-1: max |Kc_l| / claimed bound = 0.0748 (claimed 2^{K+2} l^1/2, K=K'); 65 t with pole collisions tested
+  type-2: max |Kc_l| / claimed bound = 0.1780 (claimed 2^{K+1} l, K=K'); 36 t with pole collisions tested
+  [l | a] l=13, a=0: max_y |Kc| = 5.00 vs 2^5 sqrt(13) = 115.4 (bound still true here only because K' small; Lemma Q never meets a=0 mod l, see review)
+== 4. Case (B) CRT degeneracy probability ==
+  max Pr / bound = 0.0282 (must be <= 1)
+== 5. c=1.9: K=352.8, K0 = 2^374.4; k*eta*logN/S = 32.5000 vs 2lam+2M+c = 32.5000
+  Row N: d <= N^(1+2c*lam) needs Lam >= 1+2c^2: Lam=58.14, 1+2c^2=8.22; proof's d <= e^((lam+M+1)S) vs N^Lam >= e^((c+M)S): exponent 16.30 > 15.30 (written step false, conclusion true)

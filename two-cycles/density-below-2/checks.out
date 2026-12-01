@@ -1,0 +1,7 @@
+[1] credit lemma violations: 0 (control, single fixed count: 173527 violations)
+[2] c'=1/4: min_kappa (1/2+c')/kappa + kappa = 1.732051, 2 sqrt(1/2+c') = 1.732051
+[3]   control with credit kappa/2: 1.224745 (= sqrt(2(1/2+c')) = 1.224745, < 2)
+[2] c'=2/5: min_kappa (1/2+c')/kappa + kappa = 1.897367, 2 sqrt(1/2+c') = 1.897367
+[3]   control with credit kappa/2: 1.341641 (= sqrt(2(1/2+c')) = 1.341641, < 2)
+[2] c'=49/100: min_kappa (1/2+c')/kappa + kappa = 1.989975, 2 sqrt(1/2+c') = 1.989975
+[3]   control with credit kappa/2: 1.407125 (= sqrt(2(1/2+c')) = 1.407125, < 2)

@@ -1,0 +1,23 @@
+[A] d=397 N=2000 P+(d)=397 delta=0.213: max_(q'>N^(delta/2)) |S|/count = 0.0753; N^(-delta/8)=0.8170; exponent log(max)/log N = -0.3403
+    [B] k=2: max_C M/(count^k/d^2) = 3.5640  (tau(d^2)=3); min_C M/main = -0.0000
+    [B] k=3: max_C M/(count^k/d^2) = 1.0515  (tau(d^2)=3); min_C M/main = 0.9268
+    [B] k=4: max_C M/(count^k/d^2) = 1.0021  (tau(d^2)=3); min_C M/main = 0.9978
+    [B] k=6: max_C M/(count^k/d^2) = 1.0000  (tau(d^2)=3); min_C M/main = 1.0000
+[A] d=1147 N=200 P+(d)=37 delta=0.318: max_(q'>N^(delta/2)) |S|/count = 0.2619; N^(-delta/8)=0.8098; exponent log(max)/log N = -0.2529
+    [B] k=2: max_C M/(count^k/d^2) = 331.4712  (tau(d^2)=9); min_C M/main = -0.0000
+    [B] k=3: max_C M/(count^k/d^2) = 24.1637  (tau(d^2)=9); min_C M/main = -0.0000
+    [B] k=4: max_C M/(count^k/d^2) = 2.6364  (tau(d^2)=9); min_C M/main = 0.3093
+    [B] k=6: max_C M/(count^k/d^2) = 1.0232  (tau(d^2)=9); min_C M/main = 0.9765
+[A] d=2310 N=400 P+(d)=11 delta=0.600: max_(q'>N^(delta/2)) |S|/count = 0.4915; N^(-delta/8)=0.6381; exponent log(max)/log N = -0.1186
+    [B] k=2: max_C M/(count^k/d^2) = 3098.3307  (tau(d^2)=243); min_C M/main = -0.0000
+    [B] k=3: max_C M/(count^k/d^2) = 223.9757  (tau(d^2)=243); min_C M/main = -0.0000
+    [B] k=4: max_C M/(count^k/d^2) = 24.2865  (tau(d^2)=243); min_C M/main = -0.0000
+    [B] k=6: max_C M/(count^k/d^2) = 2.8948  (tau(d^2)=243); min_C M/main = -0.0000
+[A] d=915 N=600 P+(d)=61 delta=0.357: max_(q'>N^(delta/2)) |S|/count = 0.2536; N^(-delta/8)=0.7514; exponent log(max)/log N = -0.2145
+    [B] k=2: max_C M/(count^k/d^2) = 67.9318  (tau(d^2)=27); min_C M/main = -0.0000
+    [B] k=3: max_C M/(count^k/d^2) = 3.7319  (tau(d^2)=27); min_C M/main = -0.0000
+    [B] k=4: max_C M/(count^k/d^2) = 1.4779  (tau(d^2)=27); min_C M/main = 0.7431
+    [B] k=6: max_C M/(count^k/d^2) = 1.0368  (tau(d^2)=27); min_C M/main = 0.9806
+[C] Z=1000 Q=3981 G=10^13.0: shell sum=0.1803 log(Q)/log(Z)=1.2000 count=99257319 log count=18.413 Rankin log bound=22.721 margin=4.307 u log(u/m) - u = 7.213, actual log(G/count)=11.520
+[C] Z=1000 Q=1995 G=10^13.0: shell sum=0.0934 log(Q)/log(Z)=1.1000 count=12677258 log count=16.355 Rankin log bound=19.131 margin=2.775 u log(u/m) - u = 10.803, actual log(G/count)=13.578
+[C] Z=3000 Q=4476 G=10^15.0: shell sum=0.0480 log(Q)/log(Z)=1.0500 count=40448454 log count=17.516 Rankin log bound=20.370 margin=2.854 u log(u/m) - u = 14.169, actual log(G/count)=17.023

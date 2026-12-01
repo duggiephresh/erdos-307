@@ -2,6 +2,12 @@
 
 Versions follow `VERSION`. Every change of a claim's status is listed here with its date.
 
+## Unreleased (2026-11-30)
+
+- `CLAIMS.md`: added C80 (REFEREED; two independent passes on the first version, both REPAIRABLE with no fatal error; repairs applied; then a final independent pass on the repaired version, VERIFIED given the cited inputs): N(x) ≤ x·exp(−(c + o(1))√(log x·log₂x)) for every fixed c < 2. Asymptotic only; no x₀ is computed. Method: shells of top primes whose width δ = (log x)^{−c′} shrinks with x (c′ < 1/2), so each member carries k ≍ 1/δ top primes; Lemma Q, a q-van der Corput count modulo d² uniform as δ → 0 and k → ∞ (proved in full); and the near-miss, pin and two-count credit of C77 in the thin row, which saves (1/2 + c′)/κ + κ ≥ √(2 + 4c′). Inputs: the Weil–Bombieri bound for rational functions (Bombieri 1966, Thm. 5, P¹ case; primary text not consulted, checked against a verbatim secondary quotation), for type-1 primes only; no Kloosterman or Estermann bound. The remark in C77 that its case organisation is capped at √2 concerns that organisation only. C77 marked superseded by C80 as to the constant.
+- New evidence: `two-cycles/density-below-2/` (note, `checks.py` and output); new reviews: `reviews/two-cycles-density-below-2/` (Referee A and Referee B on the first version, the final referee on the repaired version, the source check of the Weil–Bombieri citation; the referees' scripts and outputs).
+- `reviews/INDEX.md`, `PRIOR_ART.md`: C80 added.
+
 ## Unreleased (2026-11-29)
 
 - `CLAIMS.md`: added C79 (EXACT): sets of distinct odd squarefree semiprimes with reciprocal sum 1 with 827 terms, and with every prime ≤ 283; every such set uses a prime ≥ 257. Credits Problem 76 of The Prime Puzzles & Problems Connection (E. Vantieghem; 2587 terms). New evidence: `prime-reciprocal-graphs/check_odd.py`, `check_odd.out`, `witnesses/odd_*.json`, NOTES section C79.
