@@ -1,0 +1,12 @@
+target: log2(1.2762) >= T_lo = 0.351854439132379
+[0, 1/100]: 2h(1/100) <= 0.1615862718 < T_lo  PASS
+[48/100, 1/2]: S(sigma) <= 0.2871363753 < T_lo; p_e^+ = a(1-sqrt(1-z^2)) < a  PASS
+finding a starting channel at a = 0.155 ...
+  start chi(0.155) ~ 0.351822411, th = [0.000266, 0.00105, 0.103349, 0.513715, 2.236015, 0.143652, 2.361236]
+  table built (20s)
+[1/100, 48/100]: 756 Model B cells (1042 attempts); every cell: sigma > 0, a0*c1 > 1/2 (so p_e^+ < a), chi_hi < T_lo
+  worst chi_hi = 0.351854224895 on [99/640, 4951/32000] = [0.1546875, 0.1547187]; margin T_lo - chi_hi = 2.142e-07
+  min a0*c1 - 1/2 over cells = 8.819e-07
+COVER: 758 cells, contiguous exact rationals from 0 to 1/2  PASS
+CERTIFIED: limsup (1/N) log2 S(y) <= 0.3518542249 < log2(1.2762);  time 78s
+exit 0

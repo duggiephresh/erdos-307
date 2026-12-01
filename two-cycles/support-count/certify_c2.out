@@ -1,0 +1,17 @@
+ln2 enclosure width (units of 2^-140): 246
+small weights: 2 h2(1/100) <= 0.161586271792
+C1
+   2 h2(1/2 - sqrt2/3) in [ 0.37459719713754490073 , 0.37459719713754490074 ]
+   certified: log2(1.29647) < optimum < log2(1.2964776) < log2(1.29648) >= 0.374599950793
+C2 target 1.2898
+   coverage [1/100, 1/2] is exact: 1896 adjoining cells (160 with gamma=0)
+   cells that reach or pass the edge of Prop J part 2 (Lemma J+ used): 2; cells with G bounded by 0: 0
+   max certified exponent <= 0.367147355309 < log2(6449/5000) (>= 0.367147374657)
+   worst cell: a in [0.17310156, 0.17310938], gamma = 67/2000
+C2 extra target 1.28978
+   coverage [1/100, 1/2] is exact: 3070 adjoining cells (160 with gamma=0)
+   cells that reach or pass the edge of Prop J part 2 (Lemma J+ used): 2; cells with G bounded by 0: 0
+   max certified exponent <= 0.367125003292 < log2(64489/50000) (>= 0.367125003651)
+   worst cell: a in [0.17193945, 0.17194141], gamma = 337/10000
+DONE
+exit 0
