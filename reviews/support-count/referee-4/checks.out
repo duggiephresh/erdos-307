@@ -1,0 +1,17 @@
+1. log2(1.358) >= 0.44148347958264
+   cells: 581, they cover [0,1/2] with no gaps: True, narrowest 0.00000762939453125
+   0.4413169458 <= c2 (at a=0.17868804931640625) and c2 <= 0.4413499789
+   0.4413 < c2: True   c2 < log2(1.358): True
+   kappa(60) in [0.40141354608572, 0.40141354608572] < log2(1.321) = 0.4016304665...: True
+   R4 at cos(theta') = 0.454: exponent in [0.40094423335896, 0.40094423335896]
+   R4 exponent < log2(1.3205) = 0.4010843015...: True
+   R4 exponent < log2(1.3204) = 0.4009750436...: True
+   R4 exponent < log2(1.3203) = 0.4008657775...: False
+2. analogue (u+s_P)(w+s_Q)=+-1, |u|,|w| <= 4, Q within primes <= 47, |Q| <= 5:
+   sols=68, cmp=176, K=50, K2=27, JK=10, cross=74, bothcross=4, notdet=0, bad_div=0, bad_val=0, bad_size=0, bad_geom=0, eq=24, big_y=14
+3. extended ternary Golay: weights {0: 1, 6: 264, 9: 440, 12: 24}
+   weight-6 words: 264, largest inner product 3 (R3's abstract limit is 3)
+   with |P|=|Q|=3: 110 words, violations of |P^P'| >= 2|Q&Q'| in either direction: 0, finite R2 bound: 660.0
+   Prop. K bound for dimension 12 at 60 degrees: 2804
+4. n: (known kissing configuration, Prop. K bound): {4: (24, 34), 5: (40, 65), 6: (72, 120), 7: (126, 226), 8: (240, 461), 16: (4320, 23500), 24: (196560, 629190)}
+   none is larger than its bound: True

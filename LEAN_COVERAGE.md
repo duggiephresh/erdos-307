@@ -24,6 +24,8 @@ Build: `cd lean && lake exe cache get && lake build`, then `lake env lean Axioms
 | C56 (cardinality bound only) | `Erdos307.MinSize.allOdd_card_ge_1414` | `lean/Erdos307/MinSize/` (`Main.lean`; see `README.md` there). Not in Lean: the product bound 10^2523.9. |
 | C62 (squarefreeness as a hypothesis) | `Erdos307.TwoCycleWindow.theorem2`, `theorem2_sig`, `prop31`, `core`, `gap_split_mul` | `lean/Erdos307/TwoCycleWindow/` (`Main.lean`; see `README.md` there). Not in Lean: squarefreeness of 2-cycle members (Ufnarovski–Åhlander Theorems 4, 5), the local congruences, the counting of `two-cycles/WINDOW.md` §§4–7 and Theorem E. The derivative is defined by its closed formula; `theorem2_sig` does not use it. |
 | C78 (a) | `Erdos307.PrimeReciprocalGraph.turan_chromatic_mass`, `turan_chromatic_mass'`, `chromatic_mass_le`, `prime_reciprocal_sum_ge_two` | `lean/Erdos307/PrimeReciprocalGraph.lean` (added 2026-11-29; axioms printed then: `propext`, `Classical.choice`, `Quot.sound`; `scripts/axioms_output.txt` predates it). |
+| C81 (divisibility and non-vanishing only) | `Erdos307.two_solutions`, `sq_dvd_det`, `sq_inter_dvd` (also `det_ne_zero`, `sq_lt_max`) | `lean/Erdos307/TwoSolutions.lean` (added 2026-11-30; axioms printed then for the first three: `propext`, `Classical.choice`, `Quot.sound`; `scripts/axioms_output.txt` predates it). Not in Lean: the size bounds with X in Lemmas S and S2, Theorems A, R, R2 and R3, the numerical constants, and the Kabatiansky–Levenshtein bound. `two_solutions` has its own size bound, (gcd(a, a′)·gcd(b, b′))² < max(a′b, ab′). The counts do not use it. |
+| C82 (the seven laws; not the pruning) | `Erdos307.TwoInP.t6_prime_all`, `t6_coprime_all`, `t6_coprime_pure_2adic`, `two_mem_reciprocity` | `lean/Erdos307/TwoInP.lean` (added 2026-11-30; uses `K1.recip_sum_rule'`; axioms printed then: `propext`, `Classical.choice`, `Quot.sound`; `scripts/axioms_output.txt` predates it). |
 
 The commit is the one that contains this file (the K1 and antichain sources were added in the first commit of
 version 0.1.0).
@@ -58,4 +60,4 @@ is present.
 ## Not in Lean
 
 Everything with status REFEREED, PROOF-UNREFEREED, HEURISTIC or CONJECTURE. In particular C3 is Bonfioli's Lean,
-not ours, and the 2 ∈ P laws of K1 (paper only) are not claimed.
+not ours. The pruning measurements in C82 (COMPUTED) and the counting theorems of C81 are not in Lean.

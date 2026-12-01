@@ -1,0 +1,13 @@
+k=1, 65536 cells covering all of [0,1/2], cells 0 and 65535 included
+  max G <= 0.56433765 + 1e-8 (cell 31408, near a=0.239624)
+  max G >= 0.56432494         (point a=31408/131072=0.239624)
+  max G < 56441/100000: True
+  0.5643 < max G: True
+  56441/100000 < log2(1.479): True  log2(1.479) = 0.5646220524
+  log2(1.47869) < max G < log2(1.47879): True True
+k=2, 65536 cells covering all of [0,1/2], cells 0 and 65535 included
+  max G <= 0.44133373 + 1e-8 (cell 23421, near a=0.178688)
+  max G >= 0.44131694         (point a=23421/131072=0.178688)
+  max G < 2207/5000: True
+  max G < log2(1.358): True  log2(1.358) = 0.4414834795
+KL(60 deg) in [0.4014135460, 0.4014135460 + 1e-10]; < log2(1.321) = 0.4016304665: True

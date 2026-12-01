@@ -1,0 +1,41 @@
+Trials: 200000
+Satisfied forcing mod 16: 1534
+Satisfied forcing mod 16 + QR: 744
+  a' mod 4 coverage: {0: 166, 1: 182, 2: 200, 3: 196}
+  |P'| mod 2 coverage: {0: 366, 1: 378}
+
+Failures under forcing mod 16 + QR (expected all 0):
+  1_Q_even: 0
+  2_QR_sign: 0
+  3_MQ_mod16: 0
+  4_Pp_parity: 0
+  5_TQ_mod16: 0
+  6_TPp_mod4: 0
+  7_cnt1_mod4: 0
+
+Failures under forcing mod 16 ONLY (dropping QR):
+  1_Q_even: 0
+  2_QR_sign: 790
+  3_MQ_mod16: 0
+  4_Pp_parity: 0
+  5_TQ_mod16: 0
+  6_TPp_mod4: 790
+  7_cnt1_mod4: 790
+
+--- Pruning Power Measurement ---
+Support-level (n=20000, |U'| in 59..69):
+  Item 2 (QR):          9833/20000 (49.16%)
+  Item 7 (cnt1 ≡ 2 m4): 4912/20000 (24.56%)
+  Both Items 2 & 7:     2412/20000 (12.06%)
+Split-level sequential survival on Even |U'|=60 (|U|=61, a' even) (n=40000):
+  After Item 1 (|Q| even):               19997/40000 (49.99%)
+  After +Item 6 (T(P') ≡ -a' mod 4):     10057/40000 (25.14%)
+  After +Item 3 (M(Q) mod 16):           5101/40000 (12.75%)
+  After +Item 5 (T(Q) mod 16):           1229/40000 (3.07%)
+  All 7 T6 items combined:               1229/40000 (3.07%, ~1/32.5)
+Split-level sequential survival on Odd  |U'|=59 (|U|=60, a' odd) (n=40000):
+  After Item 1 (|Q| even):               20094/40000 (50.23%)
+  After +Item 6 (T(P') ≡ -a' mod 4):     10081/40000 (25.20%)
+  After +Item 3 (M(Q) mod 16):           5115/40000 (12.79%)
+  After +Item 5 (T(Q) mod 16):           1263/40000 (3.16%)
+  All 7 T6 items combined:               1263/40000 (3.16%, ~1/31.7)

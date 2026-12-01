@@ -1,0 +1,17 @@
+A. y=200: full rank at z=79: True; any full rank at larger k (<= pi/2): False
+A. y=500: full rank at z=223: True; any full rank at larger k (<= pi/2): False
+A. y=1000: full rank at z=431: True; any full rank at larger k (<= pi/2): False
+A. y=2000: full rank at z=881: True; any full rank at larger k (<= pi/2): False
+A. y=5000: full rank at z=2251: True; any full rank at larger k (<= pi/2): False
+A. y=1000: full rank is monotone in k: True
+B. (H) <=> full row rank on all small cases: True
+C. primes <= 31: 9055 balanced pairs, dichotomy failures: 0
+D. log(bound/2^pi(y)); exact Hoeffding and Chernoff forms of the unconditional bound; y/log y for scale
+   y=1e2: pi=25, Hoeffding -0.05724, Chernoff -0.07909, y/log y=21.71, sqrt(y)/log y=2.171
+   y=1e3: pi=168, Hoeffding -7.746, Chernoff -7.927, y/log y=144.8, sqrt(y)/log y=4.578
+   y=1e4: pi=1229, Hoeffding -65.67, Chernoff -66.95, y/log y=1086, sqrt(y)/log y=10.86
+   y=1e5: pi=9592, Hoeffding -525.4, Chernoff -535.8, y/log y=8686, sqrt(y)/log y=27.47
+   y=1e6: pi=78498, Hoeffding -4327, Chernoff -4412, y/log y=7.238e+04, sqrt(y)/log y=72.38
+   y=1e7: pi=664579, Hoeffding -3.673e+04, Chernoff -3.744e+04, y/log y=6.204e+05, sqrt(y)/log y=196.2
+   y=1e8: pi=5761455, Hoeffding -3.189e+05, Chernoff -3.249e+05, y/log y=5.429e+06, sqrt(y)/log y=542.9
+   limit constants: 1/18 = 0.05555555555555555 ; log2*(1-H2(1/3)) = 0.05663301226513229 ; base 3/2^(2/3) = 1.88988157484231

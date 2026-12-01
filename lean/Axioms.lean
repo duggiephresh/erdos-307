@@ -25,3 +25,10 @@ import K1
 #print axioms Erdos307.PrimeReciprocalGraph.turan_chromatic_mass
 #print axioms Erdos307.PrimeReciprocalGraph.turan_chromatic_mass'
 #print axioms Erdos307.PrimeReciprocalGraph.prime_reciprocal_sum_ge_two
+#print axioms Erdos307.two_solutions
+#print axioms Erdos307.sq_dvd_det
+#print axioms Erdos307.sq_inter_dvd
+#print axioms Erdos307.TwoInP.two_mem_reciprocity
+#print axioms Erdos307.TwoInP.t6_coprime_pure_2adic
+#print axioms Erdos307.TwoInP.t6_coprime_all
+#print axioms Erdos307.TwoInP.t6_prime_all

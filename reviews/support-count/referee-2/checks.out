@@ -1,0 +1,16 @@
+A. exact 3*#{theta(S) <= theta/3 + log X} / 2^pi(y)  [M(S)^3 <= M(V) X^3]
+   y=  5 pi= 3 count=3 ratio=1.125000
+   y= 30 pi=10 count=201 ratio=0.588867
+   y= 60 pi=17 count=15025 ratio=0.343895
+   y=100 pi=25 count=2173971 ratio=0.194368
+   y=130 pi=31 count=92519489 ratio=0.129248
+B. primes <= 31: one-sided balanced ordered pairs 91053 uncovered 0 | case1 75279 case2 51554 both 35780
+   pairs with the two-sided balance: 9054
+   P6 generalised (same U, same value sigma_P*sigma_Q): max fibre 2 over 173052 ordered splits; fibres with value 1: 0
+C. Lemma S on all pairs of nonempty subsets of primes <= 31, modulus gcd(A1,A2):
+   pairs 2094081 with gcd>1: 230970 failures: 0 max g/(M(D)X) = 0.687752
+D. G(a) = h(a) - h(delta(a)) on [0,1/2], grid step 1/20000
+   certified upper bound max G <= 0.56440823, base <= 1.47878082
+   largest grid value 0.56432494 at a=0.23965, base 1.47869544
+   log2(1.479) = 0.56462205; certified below it: True
+   3/2^(2/3) = 1.88988157, h(1/3) = 0.91829583
