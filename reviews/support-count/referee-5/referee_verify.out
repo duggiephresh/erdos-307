@@ -1,0 +1,46 @@
+=== 1. Independent Outward-Rounded Interval Certification ===
+  kappa(60 deg) in [0.401413546085729, 0.401413546085729]
+  log2(1.321)   in [0.401630466584741, 0.401630466584741]
+  CERTIFIED: kappa(60 deg) < log2(1.321)
+  g(arccos 0.454) in [0.400944233358968, 0.400944233358968]
+  log2(1.3204)    in [0.400975043673087, 0.400975043673087]
+  log2(1.3203)    in [0.400865777566253, 0.400865777566253]
+  CERTIFIED: kappa* <= g(arccos 0.454) < 0.400945 < log2(1.3204)
+  Certified global lower bound on kappa* over [60 deg, 90 deg) (200 coarse + 11600 fine cells): >= 0.400878475470
+  CERTIFIED: kappa* > log2(1.3203) (so 1.3203 is provably unreachable by R4!).
+
+=== 2. Direct Verification of Prop K Polynomial f(t) = (t-s) F(t)^2 ===
+  (n=4, k=3, s=0.5000): lam=0.809017, f0=2.23606798 (exact 2.23606798), min(f_m)=5.00e-01 >= 0, max_[-1,s] f <= 0. OK
+  (n=5, k=4, s=0.5000): lam=0.830224, f0=5.11869788 (exact 5.11869789), min(f_m)=8.91e-01 >= 0, max_[-1,s] f <= 0. OK
+  (n=8, k=5, s=0.5000): lam=0.796837, f0=15.40952247 (exact 15.40952247), min(f_m)=4.20e+00 >= 0, max_[-1,s] f <= 0. OK
+  (n=4, k=5, s=0.8090): lam=0.900969, f0=1.70955028 (exact 1.70955028), min(f_m)=5.00e-01 >= 0, max_[-1,s] f <= 0. OK
+
+=== 3. Sanity Checks Against Known Spherical Codes (Multiple Angles) ===
+  D4 kissing (60 deg)           : actual=     24 <= Prop K bound=     33.80 (best k= 2)  OK=True
+  D5 kissing (60 deg)           : actual=     40 <= Prop K bound=     64.66 (best k= 2)  OK=True
+  E6 kissing (60 deg)           : actual=     72 <= Prop K bound=    120.14 (best k= 2)  OK=True
+  E7 kissing (60 deg)           : actual=    126 <= Prop K bound=    226.24 (best k= 2)  OK=True
+  E8 kissing (60 deg)           : actual=    240 <= Prop K bound=    461.00 (best k= 2)  OK=True
+  Lambda_16 kissing (60 deg)    : actual=   4320 <= Prop K bound=  23500.28 (best k= 4)  OK=True
+  Leech L24 kissing (60 deg)    : actual= 196560 <= Prop K bound= 629190.21 (best k= 4)  OK=True
+  600-cell in R^4 (36 deg)      : actual=    120 <= Prop K bound=    184.25 (best k= 4)  OK=True
+  Cross-polytope R^4 (90 deg)   : actual=      8 <= Prop K bound=     10.00 (best k= 1)  OK=True
+  Cross-polytope R^8 (90 deg)   : actual=     16 <= Prop K bound=     25.46 (best k= 1)  OK=True
+  Cross-polytope R^24 (90 deg)  : actual=     48 <= Prop K bound=    122.47 (best k= 1)  OK=True
+  Simplex R^8 (cos=-1/8)        : actual=      9 <= Prop K bound=     21.16 (best k= 1)  OK=True
+
+=== 4. Asymptotic Sanity Check vs Chabauty-Shannon-Wyner Lower Bound -log2(sin theta) ===
+  theta=10.0000 deg: CSW_lower=2.525761 < LemmaC_best=2.921205 (at 63.013 deg) <= PropK=2.961139
+  theta=20.0000 deg: CSW_lower=1.547847 < LemmaC_best=1.926705 (at 62.994 deg) <= PropK=1.961369
+  theta=30.0000 deg: CSW_lower=1.000000 < LemmaC_best=1.350929 (at 62.984 deg) <= PropK=1.377444
+  theta=45.0000 deg: CSW_lower=0.500000 < LemmaC_best=0.786721 (at 62.991 deg) <= PropK=0.798248
+  theta=55.0000 deg: CSW_lower=0.287797 < LemmaC_best=0.515765 (at 62.994 deg) <= PropK=0.518699
+  theta=60.0000 deg: CSW_lower=0.207519 < LemmaC_best=0.400944 (at 62.999 deg) <= PropK=0.401414
+  theta=62.0000 deg: CSW_lower=0.179600 < LemmaC_best=0.358193 (at 62.994 deg) <= PropK=0.358248
+  theta=62.9975 deg: CSW_lower=0.166524 < LemmaC_best=0.337497 (at 62.998 deg) <= PropK=0.337497
+  theta=63.0100 deg: CSW_lower=0.166364 < LemmaC_best=0.337240 (at 63.010 deg) <= PropK=0.337240
+  theta=70.0000 deg: CSW_lower=0.089739 < LemmaC_best=0.206247 (at 70.000 deg) <= PropK=0.206247
+  theta=80.0000 deg: CSW_lower=0.022086 < LemmaC_best=0.065306 (at 80.000 deg) <= PropK=0.065306
+  theta=89.0000 deg: CSW_lower=0.000220 < LemmaC_best=0.001152 (at 89.000 deg) <= PropK=0.001152
+  All angles strictly respect CSW_lower < LemmaC <= PropK; crossover at ~62.9975 deg confirmed.
+

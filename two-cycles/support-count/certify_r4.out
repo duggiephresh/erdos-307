@@ -1,0 +1,8 @@
+kappa(60 deg)    in [0.401413546085, 0.401413546085] (truncated)
+g(arccos 0.454)  in [0.400944233358, 0.400944233358] (truncated)
+log2 1.321, 1.3204, 1.3203 >= 0.401630466584, 0.400975043673, 0.400865777566 (truncated)
+PASS  R3: kappa(60 deg) < log2(1.321)
+PASS  R4: g(arccos 0.454) < 0.400945 < log2(1.3204)
+PASS  R4: g(arccos 0.454) < kappa(60 deg), so the minimum is not at 60 deg
+PASS  0.400878 > log2(1.3203)
+PASS  kappa* > 0.400878 (1343 cells, total width 1/2)

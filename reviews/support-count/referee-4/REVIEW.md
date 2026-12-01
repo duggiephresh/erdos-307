@@ -3,8 +3,11 @@
 > Editor's note. The report as written, anonymised (the referees are numbered 1–4), with details of how the work was
 > organised removed; every finding and verdict is kept. File names and line numbers refer to the drafts that were reviewed, which
 > are not reproduced. The results, with all repairs applied, are in `two-cycles/support-count/NOTE.md` (claim C81).
-> **Not claimed in this repository:** Proposition K (§3), Lemma C (§4.1) and Theorem R4 (§4.2) are this referee's own work and
-> remain unrefereed. `checks.py` was re-run for this repository (`checks.out`).
+> `checks.py` was re-run for this repository (`checks.out`).
+>
+> **Note added 2026-11-30.** Proposition K (§3), Lemma C (§4.1) and Theorem R4 (§4.2) are this referee's own work. They were
+> unrefereed when this report was written, and its text and labels below are unchanged. Referee 5 later refereed all three and
+> rated them VERIFIED (`../referee-5/REVIEW.md`). Nothing else marked UNREFEREED below was part of that review.
 
 2026-11-30. Line numbers are those of Referee 3's report (`../referee-3/REVIEW.md`) as of this review, and its sections are written
 "Referee 3 §". A plain "§" means this file. Symbols are as there and in the draft note. I re-derived every step by hand. `checks.py`
