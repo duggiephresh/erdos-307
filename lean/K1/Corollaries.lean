@@ -1,4 +1,5 @@
 import K1.Basic
+-- Claims: C39, C40, C41 (see CLAIMS.md and LEAN_COVERAGE.md)
 
 /-!
 # K1 corollaries: rational forms, Giuga numbers, primary pseudoperfect numbers,

@@ -1,4 +1,5 @@
 import Mathlib
+-- Claims: C78 (part (a); see CLAIMS.md and LEAN_COVERAGE.md)
 
 /-!
 # Turán chromatic–mass theorem

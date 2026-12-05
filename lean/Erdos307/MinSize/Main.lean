@@ -1,6 +1,7 @@
 import Erdos307.MinSize.Basic
 import Erdos307.MinSize.Algebra
 import Erdos307.MinSize.Kernel
+-- Claims: C56 (cardinality bound only; see CLAIMS.md and LEAN_COVERAGE.md)
 
 /-!
 # Theorem A: an all-odd prime solution has at least 1414 primes

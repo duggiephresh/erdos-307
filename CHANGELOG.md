@@ -9,6 +9,13 @@ Versions follow `VERSION`. Every change of a claim's status is listed here with 
 - Reviews: `reviews/gap-ladder-0382/` (Referee A, Referee B), `reviews/gap-ladder-lemma-b/` (Referee A, Referee B), `reviews/gap-ladder-dyadic/` (Referee A, Referee B).
 - `reviews/INDEX.md`, `PRIOR_ART.md`: C91–C93 added. `README.md`: a near-miss bullet (conditional on RH); layout lists `gap-ladder/`.
 
+## Unreleased (2026-12-06, later)
+
+- Lean anchors: every Lean file that carries a claim now names it in a `-- Claims: Cnn` line after its imports (for the vendored C2 and C4 files the line is in `lean/Erdos307.lean`, so those files stay unchanged). Comments only; `lake build` re-run, successful.
+- `scripts/coverage.py` (standard library): counts the claims with a Lean component from those anchors and the "Other repositories" table, and fails if a row that mentions LEAN has neither. Current count: 14 of 93 claims.
+- `LEAN_COVERAGE.md`: new section "Coverage audit", with the count, how to re-run it, and a table of what is not formalised and what blocks it.
+- `CITATION.cff` added. `README.md` layout lists it.
+
 ## Unreleased (2026-12-05)
 
 - `CLAIMS.md`: new section J (small multipliers, a neighbour of Erdős #313). Added C83 (PROOF-UNREFEREED): T(2999/5001), from Merikoski's square divisors of shifted primes applied to one CRT class, with the uniformity in the class read from his proofs; and C84 (PROOF-UNREFEREED): the line at 1/3; and C85 (PROOF-UNREFEREED): T(1/(2^j − 1)) for every j under Schinzel's Hypothesis H, from a Sylvester-type tower of primes, and Lemma W (m ≤ (j(a(m) + 1))^{2^j − 1}), which is sharp; and C86 (PROOF-UNREFEREED, sieve count numerical): T(1049/1751), from R. Li's θ = 1/2 + 1/700. Li's printed partial sieve losses do not reproduce; the recomputed total is 0.99636 < 1 under the subset reading of his Type II condition, argued valid, and 1.0632 under the literal reading.

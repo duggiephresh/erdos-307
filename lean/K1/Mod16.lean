@@ -1,4 +1,5 @@
 import K1.Corollaries
+-- Claims: C40 (the modulo-16 law; see CLAIMS.md and LEAN_COVERAGE.md)
 
 /-!
 # K1: the all-odd Erdős #307 side law modulo 16

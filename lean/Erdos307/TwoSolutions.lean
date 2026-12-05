@@ -1,4 +1,5 @@
 import Erdos307.Forcing
+-- Claims: C81 (divisibility and non-vanishing only; see CLAIMS.md and LEAN_COVERAGE.md)
 
 /-!
 # Erdős #307: comparing two solutions

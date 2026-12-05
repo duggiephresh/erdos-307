@@ -1,5 +1,6 @@
 import Erdos307.Forcing
 import K1.Basic
+-- Claims: C82 (the seven laws; see CLAIMS.md and LEAN_COVERAGE.md)
 
 /-!
 # Erdős #307: the laws for solutions with `2 ∈ P`

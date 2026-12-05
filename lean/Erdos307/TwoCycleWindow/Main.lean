@@ -1,4 +1,5 @@
 import Erdos307.TwoCycleWindow.Core
+-- Claims: C62 (squarefreeness as a hypothesis; see CLAIMS.md and LEAN_COVERAGE.md)
 
 /-!
 # Theorem 2 (structure of 2-cycles; deterministic)

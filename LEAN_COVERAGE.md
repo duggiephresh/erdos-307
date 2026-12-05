@@ -42,6 +42,38 @@ version 0.1.0).
 | C2, C3 (Bonfioli's) | `rigidity_coprime`, `solution_structure`, `erdos307_barrier_closed`, `erdos307_sixty` | [ElVec1o/erdos307@36c3b79](https://github.com/ElVec1o/erdos307/tree/36c3b7979a77e003fcf47016e41f2f7133495415) | `lean/Erdos307/Rigidity.lean`, `Closed.lean`, `Sixty.lean` (his axiom report: `lake env lean Check.lean` there; not re-run by us) |
 | related (not a #307 claim) | `AsoTuran.conjecture_4_1`, `conjecture_4_1_connected` (PALOMAR-2026-11-28-000044; the two-zone prover tool) | [aso-turan-lean@3d9b73d](https://github.com/duggiephresh/aso-turan-lean/tree/3d9b73d7f516da83a4017b3619ea27e18b4c0398) | `Challenge.lean`, `Solution.lean` |
 
+## Coverage audit
+
+**14 of 93 claims** in `CLAIMS.md` have a Lean component: 11 anchored in this repository's `lean/`, 5 held in
+other repositories (C2 and C38 have both). An anchor names a claim; it does not mean the whole claim is formalised:
+the anchor line and the tables above say which part is. Re-run:
+
+    python3 scripts/coverage.py
+
+Each Lean file that carries a claim has, right after its imports, a line
+
+    -- Claims: C82 (the seven laws; see CLAIMS.md and LEAN_COVERAGE.md)
+
+The script reads those lines and the "Other repositories" table, lists every claim with a Lean component, and
+exits with status 1 if a `CLAIMS.md` row that mentions LEAN has neither an anchor nor an external row, or if an
+anchor names a claim that does not exist. For C2 and C4 the anchor is in `lean/Erdos307.lean`, so the vendored
+files stay byte-identical to their sources.
+
+### What is not formalised, and what blocks it
+
+| Claims | Formalised | Blocked on |
+|---|---|---|
+| C56 | the cardinality bound 1414 | the product bound 10^2523.9 is not stated in Lean |
+| C62 | Theorem 2, with squarefreeness as a hypothesis | squarefreeness of 2-cycle members (Ufnarovski–Åhlander), the local congruences and the counting of `two-cycles/WINDOW.md` §§4–7 |
+| C81 | the divisibility and non-vanishing statements | the counting theorems: the linear-programming bound of Proposition K and the size estimates |
+| C82 | the seven laws | the pruning measurements (COMPUTED) |
+| C91–C93 (near-misses) | none | RH, the Saffari–Vaughan mean square, the large sieve and Kusmin–Landau; Mathlib has no prime number theorem in short intervals |
+| C83, C86–C88 (square moduli, small multipliers) | none | Merikoski's Type I/II estimates, stationary phase modulo p², the sieve decomposition; the sieve counts are numerical integrals |
+| analytic density and counting theorems (for example C30–C36, C52–C54, C61, C80) | none | sieve theorems (Selberg, Halberstam–Richert), Siegel–Walfisz, Weil–Bombieri; none is in Mathlib |
+
+"Mathlib does not carry it" is a statement about the library, not about difficulty: a step listed here may turn
+out not to need the named theorem once it is written in the right form.
+
 ## View in Lean
 
 - Coprime #307 solution: [CoprimeSolution.lean](https://github.com/duggiephresh/unit-fraction-solutions/blob/29ba6dd3a62d41e2be8b26329a8117e5c8bee79d/lean/Erdos307/CoprimeSolution.lean)

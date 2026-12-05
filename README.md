@@ -81,6 +81,7 @@ LEAN_COVERAGE.md     LEAN claims -> theorem, file, repo@commit; axiom output
 PRIOR_ART.md         whose work is whose
 ACKNOWLEDGMENTS.md   credits; AI-use statement
 CHANGELOG.md, VERSION
+CITATION.cff         how to cite (each tagged release is archived with a DOI)
 lean/                Lean 4 sources for C2, C4, C38-C41
 scripts/axioms.sh    rebuild + #print axioms
 reproduce/           run_cheap.sh, expected outputs, per-claim commands

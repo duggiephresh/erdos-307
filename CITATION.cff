@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below. Each tagged release is archived with its own DOI."
+title: "Erdős Problem #307 for primes: barriers, variants, tools"
+abstract: >-
+  Claims register, written proofs, referee reports, Lean 4 formalisations and reproducible
+  computations around Erdős Problem #307 (finite sets of primes P, Q with
+  (Σ 1/p)(Σ 1/q) = 1). The problem remains open; this repository does not solve it.
+  Produced with AI assistance (Claude); not human-reviewed. Built on V. Bonfioli's paper
+  and Lean development.
+type: software
+authors:
+  - family-names: Phillips
+    given-names: D.
+repository-code: "https://github.com/duggiephresh/erdos-307"
+license: Apache-2.0
+version: 0.1.0
+date-released: 2026-11-28
+keywords:
+  - Erdős problems
+  - unit fractions
+  - prime reciprocals
+  - arithmetic derivative
+  - Lean 4
+references:
+  - type: software
+    title: "On the equation n″ = n and Erdős Problem #307"
+    authors:
+      - family-names: Bonfioli
+        given-names: Vico
+    repository-code: "https://github.com/ElVec1o/erdos307"
+    doi: 10.5281/zenodo.20684626

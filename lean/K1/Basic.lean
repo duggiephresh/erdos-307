@@ -1,5 +1,6 @@
 import Mathlib
 import Erdos307.Forcing
+-- Claims: C38 (see CLAIMS.md and LEAN_COVERAGE.md)
 
 /-!
 # K1: the reciprocity sum rule as a reusable tool, and its corollaries
