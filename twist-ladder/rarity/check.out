@@ -1,0 +1,6 @@
+1 divisor lemma: pairs 59299 failures 0
+2 hyperbola: pairs 134704 failures 0
+3 Fact P / gen. W / P- bound: m 51201 failures [0, 0, 0]
+4 tau=0.000 alpha=0.400: regions over (X/2,X] {'I': 2500600, 'II': 97011, 'III': 125981, 'none': 0}; hits a<=m^tau by region {'I': 0, 'II': 0, 'III': 0}
+4 tau=0.250 alpha=0.350: regions over (X/2,X] {'I': 2631672, 'II': 86937, 'III': 4983, 'none': 0}; hits a<=m^tau by region {'I': 5, 'II': 1, 'III': 0}
+4 tau=0.333 alpha=0.333: regions over (X/2,X] {'I': 2665528, 'II': 58064, 'III': 0, 'none': 0}; hits a<=m^tau by region {'I': 29, 'II': 1, 'III': 0}

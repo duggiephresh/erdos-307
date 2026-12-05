@@ -29,6 +29,7 @@ derivative (Ufnarovski–Åhlander's Conjecture 4).
   solution (C9–C13), and a heuristic count (C6).
 - **Variants.** #307 over imaginary quadratic rings: an extension theorem, rigidity, new examples, a mass table and
   an exhaustive search over O₋₁₉ (C15–C26); a tiling version (C27–C29).
+- **A neighbouring problem.** Small multipliers c with c·Σ_{q|m} 1/q + 1/m an integer (Erdős #313 is c = 1): infinitely many m with c < m^{0.5987} (C83, C86, C88; C88 uses the square-divisor exponent θ = 1/2 + 1/475 of C87, `square-moduli/NOTE.md`), an elementary line at exponent 1/3 (C84), and a conditional route below it (C85); upper bounds for how often c is small, for τ > 0, and for weak Giuga numbers (C89, C90), with Yi Yu's Erdős #313 count credited (`twist-ladder/RARITY.md`). `twist-ladder/NOTE.md`.
 - **Tools.** A density theorem for n and n′ both squarefree, the first of the two conditions in the derivative form
   of #307 (C30–C36, C42–C51); reciprocity and length laws for odd terms, in Lean (C37–C41). `docs/TOOLS.md` lists the methods.
 
@@ -88,6 +89,7 @@ number-rings/        C15-C26 (rings/, gaussian/, k3-o19/)
 prime-tiling/        C27-C29
 reciprocity/         C38-C41 (report and numeric checks)
 kloosterman/         C71 (short Kloosterman sums to cube-free moduli; used by C72-C73 in two-cycles/)
+square-moduli/       C87 (exponent pair (2/7, 4/7) for Merikoski's square-moduli sums; Li's sieve rerun in sieve/)
 heuristic-constant/  C6
 sieve-barrier/       C7, C8 (NOTE.md)
 prime-reciprocal-graphs/  C78 (graphs on primes with reciprocal edge sum 1)

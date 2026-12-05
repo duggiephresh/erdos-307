@@ -1,0 +1,5 @@
+1. integer form: 9897 squarefree m, failures 0
+2. Lemma 2: 4205 pairs (s, x), failures 0
+3. Lemma 3: 55 squarefree m <= 10^6 with a(m)^3 <= m, violations 0
+4. Lemma W: 529427 squarefree m <= 10^6, violations 0
+5. Tower: 695, 41, 2 cases with j = 2, 3, 4; failures 0

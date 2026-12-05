@@ -1,0 +1,46 @@
+Lemma16 (1/6,2/3) const -1/12 coef g 19/12 coef w 15/2  => 19*g + 90*w < 1
+   w_max at sigma=1/20.31: 0.0007166694020460637
+pair (2/7,4/7) const -3/28 coef g 27/14 coef w 60/7  => 18*g + 80*w < 1
+   w_max at sigma=1/20.31: 0.001421713441654357
+PV const -1/8 coef g 5/2 coef w 21/2  => 20*g + 84*w < 1
+   w_max at sigma=1/20.31: 0.0001817073456659871
+(1/14,11/14) const -3/56 coef g 9/7 coef w 93/14  => 24*g + 124*w < 1
+   w_max at sigma=1/20.31: -0.0014651927383618434
+== constraint from S << N^b q^a ==
+  Lemma16 (a,b)=(1/6,1/2): 19*g + 90*w < 1
+  BA2B (a,b)=(2/7,2/7): 18*g + 80*w < 1
+== optimisation check (q-exponent of the bound; closed form 2/7*(1+nu) on [5/9,3/4]) ==
+  nu=5/9: grid min=0.4451  closed=0.4444  Lemma16=0.4444  PV=0.5   (rho,r2,s)=(0.163,0.113,0.225)
+  nu=3/5: grid min=0.4575  closed=0.4571  Lemma16=0.4667  PV=0.5   (rho,r2,s)=(0.155,0.115,0.230)
+  nu=5/8: grid min=0.4650  closed=0.4643  Lemma16=0.4792  PV=0.5   (rho,r2,s)=(0.147,0.117,0.235)
+  nu=2/3: grid min=0.4767  closed=0.4762  Lemma16=0.5000  PV=0.5   (rho,r2,s)=(0.140,0.120,0.240)
+  nu=7/10: grid min=0.4863  closed=0.4857  Lemma16=0.5167  PV=0.5   (rho,r2,s)=(0.133,0.122,0.245)
+  nu=3/4: grid min=0.5000  closed=0.5000  Lemma16=0.5417  PV=0.5   (rho,r2,s)=(0.125,0.125,0.250)
+== range check in Merikoski's family (q0^2 = X^k) ==
+  sigma=1/20.31 w=1/703: min ratio log(N/b)/log q1 = 0.6238  (need >= 5/9 = 0.5556)
+  sigma=1/20.31 w=1/800: min ratio log(N/b)/log q1 = 0.6265  (need >= 5/9 = 0.5556)
+  sigma=1/20.31 w=1/1000: min ratio log(N/b)/log q1 = 0.6305  (need >= 5/9 = 0.5556)
+  sigma=1/20.00 w=1/703: min ratio log(N/b)/log q1 = 0.6202  (need >= 5/9 = 0.5556)
+  sigma=1/20.00 w=1/800: min ratio log(N/b)/log q1 = 0.6228  (need >= 5/9 = 0.5556)
+  sigma=1/20.00 w=1/1000: min ratio log(N/b)/log q1 = 0.6267  (need >= 5/9 = 0.5556)
+  sigma=1/19.50 w=1/703: min ratio log(N/b)/log q1 = 0.6141  (need >= 5/9 = 0.5556)
+  sigma=1/19.50 w=1/800: min ratio log(N/b)/log q1 = 0.6167  (need >= 5/9 = 0.5556)
+  sigma=1/19.50 w=1/1000: min ratio log(N/b)/log q1 = 0.6205  (need >= 5/9 = 0.5556)
+== secondary term vs lead term (q0=1, exponents) ==
+  sigma=1/20.31: lead 0.4508  secondary 0.3698  Merikoski-2nd 0.2254
+  sigma=1/20.00: lead 0.4530  secondary 0.3713  Merikoski-2nd 0.2284
+== B-process varpi_max(sigma) = (1-18 sigma)/80 ; theta = 1/2+2 varpi ; tau=(2-theta)/(2+theta) ==
+  Li (current)  : sigma=1/20.310 varpi=1/1400.0 theta=0.501429 tau=0.599086
+  old max at Li's sigma: sigma=1/20.310 varpi=1/1395.3 theta=0.501433 tau=0.599083
+  B-process max       : sigma=1/20.310 varpi=1/703.4 theta=0.502843 tau=0.598182
+  B-process max       : sigma=1/20.000 varpi=1/800.0 theta=0.502500 tau=0.598402
+  B-process max       : sigma=1/19.500 varpi=1/1040.0 theta=0.501923 tau=0.598770
+  B-process max       : sigma=1/19.000 varpi=1/1520.0 theta=0.501316 tau=0.599158
+  B-process max       : sigma=1/18.500 varpi=1/2960.0 theta=0.500676 tau=0.599568
+== sigma allowed by the B-process constraint for given varpi: sigma < (1-80 varpi)/18 ==
+  varpi=1/1400: sigma < 1/19.091   (old: 1/20.305)
+  varpi=1/1200: sigma < 1/19.286   (old: 1/20.541)
+  varpi=1/1000: sigma < 1/19.565   (old: 1/20.879)
+  varpi=1/900: sigma < 1/19.756   (old: 1/21.111)
+  varpi=1/800: sigma < 1/20.000   (old: 1/21.408)
+  varpi=1/703: sigma < 1/20.311   (old: 1/21.790)

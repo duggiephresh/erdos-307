@@ -1,0 +1,20 @@
+0 definition/brute cross-check failures: 0
+1 Lemma D pairs 908440 fails {1: 0, -1: 0}
+2 sign 1 m<=2e6 composite squarefree: 1066943 failures {'P': 0, 'W': 0, 'S': 0} worst ratio/H 0.838
+2 sign -1 m<=2e6 composite squarefree: 1066943 failures {'P': 0, 'W': 0, 'S': 0} worst ratio/H 0.999
+3 sign 1 N(C;1e7) for C=1,2,10,100,1000: [4, 7, 24, 379, 3801]
+   N_tau 0.25 [7, 10, 17, 32]
+   N_tau 0.333 [14, 26, 55, 134]
+   N_tau 0.5 [60, 186, 593, 2021]
+3 sign -1 N(C;1e7) for C=1,2,10,100,1000: [4, 8, 47, 573, 5187]
+   N_tau 0.25 [14, 23, 42, 71]
+   N_tau 0.333 [25, 59, 142, 289]
+   N_tau 0.5 [96, 324, 1094, 3584]
+   a=1 list [6, 42, 1806, 47058]
+   weak Giuga (b=1) list [30, 858, 1722, 66198]
+4 sign 1 C 1 bound (2C+1)sqrt(XH)+C(H+1) = 28470 actual 4
+4 sign 1 C 10 bound (2C+1)sqrt(XH)+C(H+1) = 598490 actual 24
+4 sign 1 C 100 bound (2C+1)sqrt(XH)+C(H+1) = 18069419 actual 379
+4 sign -1 C 1 bound (2C+1)sqrt(XH)+C(H+1) = 26842 actual 4
+4 sign -1 C 10 bound (2C+1)sqrt(XH)+C(H+1) = 594780 actual 47
+4 sign -1 C 100 bound (2C+1)sqrt(XH)+C(H+1) = 18058087 actual 573

@@ -1,0 +1,9 @@
+Lemma 16 (a,b)=(1/6,1/2): (Fraction(19, 1), Fraction(90, 1))  (expect 19, 90)
+B-process (a,b)=(2/7,2/7):      (Fraction(18, 1), Fraction(80, 1))
+sigma=1/20.31 -> varpi_max = 1/703.38  theta=0.502843  tau=0.598182
+max over gamma of excess (should be 0 at gamma=sigma, <0 below): 0.00000 at gamma=0.04924 ratio=0.6239
+branch q0^2>Q/W: bracket ratio exponent (9/7)(W-Q) = -0.0146 (<=0)
+min log(N/b)/log(d1d2/b) over q0: 0.6239 (need >= 5/9=0.5556, and P0/Q1 removal only raises it since ratio>1/2)
+bracket threshold 0.4508 | lead 0.4508 | secondary refined 0.3698 | secondary Cauchy-Schwarz crude 0.3987 | refined r + trivial q2/s2 0.4219 | Merikoski 2nd 0.2254
+H=0.0578 r=0.1993 u=0.0464 q2=0.0521 Y=HVQ=0.1733
+other constraints at (sigma,varpi_max): 10s+40w=0.5492
