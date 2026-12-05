@@ -1,0 +1,12 @@
+start: |P|=67 |Q|=3 u~10^15.8 tau=logD/logS=0.8942
+step 1: u~10^15.8  gap exponent log(x-u)/log u = 0.5799  (model 0.5000)  sibling sep / next window = 8.32e+05  tried 1
+         tau=logD/logS = 0.8643, digits(S) = 166
+step 2: u~10^22.4  gap exponent log(x-u)/log u = 0.3833  (model 0.3333)  sibling sep / next window = 5.1e+12  tried 1
+         tau=logD/logS = 0.8070, digits(S) = 188
+step 3: u~10^36.2  gap exponent log(x-u)/log u = 0.4443  (model 0.4000)  sibling sep / next window = 7.06e+17  tried 1
+         tau=logD/logS = 0.7484, digits(S) = 225
+step 4: u~10^56.3  gap exponent log(x-u)/log u = 0.4027  (model 0.3750)  sibling sep / next window = 1.37e+32  tried 1
+         tau=logD/logS = 0.6790, digits(S) = 281
+step 5: u~10^89.9  gap exponent log(x-u)/log u = 0.4058  (model 0.3846)  sibling sep / next window = 5.23e+51  tried 1
+         tau=logD/logS = 0.6126, digits(S) = 371
+family at u~10^143: of 300 children, fraction with no prime within k*log c, k=1,2,3: [0.38, 0.157, 0.047]  (exp(-k): [0.368, 0.135, 0.05] )

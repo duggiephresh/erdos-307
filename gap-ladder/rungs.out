@@ -1,0 +1,43 @@
+Theorem 1: single chain
+  step exponents gamma_n / L_{n-1}: ['1/2', '1/3', '2/5', '3/8', '5/13', '8/21', '13/34', '21/55', '34/89', '55/144', '89/233', '144/377']
+  fixed point of h' = (1 - h)/(2 - h): (3 - sqrt5)/2 = 2 - phi = 0.381966011250
+  exact check h^2 - 3h + 1 at h*: 1.1e-16
+  eigenvalues of T = [[-1, 1], [-1, 2]]: phi = 1.618034, -1/phi = -0.618034
+  restart every k steps, tau_k = sum gamma / sum L: [(1, '1/2'), (2, '2/5'), (3, '2/5'), (4, '7/18'), (5, '12/31'), (6, '5/13'), (7, '33/86'), (8, '18/47')]
+  from log D / log S = 0.9: (steps, log D / log S) = [(2, 0.8), (4, 0.65789), (8, 0.4472), (16, 0.38352), (40, 0.38197)]
+  from log D / log S = 0.6: (steps, log D / log S) = [(2, 0.5), (4, 0.43478), (8, 0.39041), (16, 0.38215), (40, 0.38197)]
+
+Theorem 2: tree with Lemma B
+  fixed point of 4h^2 - 10h + 3 = 0: (5 - sqrt13)/4 = 0.348612181134
+  n=2: gamma_(n+1)/L_n = 0.350000, sum g/sum L = 0.400000, binding: ['k/2+g']
+  n=3: gamma_(n+1)/L_n = 0.348485, sum g/sum L = 0.375000, binding: ['k/2+g']
+  n=4: gamma_(n+1)/L_n = 0.348624, sum g/sum L = 0.363014, binding: ['k/2+g']
+  n=5: gamma_(n+1)/L_n = 0.348611, sum g/sum L = 0.356863, binding: ['k/2+g']
+  n=6: gamma_(n+1)/L_n = 0.348612, sum g/sum L = 0.353448, binding: ['k/2+g']
+  n=7: gamma_(n+1)/L_n = 0.348612, sum g/sum L = 0.351485, binding: ['k/2+g']
+  n=10: sum g/sum L = 0.349236;  n=30: 0.348612;  n=60: 0.348612181
+  at the fixed point: r = kappa/L = 0.3028; branch values / L: 2g -> 0.4222, k/2+g -> 0.3028, spacing -> 0.3389
+  hypotheses: h < 1/2; h(2 - h) = 0.5757 < 1
+  eigenvalues of the binding map: (3 + sqrt13)/4 = 1.651388, (3 - sqrt13)/4 = -0.151388, 0
+
+Theorem 3: tree with Lemma B''
+  fixed point of 2h^2 - 7h + 2 = 0: (7 - sqrt33)/4 = 0.313859338365
+  n=2: gamma_(n+1)/L_n = 0.300000, sum g/sum L = 0.400000, binding: ['k+g', '2g', 'L-g', 'spacing']
+  n=3: gamma_(n+1)/L_n = 0.323529, sum g/sum L = 0.350000, binding: ['2g']
+  n=4: gamma_(n+1)/L_n = 0.315789, sum g/sum L = 0.337838, binding: ['spacing']
+  n=5: gamma_(n+1)/L_n = 0.312500, sum g/sum L = 0.328244, binding: ['2g']
+  n=6: gamma_(n+1)/L_n = 0.314815, sum g/sum L = 0.321586, binding: ['2g']
+  n=7: gamma_(n+1)/L_n = 0.313187, sum g/sum L = 0.318766, binding: ['2g']
+  n=9: sum g/sum L = 0.315590;  n=60: 0.3138593384;  n=80: step ratio 0.3138593384
+  at the fixed point: r = 0.37228, lambda = 2 - h = 1.68614; branch values / L: k+g -> 0.40693, 2g -> 0.37228, L-g -> 0.40693, spacing -> 0.38638
+  smallest margin (spacing branch): 0.0141
+  hypotheses: h < 1/2; h(2 - h) = 0.5292 < 1; packing r < 1 - 1/lambda = 0.4069
+  eigenvalues of the binding map [[2, -1], [1, -3/2]]: 1.6861, -1.1861; ratio -0.7035
+  loss eps*L_(n-1) per step in kappa, eps = 0.001: limit 0.314033, shift / eps = 0.1741
+  loss eps*L_(n-1) per step in kappa, eps = 0.01: limit 0.315601, shift / eps = 0.1742
+
+Remark (barrier): P1 << K^(2 - delta) in place of K^2
+  delta = 0.05: h(delta) = (7 - 2d - sqrt(33 - 20d + 4d^2))/4 = 0.310565; recursion with all four branches: 0.310565
+  delta = 0.1: h(delta) = (7 - 2d - sqrt(33 - 20d + 4d^2))/4 = 0.307161; recursion with all four branches: 0.307161
+  delta = 0.2: h(delta) = (7 - 2d - sqrt(33 - 20d + 4d^2))/4 = 0.300000; recursion with all four branches: 0.300000
+  target if every off-diagonal term were of random size: 1 - 1/sqrt2 = 0.292893

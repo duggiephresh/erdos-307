@@ -121,6 +121,7 @@ second-hand).
 - Lenstra, Math. Comp. 42 (1984); Coppersmith–Howgrave-Graham–Nagaraj, Math. Comp. 77 (2008) (C14).
 - Birch 1962; Cook–Magyar 2014 (not read) (C8). Green–Tao 2010, Green–Tao–Ziegler 2012, Kai (C17).
 - Prachar 1958, Hooley 1975 (not read), Nunes 2017 (C34). Feller–Tornier constant ∏(1 − 2/ℓ²) (C32).
+- Near-misses (C91–C93): Saffari–Vaughan, Ann. Inst. Fourier 27 (1977), no. 2, 1–30 (the RH mean square for primes in short intervals; statement and range as quoted by Goldston–Yıldırım, arXiv:math/0206292, the 1977 paper not consulted); Gafni–Tao, arXiv:2505.24017 (unconditional exceptional-set bounds for primes in short intervals; the unconditional counterpart of the input to Lemma A, not about #307); Gilboa–Pinchasi, arXiv:1310.4348 (a structural comparison only); Caro–Wei; Kusmin–Landau (Graham–Kolesnik Thm 2.1). Bonfioli's near-miss results (infimum 0; the effective greedy ladder after Bado, with a certified witness; Zenodo 10.5281/zenodo.24726698, 1 December 2026) give instances, not a proved rate. Gap exponents for #307 were not found in the sources searched.
 - Meir–Moser rectangle packing and its literature (related to C27, different).
 - Searched for the derivative density and not found: OEIS A328393, A328234, A003415; Pasten (arXiv 2106.16165);
   Haukkanen–Merikoski–Tossavainen. Not reached: MathSciNet, zbMATH full text, Barbeau 1961, Westrick 2003,

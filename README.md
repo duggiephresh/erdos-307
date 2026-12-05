@@ -27,6 +27,9 @@ derivative (Ufnarovski–Åhlander's Conjecture 4).
 - **Barriers for primes.** Why sieves and the circle method do not reach the problem (C7, C8), a local limit theorem
   for random prime-reciprocal sums and the "three scales" that separate any distributional method from an exact
   solution (C9–C13), and a heuristic count (C6).
+- **Near-misses, conditional on the Riemann Hypothesis.** Assuming RH, there are infinitely many disjoint (P, Q) with
+  0 < MN − AB ≤ (MN)^{τ+ε} for τ = 2 − φ, (5 − √13)/4 and (7 − √33)/4 ≈ 0.3139, the last being the best (C91–C93,
+  `gap-ladder/NOTE.md`). These concern small non-zero gaps only and do not bring a solution closer.
 - **Variants.** #307 over imaginary quadratic rings: an extension theorem, rigidity, new examples, a mass table and
   an exhaustive search over O₋₁₉ (C15–C26); a tiling version (C27–C29).
 - **A neighbouring problem.** Small multipliers c with c·Σ_{q|m} 1/q + 1/m an integer (Erdős #313 is c = 1): infinitely many m with c < m^{0.5987} (C83, C86, C88; C88 uses the square-divisor exponent θ = 1/2 + 1/475 of C87, `square-moduli/NOTE.md`), an elementary line at exponent 1/3 (C84), and a conditional route below it (C85); upper bounds for how often c is small, for τ > 0, and for weak Giuga numbers (C89, C90), with Yi Yu's Erdős #313 count credited (`twist-ladder/RARITY.md`). `twist-ladder/NOTE.md`.
@@ -92,6 +95,7 @@ kloosterman/         C71 (short Kloosterman sums to cube-free moduli; used by C7
 square-moduli/       C87 (exponent pair (2/7, 4/7) for Merikoski's square-moduli sums; Li's sieve rerun in sieve/)
 heuristic-constant/  C6
 sieve-barrier/       C7, C8 (NOTE.md)
+gap-ladder/          C91-C93 (near-misses for #307 under RH; NOTE.md, rungs.py, chain_rh.py)
 prime-reciprocal-graphs/  C78 (graphs on primes with reciprocal edge sum 1)
 explore307/          structured prime sets and near-miss data (not a claim)
 ```
