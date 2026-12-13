@@ -1,0 +1,111 @@
+PMAX=2000 RMAX=2000 OMAX=2000: G members 16 (in O: 13); ellrank run on 16
+  FAILURES (E1 descent, torsion, ellrank, or own descent on an O member): []
+  G members where the OWN descent does not give 0 (none may be in O): 3; first 12 [p, own bound, ellrank]: [[613, 2, [0, 0, 2]], [1367, 2, [0, 0, 2]], [1873, 2, [0, 0, 2]]]
+  ms 458
+  progress: p=3527 G members so far 25 ms 1372
+  progress: p=9127 G members so far 50 ms 7994
+  progress: p=16057 G members so far 75 ms 20378
+  progress: p=23297 G members so far 100 ms 42190
+  progress: p=29723 G members so far 125 ms 68472
+PMAX=30000 RMAX=30000 OMAX=30000: G members 126 (in O: 64); ellrank run on 126
+  FAILURES (E1 descent, torsion, ellrank, or own descent on an O member): []
+  G members where the OWN descent does not give 0 (none may be in O): 62; first 12 [p, own bound, ellrank]: [[613, 2, [0, 0, 2]], [1367, 2, [0, 0, 2]], [1873, 2, [0, 0, 2]], [3083, 2, [0, 0, 2]], [3407, 2, [0, 0, 2]], [3433, 2, [0, 0, 2]], [3673, 2, [0, 0, 2]], [3677, 2, [0, 0, 2]], [3847, 2, [0, 0, 2]], [4337, 2, [0, 0, 2]], [4483, 2, [0, 0, 2]], [4513, 2, [0, 0, 2]]]
+  ms 70292
+  progress: p=3527 G members so far 25 ms 227
+  progress: p=9127 G members so far 50 ms 728
+  progress: p=16057 G members so far 75 ms 1570
+  progress: p=23297 G members so far 100 ms 2677
+  progress: p=29723 G members so far 125 ms 4203
+  progress: p=37993 G members so far 150 ms 5730
+  progress: p=46273 G members so far 175 ms 7870
+  progress: p=54193 G members so far 200 ms 9666
+  progress: p=59333 G members so far 225 ms 13013
+  progress: p=67073 G members so far 250 ms 17142
+  progress: p=75797 G members so far 275 ms 19834
+  progress: p=81517 G members so far 300 ms 23427
+  progress: p=88993 G members so far 325 ms 27102
+  progress: p=96443 G members so far 350 ms 30419
+  progress: p=109103 G members so far 375 ms 35284
+  progress: p=115933 G members so far 400 ms 40131
+  progress: p=123983 G members so far 425 ms 44366
+  progress: p=131837 G members so far 450 ms 48360
+  progress: p=140417 G members so far 475 ms 52558
+  progress: p=148153 G members so far 500 ms 57497
+  progress: p=154493 G members so far 525 ms 63745
+  progress: p=163363 G members so far 550 ms 69944
+  progress: p=174347 G members so far 575 ms 78153
+  progress: p=184087 G members so far 600 ms 83598
+  progress: p=195593 G members so far 625 ms 90751
+  progress: p=204173 G members so far 650 ms 97721
+  progress: p=214943 G members so far 675 ms 101548
+  progress: p=224443 G members so far 700 ms 109716
+  progress: p=235723 G members so far 725 ms 119889
+  progress: p=245317 G members so far 750 ms 125221
+  progress: p=254593 G members so far 775 ms 132942
+  progress: p=266023 G members so far 800 ms 142779
+  progress: p=276083 G members so far 825 ms 153978
+  progress: p=286493 G members so far 850 ms 163625
+  progress: p=295663 G members so far 875 ms 172367
+  progress: p=305933 G members so far 900 ms 181475
+  progress: p=312727 G members so far 925 ms 193377
+  progress: p=324593 G members so far 950 ms 208784
+  progress: p=333787 G members so far 975 ms 221014
+  progress: p=345817 G members so far 1000 ms 233507
+  progress: p=356927 G members so far 1025 ms 247900
+  progress: p=365473 G members so far 1050 ms 254140
+  progress: p=379277 G members so far 1075 ms 270566
+  progress: p=391103 G members so far 1100 ms 285188
+  progress: p=402517 G members so far 1125 ms 301131
+  progress: p=412397 G members so far 1150 ms 314711
+  progress: p=425273 G members so far 1175 ms 328177
+  progress: p=438047 G members so far 1200 ms 345318
+  progress: p=451657 G members so far 1225 ms 362264
+  progress: p=462983 G members so far 1250 ms 377038
+  progress: p=479533 G members so far 1275 ms 391164
+  progress: p=489677 G members so far 1300 ms 411110
+  progress: p=503947 G members so far 1325 ms 434533
+  progress: p=515663 G members so far 1350 ms 443759
+  progress: p=527143 G members so far 1375 ms 462716
+  progress: p=538817 G members so far 1400 ms 475833
+  progress: p=553013 G members so far 1425 ms 495610
+  progress: p=569573 G members so far 1450 ms 509925
+  progress: p=578483 G members so far 1475 ms 528151
+  progress: p=592357 G members so far 1500 ms 550068
+  progress: p=604517 G members so far 1525 ms 576214
+  progress: p=616523 G members so far 1550 ms 598504
+  progress: p=627673 G members so far 1575 ms 627775
+  progress: p=633797 G members so far 1600 ms 643577
+  progress: p=647357 G members so far 1625 ms 666260
+  progress: p=660833 G members so far 1650 ms 682637
+  progress: p=670987 G members so far 1675 ms 704863
+  progress: p=684617 G members so far 1700 ms 732479
+  progress: p=696077 G members so far 1725 ms 759527
+  progress: p=707923 G members so far 1750 ms 778187
+  progress: p=721013 G members so far 1775 ms 793653
+  progress: p=731713 G members so far 1800 ms 814465
+  progress: p=747863 G members so far 1825 ms 846645
+  progress: p=758827 G members so far 1850 ms 861257
+  progress: p=773027 G members so far 1875 ms 880096
+  progress: p=782963 G members so far 1900 ms 911173
+  progress: p=799507 G members so far 1925 ms 933352
+  progress: p=810517 G members so far 1950 ms 947403
+  progress: p=820907 G members so far 1975 ms 970767
+  progress: p=832927 G members so far 2000 ms 985139
+  progress: p=847043 G members so far 2025 ms 1018444
+  progress: p=858943 G members so far 2050 ms 1039911
+  progress: p=871727 G members so far 2075 ms 1068727
+  progress: p=885893 G members so far 2100 ms 1097311
+  progress: p=896003 G members so far 2125 ms 1119227
+  progress: p=909107 G members so far 2150 ms 1138594
+  progress: p=922517 G members so far 2175 ms 1165624
+  progress: p=932963 G members so far 2200 ms 1188502
+  progress: p=943097 G members so far 2225 ms 1212449
+  progress: p=955457 G members so far 2250 ms 1229236
+  progress: p=966923 G members so far 2275 ms 1271558
+  progress: p=983407 G members so far 2300 ms 1314569
+  progress: p=994927 G members so far 2325 ms 1336248
+PMAX=1000000 RMAX=1000000 OMAX=0: G members 2335 (in O: 795); ellrank run on 2335
+  FAILURES (E1 descent, torsion, ellrank, or own descent on an O member): []
+  G members where the OWN descent does not give 0 (none may be in O): 0; first 12 [p, own bound, ellrank]: []
+  ms 1352079
+DONE

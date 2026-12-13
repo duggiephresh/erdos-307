@@ -1,0 +1,84 @@
+disc_a W = 16*T*(S**3 - 27*T) ; W' = (-S + a)*(-S + 3*a)
+l=3, S=3sigma: W(sigma+3x) - [4(sigma^3-T)+27x^2(x-sigma)] = 0
+l=2: W(S+2m) - 4(2m^3+S m^2-T) = 0
+double root at T=S^3/27: W = (-4*S + 3*a)*(-S + 3*a)**2/27
+# root-count lemma
+l=5 j=1 maxR=2 bound=3 OK
+l=5 j=2 maxR=6 bound=6 OK
+l=5 j=3 maxR=11 bound=11 OK
+l=5 j=4 maxR=26 bound=26 OK
+l=7 j=1 maxR=3 bound=3 OK
+l=7 j=2 maxR=8 bound=8 OK
+l=7 j=3 maxR=15 bound=15 OK
+l=11 j=1 maxR=3 bound=3 OK
+l=11 j=2 maxR=12 bound=12 OK
+l=11 j=3 maxR=23 bound=23 OK
+l=13 j=1 maxR=3 bound=3 OK
+l=13 j=2 maxR=14 bound=14 OK
+l=17 j=1 maxR=3 bound=3 OK
+l=17 j=2 maxR=18 bound=18 OK
+# -3 residue law at the double root (S=1, T=1/27)
+l=5 (-3/l)=-1  (val==2k, Delta/l^2k is QR) seen: [(True, False)]
+l=7 (-3/l)=+1  (val==2k, Delta/l^2k is QR) seen: [(True, True)]
+l=11 (-3/l)=-1  (val==2k, Delta/l^2k is QR) seen: [(True, False)]
+l=13 (-3/l)=+1  (val==2k, Delta/l^2k is QR) seen: [(True, True)]
+l=17 (-3/l)=-1  (val==2k, Delta/l^2k is QR) seen: [(True, False)]
+l=19 (-3/l)=+1  (val==2k, Delta/l^2k is QR) seen: [(True, True)]
+d=5 l=5 e=1 max=6 proved_bound=10 ratio=0.600
+d=7 l=7 e=1 max=9 proved_bound=14 ratio=0.643
+d=11 l=11 e=1 max=15 proved_bound=22 ratio=0.682
+d=13 l=13 e=1 max=18 proved_bound=26 ratio=0.692
+d=17 l=17 e=1 max=21 proved_bound=34 ratio=0.618
+d=19 l=19 e=1 max=24 proved_bound=38 ratio=0.632
+d=23 l=23 e=1 max=30 proved_bound=46 ratio=0.652
+d=25 l=5 e=2 max=40 proved_bound=90 ratio=0.444
+d=29 l=29 e=1 max=36 proved_bound=58 ratio=0.621
+d=31 l=31 e=1 max=39 proved_bound=62 ratio=0.629
+d=37 l=37 e=1 max=45 proved_bound=74 ratio=0.608
+d=41 l=41 e=1 max=51 proved_bound=82 ratio=0.622
+d=43 l=43 e=1 max=54 proved_bound=86 ratio=0.628
+d=47 l=47 e=1 max=57 proved_bound=94 ratio=0.606
+d=49 l=7 e=2 max=70 proved_bound=182 ratio=0.385
+d=53 l=53 e=1 max=63 proved_bound=106 ratio=0.594
+d=59 l=59 e=1 max=72 proved_bound=118 ratio=0.610
+d=61 l=61 e=1 max=72 proved_bound=122 ratio=0.590
+d=67 l=67 e=1 max=81 proved_bound=134 ratio=0.604
+d=71 l=71 e=1 max=84 proved_bound=142 ratio=0.592
+d=73 l=73 e=1 max=87 proved_bound=146 ratio=0.596
+d=79 l=79 e=1 max=93 proved_bound=158 ratio=0.589
+d=83 l=83 e=1 max=99 proved_bound=166 ratio=0.596
+d=89 l=89 e=1 max=105 proved_bound=178 ratio=0.590
+d=97 l=97 e=1 max=114 proved_bound=194 ratio=0.588
+d=101 l=101 e=1 max=117 proved_bound=202 ratio=0.579
+d=103 l=103 e=1 max=120 proved_bound=206 ratio=0.583
+d=107 l=107 e=1 max=123 proved_bound=214 ratio=0.575
+d=109 l=109 e=1 max=126 proved_bound=218 ratio=0.578
+d=113 l=113 e=1 max=132 proved_bound=226 ratio=0.584
+d=121 l=11 e=2 max=220 proved_bound=462 ratio=0.476
+d=125 l=5 e=3 max=225 proved_bound=450 ratio=0.500
+d=343 l=7 e=3 max=784 proved_bound=1274 ratio=0.615
+d=625 l=5 e=4 max=1125 proved_bound=3250 ratio=0.346
+d=1331 l=11 e=3 max=2541 proved_bound=5082 ratio=0.500
+d=169 l=13 e=2 max=286 proved_bound=650 ratio=0.440
+d=289 l=17 e=2 max=544 proved_bound=1122 ratio=0.485
+d=361 l=19 e=2 max=646 proved_bound=1406 ratio=0.459
+d=529 l=23 e=2 max=1012 proved_bound=2070 ratio=0.489
+d=841 l=29 e=2 max=1624 proved_bound=3306 ratio=0.491
+d=3125 l=5 e=5 max=5625 proved_bound=16250 ratio=0.346
+d=15625 l=5 e=6 max=28125 proved_bound=106250 ratio=0.265
+d=2401 l=7 e=4 max=7546 proved_bound=13034 ratio=0.579
+d=16807 l=7 e=5 max=67228 proved_bound=91238 ratio=0.737
+d=14641 l=11 e=4 max=27951 proved_bound=82522 ratio=0.339
+d=2197 l=13 e=3 max=5746 proved_bound=8450 ratio=0.680
+d=28561 l=13 e=4 max=101062 proved_bound=162578 ratio=0.622
+d=4913 l=17 e=3 max=9537 proved_bound=19074 ratio=0.500
+d=6859 l=19 e=3 max=18772 proved_bound=26714 ratio=0.703
+d=12167 l=23 e=3 max=23805 proved_bound=47610 ratio=0.500
+d=24389 l=29 e=3 max=47937 proved_bound=95874 ratio=0.500
+d=29791 l=31 e=3 max=84568 proved_bound=117242 ratio=0.721
+d=50653 l=37 e=3 max=145114 proved_bound=199874 ratio=0.726
+d=1849 l=43 e=2 max=3526 proved_bound=7310 ratio=0.482
+d=3721 l=61 e=2 max=7198 proved_bound=14762 ratio=0.488
+d=4489 l=67 e=2 max=8710 proved_bound=17822 ratio=0.489
+d=5041 l=71 e=2 max=9940 proved_bound=20022 ratio=0.496
+proved-bound failures: 0 closed-form mismatches: 0

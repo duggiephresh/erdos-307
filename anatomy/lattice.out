@@ -1,0 +1,2 @@
+[5.1] random prime configurations (2 to 10 primes below 60, random split): 400 passed
+[5.1] solutions at ratios r < 1 (ratio-1-2/solutions.csv): 101 rows passed (det = MN(1 - r) > 0, cyclic Z/D)

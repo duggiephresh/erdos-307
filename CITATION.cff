@@ -12,9 +12,10 @@ authors:
   - family-names: Phillips
     given-names: D.
 repository-code: "https://github.com/duggiephresh/erdos-307"
+doi: 10.5281/zenodo.25167536
 license: Apache-2.0
-version: 0.2.0
-date-released: 2026-12-12
+version: 0.3.0
+date-released: 2026-12-13
 keywords:
   - Erdős problems
   - unit fractions

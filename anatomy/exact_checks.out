@@ -1,0 +1,37 @@
+[2.5] exact determinant line m n - a b = d: one integral hit per d consecutive steps
+  frames (m, a) = [(3, 1), (10, 7), (7, 4)] ; d < 60 coprime to ma; windows checked: 174 ; violations: 0
+[2.4] squarefree M < 300000 with N = M' > 1 squarefree, gcd(M, N) = 1, and M | M'' (M prime is excluded: then M' = 1 and M'' = 0)
+  eligible M (M' > 1): 106460 ; with M | M'': 0
+  primes 3 <= q <= 10^5: H_q < log log q + 0.2615 + 1/log^2 q, H_q <= 1/2 + (log q)/2 and H_q^2 < q + 1 fail for 0 q; max H_q^2/(q + 1) = 0.178
+[3.4] data only: two configurations with E_P = A - N - jM = 0 and E_Q = B - M + jN != 0 (not gates)
+  P = [2, 2003] Q = [5, 401] : M' = 2005 = N + 0*M; E_Q = N' - (M - jN) = -3600
+  P = [2, 3, 5, 59] Q = [89] : M' = 1859 = N + 1*M; E_Q = N' - (M - jN) = -1680
+[8] a transverse integral hit with a prime gap (one closer is 1, so it is not a #307 solution)
+  parent D = 151 ; child (m, n, a, b) = (10923, 7795, 4667, 1564) ; d = 77845597 (prime); closers 1 2
+[3.2] max #solutions of c xy + f x + g y + h = 0 mod L over primitive coefficients, vs B(L)
+  L = 3: max 5, B(L) = 5
+  L = 4: max 8, B(L) = 8
+  L = 5: max 9, B(L) = 9
+  L = 8: max 20, B(L) = 20
+  L = 9: max 21, B(L) = 21
+[3.1] max over S and unit T of #{(a, b, c) units: a + b + c = S, abc = T} mod d
+  d = 5: max 6 (expected 6); proved bound d*prod c_l(e) = 30
+  d = 7: max 9 (expected 9); proved bound d*prod c_l(e) = 42
+  d = 25: max 40 (expected 40); proved bound d*prod c_l(e) = 175
+  d = 27: max 54 (expected 54); proved bound d*prod c_l(e) = 234
+  d = 49: max 70 (expected 70); proved bound d*prod c_l(e) = 343
+  d = 125: max 225 (expected 225); proved bound d*prod c_l(e) = 1000
+[3.3] the 2+1 family mod d = 11^6
+  11-adic valuations of the Taylor coefficients of F at T = 1 (orders 0..4): [7, 6, 6, 0, 0]
+  admissible ordered triples: 20292426; d^(7/6) = 11^7 = 19487171; ratio to d = 126/11
+  of these, with x = y mod 11^3: 19488502; with x != y mod 11^3: 803924
+  family at d = 13^6 (q = 2481861): admissible ordered triples 66090154; 13^7 = 62748517
+[7] E_k = mean of chi(s_k^2 - 4) after k deletions with uniform nonzero steps, from chi(s_0^2 - 4) = 1
+  l = 5: 1 starting points, k = 0..6: exact agreement
+  l = 7: 2 starting points, k = 0..6: exact agreement
+  l = 11: 4 starting points, k = 0..6: exact agreement
+  l = 13: 5 starting points, k = 0..6: exact agreement
+[7] forced cases of returns p | N'
+  odd squarefree 3 <= N < 10^5: 40526 ; failures of (2 | N' iff omega(N) even): 0
+  N = q1 q2 q3, primes 5 <= q < 200: 13244 triples, 3 | N' in 3101 (0.2341), criterion "all q equal mod 3" exact in 13244
+all exact checks OK

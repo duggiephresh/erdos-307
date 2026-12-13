@@ -1,0 +1,3 @@
+supports of 59 primes with reciprocal sum >= 2: 49961
+largest prime used: 787 ; by number of primes missing from the first 59: {0: 1, 1: 701, 2: 11902, 3: 27071, 4: 9915, 5: 371}
+pass mod-8 gate: 12493 ; pass Legendre gate: 0 ; pass square gate: 0

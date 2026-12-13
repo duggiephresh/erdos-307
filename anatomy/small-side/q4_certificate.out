@@ -1,0 +1,22 @@
+mass threshold (3, 5, 11) 196
+mass threshold (3, 7, 11) 389
+mass threshold (5, 7, 11) > 2259
+mass threshold (3, 5) 682
+mass threshold (3, 5, 37) 430
+3 5 7 128 138
+3 5 11 196 208
+3 5 13 227 943
+3 5 17 278 290
+3 5 19 301 312
+3 5 23 339 350
+3 5 29 385 1004
+3 5 31 398 407
+3 5 37 430 439
+3 5 41 448 1336
+3 5 43 456 464
+generic threshold (3, 5, 13): 227
+thresholds at slack 10^-40 and 10^-20: 357*:138 3511:196 3511*:208 3513:227 3711:389 3711*:409 3713:482
+3^9 step: beta = 0.0026195, 3000 beta = 7.8585, lambda = 1464.55, e^(lambda beta) = 46.36
+height comparisons passed
+digits, cap, nodes, CRT, pass, unresolved 410 140 4260 785 251 0
+digits, cap, nodes, CRT, pass, unresolved 361 147 15189602 4497146 1096886 0

@@ -1,0 +1,11 @@
+read("tb_desc.gp");
+p = 29; E = Ep(p);
+print("conductor ", factor(ellglobalred(E)[1]), "  16p^2-1 = ", factor(16*p^2-1));
+print("own isogeny: ", own(p)); print("iso1 (E1 -> E1bar): ", iso1(p)); print("iso2: ", iso2(p));
+print("elltors ", elltors(E)[1..2]);
+M = ellisomat(E); L = M[1];
+print("isogeny class size ", #L, ", degree matrix ", M[2]);
+for (i = 1, #L, my(F = ellinit(ellminimalmodel(ellinit(L[i][1]))), r = ellrank(F)); print("  curve ", i, ": tors ", elltors(F)[2], "  ellrank [lo,hi,s] = ", r[1..3], "  [a1..a6] ", F[1..5], "  #E(Q)[2] ", #elltors(F)[2]));
+print("ellanalyticrank ", ellanalyticrank(E), "  L(E,1) = ", lfun(E, 1));
+print("root number ", ellrootno(E));
+quit;

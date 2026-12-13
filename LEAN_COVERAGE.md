@@ -47,7 +47,7 @@ version 0.1.0).
 
 ## Coverage audit
 
-**17 of 98 claims** in `CLAIMS.md` have a Lean component: 14 anchored in this repository's `lean/`, 5 held in
+**17 of 129 claims** in `CLAIMS.md` have a Lean component: 14 anchored in this repository's `lean/`, 5 held in
 other repositories (C2 and C38 have both). An anchor names a claim; it does not mean the whole claim is formalised:
 the anchor line and the tables above say which part is. Re-run:
 

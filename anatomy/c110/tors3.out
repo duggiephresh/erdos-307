@@ -1,0 +1,4 @@
+candidates tested: 324; candidates with a prime root p: List([])
+T on E: 1  4T = O: [0]
+x(phihat(R)) = 4p^2 <=> [X, -1; 4*p + (X - 1), 1; 4*p + (-X + 1), 1]
+y^2 at x=1+4p: [p, 2; 4*p + 1, 2]   at x=1-4p: [p, 2; 4*p - 1, 2]

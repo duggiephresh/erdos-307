@@ -1,0 +1,6 @@
+E1bar roots [0,R^2,S^2]: 
+   kernel x=0: [[1, 13, 5, 65], [1, 29, -1, -29], 2, 0]
+   kernel x=13225: [[1, 29, -1, -29], [1], 0, 0]
+   kernel x=13689: [[1, 29, -1, -29], [1], 0, 0]
+   E1bar tors [2, 2] ellrank [0, 0, 0]  j-check vs isogeny class curve 4: 1
+full 2-Selmer of E1bar (ell2cover count, includes E[2]): 2

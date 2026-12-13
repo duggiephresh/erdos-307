@@ -1,0 +1,13 @@
+{
+  "title": "Erdős Problem #307 for primes: barriers, variants, tools",
+  "upload_type": "software",
+  "description": "<p><strong>Erdős Problem #307</strong> asks whether there are finite sets of primes P, Q with (Σ<sub>p∈P</sub> 1/p)·(Σ<sub>q∈Q</sub> 1/q) = 1 (Erdős–Graham 1980; Barbeau 1976). The problem is <strong>open</strong>; this repository does not solve it.</p><p>The repository is a claims register (<code>CLAIMS.md</code>: one row per claim with its exact statement, status and evidence), written proofs, referee reports, Lean 4 formalisations and reproducible computations. Highlights:</p><ul><li><strong>A solved variant:</strong> with pairwise-coprime integers in place of primes, a solution exists (973 integers, kernel-checked in Lean).</li><li><strong>Ratio 1/2:</strong> a 12-prime solution of (Σ 1/p)(Σ 1/q) = 1/2, kernel-checked in Lean.</li><li><strong>Near-misses:</strong> infinitely many prime-set pairs with a small non-zero gap MN − AB ≤ (MN)<sup>τ+ε</sup>, τ ≈ 0.3122 under RH and τ ≈ 0.4221 unconditionally, with a proved limit (5/16) for the method.</li><li><strong>The closing condition and barriers to constructions:</strong> equivalent forms of the last step, local-steering bounds, small-side floors, and theorems showing why fixed covers, zero-sum certificates, binary switches and one-prime payments cannot build a solution; congruences alone cannot rule one out.</li><li><strong>Variants and neighbours:</strong> #307 over imaginary quadratic rings, a tiling version, a neighbour of Erdős #313, and density theorems for the arithmetic derivative.</li></ul><p>Every claim carries a status (Lean-checked, refereed, exact computation, or unrefereed proof); referee reports are in <code>reviews/</code>. Built on V. Bonfioli's paper and Lean development (see <code>PRIOR_ART.md</code>). Produced with AI assistance (Claude); D. Phillips directed and checked; not reviewed by a human mathematician.</p>",
+  "creators": [{"name": "Phillips, D."}],
+  "keywords": ["Erdős problems", "Erdős problem 307", "unit fractions", "prime reciprocals", "arithmetic derivative", "Egyptian fractions", "Lean 4", "formal verification", "analytic number theory"],
+  "license": "Apache-2.0",
+  "related_identifiers": [
+    {"identifier": "https://github.com/duggiephresh/erdos-307", "relation": "isSupplementTo", "scheme": "url"},
+    {"identifier": "10.5281/zenodo.20684626", "relation": "references", "scheme": "doi"},
+    {"identifier": "https://www.erdosproblems.com/307", "relation": "references", "scheme": "url"}
+  ]
+}

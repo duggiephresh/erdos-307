@@ -2,6 +2,49 @@
 
 Versions follow `VERSION`. Every change of a claim's status is listed here with its date.
 
+## 0.3.0 (2026-12-13)
+
+- `README.md`: Zenodo DOI badge (concept DOI 10.5281/zenodo.25167536; 0.2.0 is 10.5281/zenodo.25167537). `CITATION.cff`: `doi:` line.
+
+### 2026-12-13, the closing condition (C99–C118), barriers and structure lemmas (C119–C130), and a toolkit
+
+- `CLAIMS.md`: added section M with C99–C106 and C108–C118, from `anatomy/NOTE-4.md`. Every row had two independent
+  referee passes (C104 three: the earlier pass in `reviews/anatomy-three-prime/` and two in this release), and the
+  referees' fixes are applied in the statements; where the two passes differ, the weaker statement is kept and the
+  difference is noted in the row. Statuses: REFEREED for every proved part (C113 and C116 (i)–(iii) computer-assisted; C116 (iv) rests on one of the two passes);
+  EXACT for the computations (among them C117, the 49,961 supports of 59 primes with Σ 1/p ≥ 2, none of which passes
+  the Legendre or the square gate, and the crossing of C115). C116's corollary |P ∪ Q| ≥ 145 is CONDITIONAL on an
+  earlier computation whose programs are not in this repository. **C107 is withdrawn**: both referee passes reject the
+  simultaneous local approximation statement (`anatomy/NOTE-4.md` §3.4) as proved; it is listed under "What is not
+  claimed", and its two witnesses remain exact computations only.
+- `CLAIMS.md`: added section N with C119–C130, from `barriers/NOTE-5.md` (fixed covers, zero-sum certificates and the
+  Davenport constant, parallelograms on xy = 1, payments and terminal batches, quotient completion, the antichain,
+  shared primes of the gap, the forced 1+1 close, three added primes, irreducibility of δ, a common factor by
+  construction, and spurious limits in the profinite integers). Every row is REFEREED after two independent passes,
+  with the referees' fixes applied. C99 now cites C126, which proves the forced closers and the role of gcd(D, MN)
+  again.
+- "What is not claimed": C107 as above; the factor-free form of C104's bound and the even-d constant of C105 (iv)
+  (numerical only); C116's conditional floor without its condition; torsion ℤ/4 beyond the computed range of C110;
+  the "marked gluing" reading of `anatomy/NOTE-4.md` §5.2; the remarks of §§7–8 of that note; the remarks of
+  `barriers/NOTE-5.md` that are not rows.
+- Evidence added: `anatomy/NOTE-4.md`; `anatomy/identities.py` (sympy), `anatomy/exact_checks.py` (standard library),
+  `anatomy/ec.gp`, `anatomy/lattice.gp`, `anatomy/collision59.gp` (PARI/GP), `anatomy/charvec973.py` (reads the C1
+  certificate in unit-fraction-solutions), `anatomy/rigidity58.py`, `anatomy/c110/` (the descents and the rank sweep
+  for C110), and `anatomy/small-side/` (`q4_certificate.py`, `q4_crosscheck.py`, `high144.c`, `verify144.c`,
+  `q4_no3.gp`); each with its output. `barriers/NOTE-5.md` (proofs of C119–C130).
+- Toolkit added: `toolkit/` (`arith307.py`, `closing.py`, `gate.py`, `filters.py`, `minimal59.py`, `q2_floor.gp`,
+  `README.md`; Python 3 standard library, gmpy2 optional; outputs `selftest.out`, `minimal59.out`, `q2_floor.out`).
+- Reviews added: `reviews/anatomy-three-prime/` (the earlier pass on C104, with the referee's scripts and outputs),
+  `reviews/anatomy-M1/` to `reviews/anatomy-M6/` (two independent passes, `referee-a/` and `referee-b/`, on each
+  packet of section M) and `reviews/barriers-1213/` (two independent passes on each packet of section N). The reports
+  are kept as written apart from paths, tool and file names and a few phrases; the scripts of the section M and N
+  referees are not kept.
+- Credit: the square gate and the uniqueness of the split are Bado's union criterion (Bado (1), Thm 8.1–8.5); the
+  equation m·n − a·n′ = d contains Bado's defect identity (Bado (2)) as a special case (`PRIOR_ART.md`).
+- `README.md` (version, bullets for the closing condition, the barriers and the toolkit, layout), `reviews/INDEX.md`,
+  `PRIOR_ART.md`, `reproduce/README.md` (per-claim commands for section M), `VERSION` (0.3.0), `CITATION.cff` (version
+  0.3.0, date), `LEAN_COVERAGE.md` (count 17 of 129; no Lean added): updated. `scripts/coverage.py` unchanged.
+
 ## 0.2.0 (2026-12-12)
 
 Rolls up every change since 0.1.0: the dated entries under this heading (listed before as "Unreleased") and the

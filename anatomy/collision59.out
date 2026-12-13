@@ -1,0 +1,8 @@
+core: 31 + 26 primes, all distinct primes: 1; core gap d > 0: 1
+D(X + {a, x}) = D(X + {b, y}) = D: 1;  D > 0: 1
+(1 + h d)^2 u v = d D + c^2: 1
+digits of x, y, D: 223, 224, 332
+isprime(x) = 1, isprime(y) = 1, a and b prime: 1
+gcd(D, c N a b u v x y) = 1
+forced closers integral for X + {a, x}: [0, 0];  for X + {b, y}: [0, 0]
+removing the largest added element leaves gaps u and v; u != v: 1;  D > 317 max(u, v): 1

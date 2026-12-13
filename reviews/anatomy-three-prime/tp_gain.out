@@ -1,0 +1,31 @@
+l=3 expansion residual: 0
+l=  2 maxN=   1 G_l=2.000 cumulative=2.000e+00  log_d(cum) with d=primorial: 1.000
+l=  3 maxN=   3 G_l=2.250 cumulative=4.500e+00  log_d(cum) with d=primorial: 0.839
+l=  5 maxN=   6 G_l=1.875 cumulative=8.438e+00  log_d(cum) with d=primorial: 0.627
+l=  7 maxN=   9 G_l=1.750 cumulative=1.477e+01  log_d(cum) with d=primorial: 0.504
+l= 11 maxN=  15 G_l=1.650 cumulative=2.436e+01  log_d(cum) with d=primorial: 0.412
+l= 13 maxN=  18 G_l=1.625 cumulative=3.959e+01  log_d(cum) with d=primorial: 0.357
+l= 17 maxN=  21 G_l=1.395 cumulative=5.521e+01  log_d(cum) with d=primorial: 0.305
+l= 19 maxN=  24 G_l=1.407 cumulative=7.770e+01  log_d(cum) with d=primorial: 0.271
+l= 23 maxN=  30 G_l=1.426 cumulative=1.108e+02  log_d(cum) with d=primorial: 0.245
+l= 29 maxN=  36 G_l=1.332 cumulative=1.475e+02  log_d(cum) with d=primorial: 0.221
+l= 31 maxN=  39 G_l=1.343 cumulative=1.982e+02  log_d(cum) with d=primorial: 0.203
+l= 37 maxN=  45 G_l=1.285 cumulative=2.546e+02  log_d(cum) with d=primorial: 0.187
+l= 41 maxN=  51 G_l=1.307 cumulative=3.327e+02  log_d(cum) with d=primorial: 0.174
+l= 43 maxN=  54 G_l=1.316 cumulative=4.379e+02  log_d(cum) with d=primorial: 0.164
+l= 47 maxN=  57 G_l=1.266 cumulative=5.545e+02  log_d(cum) with d=primorial: 0.154
+l= 53 maxN=  63 G_l=1.235 cumulative=6.847e+02  log_d(cum) with d=primorial: 0.145
+l= 59 maxN=  72 G_l=1.263 cumulative=8.646e+02  log_d(cum) with d=primorial: 0.138
+l= 61 maxN=  72 G_l=1.220 cumulative=1.055e+03  log_d(cum) with d=primorial: 0.131
+l= 67 maxN=  81 G_l=1.246 cumulative=1.314e+03  log_d(cum) with d=primorial: 0.125
+l= 71 maxN=  84 G_l=1.217 cumulative=1.600e+03  log_d(cum) with d=primorial: 0.120
+l= 73 maxN=  87 G_l=1.225 cumulative=1.960e+03  log_d(cum) with d=primorial: 0.115
+l= 79 maxN=  93 G_l=1.208 cumulative=2.366e+03  log_d(cum) with d=primorial: 0.111
+l= 83 maxN=  99 G_l=1.222 cumulative=2.892e+03  log_d(cum) with d=primorial: 0.107
+l= 89 maxN= 105 G_l=1.207 cumulative=3.490e+03  log_d(cum) with d=primorial: 0.103
+l= 97 maxN= 114 G_l=1.200 cumulative=4.187e+03  log_d(cum) with d=primorial: 0.100
+l=101 maxN= 117 G_l=1.182 cumulative=4.948e+03  log_d(cum) with d=primorial: 0.096
+l=103 maxN= 120 G_l=1.188 cumulative=5.878e+03  log_d(cum) with d=primorial: 0.093
+l=107 maxN= 123 G_l=1.171 cumulative=6.885e+03  log_d(cum) with d=primorial: 0.090
+l=109 maxN= 126 G_l=1.177 cumulative=8.107e+03  log_d(cum) with d=primorial: 0.088
+l=113 maxN= 132 G_l=1.189 cumulative=9.640e+03  log_d(cum) with d=primorial: 0.086

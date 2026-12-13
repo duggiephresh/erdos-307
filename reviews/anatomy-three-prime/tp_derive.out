@@ -1,0 +1,7 @@
+D' - (D p q - A N p - M B q - M N) = 0
+D' at forced (p,q) = 0
+q*D*N - N(AN+M^2) = 0
+from Ap+M=Nq, Bq+N=Mp: B*M + N**2
+D_child - M'N(1-(s+a+b+c)t) = 0
+N^2+M'B - N^2(1+h t uvw) = 0
+exhaustive mod-d equivalence tests: 948528 mismatches: 0

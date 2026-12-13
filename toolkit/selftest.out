@@ -1,0 +1,8 @@
+arith307 selftest: OK (gmpy2 present)
+ratio-1 comparison: 300 random parents, 0 closing pairs (expected 0; the step is a consistency check only)
+solutions.csv: 100 rows recovered, 1 over the divisor cap
+closing selftest: OK
+solutions.csv: ratio gate holds on all 101 rows
+gate selftest: OK
+filters selftest: OK (1334 random supports of mass > 2 checked)
+minimal59 selftest: OK

@@ -1,0 +1,17 @@
+read("tb_desc.gp");
+print("== own isogeny, correct places vs referee-B place set (primes of 2b only)");
+foreach([5,17,53,197,563,617,683,743,797,827,977,1607,1877], p, my(A=own(p), B=own(p,1)); print(p, "  correct: ", A, "   B-places: ", B));
+print("== which place kills d = p on the own side (p=5): ");
+foreach([2,3,5,19,7], l, print("  l=",l," locsol=", locsol(5, 1-8*25, 16*625, l)));
+print("== E1 isogeny (referee B's route) and third isogeny, family < 2000");
+foreach([5,17,53,197,563,617,683,743,797,827,977,1607,1877], p, print(p, "  iso1: ", iso1(p), "  iso2: ", iso2(p)));
+print("== p = 2 (c = 1/2), integral model a = 1-8*4, b = 16*16");
+print("own: ", own(2), "  iso1: ", iso1(2), "  iso2: ", iso2(2));
+E=Ep(2); print("elltors: ", elltors(E)[1..2], "  ellrank: ", ellrank(E)[1..3]);
+print("== small odd p: own bound vs ellrank, p<=100");
+forprime(p=3,100, my(o=own(p), r=ellrank(Ep(p))); print1(p,":",o[3],"/",r[1..3],if(o[4],"U","")," "));
+print();
+quit;
+print("== small odd p: own bound vs ellrank (consistency of the code), p<=200");
+forprime(p=3,200, my(o=own(p), r=ellrank(Ep(p))); if(o[4] || o[3] < r[1] || (o[3]%2) != (r[1]%2) && 0, print("FLAG ",p)); print1(p,":",o[3],"/",r[1..3]," "));
+print();

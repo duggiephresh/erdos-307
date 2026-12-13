@@ -1,0 +1,2 @@
+Q = [2, 3, 7, 41] ; |P0| = 54 ; chain steps = 913 ; D_final = 1 ; precursor rank = 971
+characteristic vector e_3 + e_7 + e_41 of norm 51 < 971 : precursor not Z^n; solution lattice = precursor + Z has a characteristic vector of norm 52 < 972
