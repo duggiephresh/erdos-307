@@ -11,7 +11,7 @@ written in the claim.
 
 ## This repository (`lean/`)
 
-Build: `cd lean && lake exe cache get && lake build`, then `lake env lean Axioms.lean`.
+Build: `cd lean && lake exe cache get && lake build`, then `lake env lean Axioms.lean`. The `Nearmiss` and `CloseCert` libraries (added 2026-12-12) need the PrimeCert package (b-mehta/PrimeCert@d84a15c, pinned in `lakefile.toml` and `lake-manifest.json`).
 
 | Claim | Declaration | File |
 |---|---|---|
@@ -26,6 +26,9 @@ Build: `cd lean && lake exe cache get && lake build`, then `lake env lean Axioms
 | C78 (a) | `Erdos307.PrimeReciprocalGraph.turan_chromatic_mass`, `turan_chromatic_mass'`, `chromatic_mass_le`, `prime_reciprocal_sum_ge_two` | `lean/Erdos307/PrimeReciprocalGraph.lean` (added 2026-11-29; axioms printed then: `propext`, `Classical.choice`, `Quot.sound`; `scripts/axioms_output.txt` predates it). |
 | C81 (divisibility and non-vanishing only) | `Erdos307.two_solutions`, `sq_dvd_det`, `sq_inter_dvd` (also `det_ne_zero`, `sq_lt_max`) | `lean/Erdos307/TwoSolutions.lean` (added 2026-11-30; axioms printed then for the first three: `propext`, `Classical.choice`, `Quot.sound`; `scripts/axioms_output.txt` predates it). Not in Lean: the size bounds with X in Lemmas S and S2, Theorems A, R, R2, R3 and R4, Proposition K (the asymptotic Kabatiansky–Levenshtein bound), Lemma C of the support-count note, and the numerical constants. `two_solutions` has its own size bound, (gcd(a, a′)·gcd(b, b′))² < max(a′b, ab′). The counts do not use it. |
 | C82 (the seven laws; not the pruning) | `Erdos307.TwoInP.t6_prime_all`, `t6_coprime_all`, `t6_coprime_pure_2adic`, `two_mem_reciprocity` | `lean/Erdos307/TwoInP.lean` (added 2026-11-30; uses `K1.recip_sum_rule'`; axioms printed then: `propext`, `Classical.choice`, `Quot.sound`; `scripts/axioms_output.txt` predates it). |
+| C96 (elementary core only) | `Nearmiss.lemmaC_det_identity`, `partnerMap_dd2`, `lemmaC_i`, `lemmaC_ii`; `tauStar_quadratic`, `tauStar_smaller_root`, `tau_limit_point`, `five_sixteenths_sub_tauStar`; `ri_stepA`, `ri_stepB`, `ri_tau`; `cycle_exists_below`, `GapLadderInputs.tower`, `gap_above_tauStar` | `lean/Nearmiss/` (`L1_LemmaC.lean`, `L2_TauStar.lean`, `L3_Cycle.lean`, `L5_Wrapper.lean`, definitions in `StepModel.lean`; added 2026-12-12; axioms printed then for every name listed: `propext`, `Classical.choice`, `Quot.sound`, by `lake env lean Axioms.lean` and `scripts/axioms.sh`; `scripts/axioms_output.txt` predates it). Lemma C's curvature bounds and partner bound are hypotheses; the analytic inputs (RH, Lemma A, Proposition C2, Caro–Wei, the ratio argument of NOTE-2 §7) are the fields of the structure `GapLadderInputs`, so `gap_above_tauStar` is conditional on them. The statements are over ℝ with rational literals. |
+| C97 (the pairing) | `Nearmiss.lock_sum_corrected`, `lock_pair_eq_corrected`, `capT_admissible` | `lean/Nearmiss/L4_Lock.lean` (added 2026-12-12; axioms printed then for every name listed: `propext`, `Classical.choice`, `Quot.sound`, by `lake env lean Axioms.lean` and `scripts/axioms.sh`; `scripts/axioms_output.txt` predates it). Proved once for any cap with c(x) ≤ (13x + 1)/8, equality only at x = 1/3; `capT` is the note's c. The file also keeps the original cap of the reviewed draft (`capL`, `*_original`). Not in Lean: the equality case of the full sum, the class statement of `gap-ladder/NOTE-3.md` §7.1 and the bookkeeping of §7.3. |
+| C98 | `CloseCert.half_solution` (with `CloseCert.isSolution_of_check`) | `lean/CloseCert/Half.lean`, `Basic.lean`, `Tactic.lean` (added 2026-12-12; uses PrimeCert d84a15c; the identity is checked by `decide +kernel`, no native code; axioms printed then for every name listed: `propext`, `Classical.choice`, `Quot.sound`, by `lake env lean Axioms.lean` and `scripts/axioms.sh`; `scripts/axioms_output.txt` predates it). |
 
 The commit is the one that contains this file (the K1 and antichain sources were added in the first commit of
 version 0.1.0).
@@ -44,7 +47,7 @@ version 0.1.0).
 
 ## Coverage audit
 
-**14 of 93 claims** in `CLAIMS.md` have a Lean component: 11 anchored in this repository's `lean/`, 5 held in
+**17 of 98 claims** in `CLAIMS.md` have a Lean component: 14 anchored in this repository's `lean/`, 5 held in
 other repositories (C2 and C38 have both). An anchor names a claim; it does not mean the whole claim is formalised:
 the anchor line and the tables above say which part is. Re-run:
 
@@ -67,6 +70,7 @@ files stay byte-identical to their sources.
 | C62 | Theorem 2, with squarefreeness as a hypothesis | squarefreeness of 2-cycle members (Ufnarovski–Åhlander), the local congruences and the counting of `two-cycles/WINDOW.md` §§4–7 |
 | C81 | the divisibility and non-vanishing statements | the counting theorems: the linear-programming bound of Proposition K and the size estimates |
 | C82 | the seven laws | the pruning measurements (COMPUTED) |
+| C96, C97 (near-misses) | C96: Lemma C's algebra, τ*, the rational cycle and a wrapper with the analytic inputs as hypotheses; C97: the pairing inequality | RH and the analytic lemmas (Lemma A, the Fourier part of Proposition C2, Corollary C1's counting, Caro–Wei); for C97 the class statement and the logarithmic bookkeeping |
 | C91–C93 (near-misses) | none | RH, the Saffari–Vaughan mean square, the large sieve and Kusmin–Landau; Mathlib has no prime number theorem in short intervals |
 | C83, C86–C88 (square moduli, small multipliers) | none | Merikoski's Type I/II estimates, stationary phase modulo p², the sieve decomposition; the sieve counts are numerical integrals |
 | analytic density and counting theorems (for example C30–C36, C52–C54, C61, C80) | none | sieve theorems (Selberg, Halberstam–Richert), Siegel–Walfisz, Weil–Bombieri; none is in Mathlib |

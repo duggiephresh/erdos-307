@@ -1,12 +1,17 @@
 name = "erdos307"
 version = "0.1.0"
-defaultTargets = ["Erdos307", "K1"]
+defaultTargets = ["Erdos307", "K1", "Nearmiss", "CloseCert"]
 
 [leanOptions]
 pp.unicode.fun = true
 relaxedAutoImplicit = false
 weak.linter.mathlibStandardSet = false
 maxSynthPendingDepth = 3
+
+[[require]]
+name = "PrimeCert"
+git = "https://github.com/b-mehta/PrimeCert"
+rev = "d84a15cacfdc45ae1e96e56dd58158f871787870"
 
 [[require]]
 name = "mathlib"
@@ -18,3 +23,9 @@ name = "Erdos307"
 
 [[lean_lib]]
 name = "K1"
+
+[[lean_lib]]
+name = "Nearmiss"
+
+[[lean_lib]]
+name = "CloseCert"

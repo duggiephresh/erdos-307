@@ -1,5 +1,7 @@
 import Erdos307
 import K1
+import Nearmiss
+import CloseCert
 #print axioms Erdos307.forcing
 #print axioms Erdos307.disjoint_of_solution
 #print axioms Erdos307.no_unbounded_family_coprime307
@@ -32,3 +34,22 @@ import K1
 #print axioms Erdos307.TwoInP.t6_coprime_pure_2adic
 #print axioms Erdos307.TwoInP.t6_coprime_all
 #print axioms Erdos307.TwoInP.t6_prime_all
+#print axioms Nearmiss.lemmaC_det_identity
+#print axioms Nearmiss.partnerMap_dd2
+#print axioms Nearmiss.lemmaC_i
+#print axioms Nearmiss.lemmaC_ii
+#print axioms Nearmiss.tauStar_quadratic
+#print axioms Nearmiss.tauStar_smaller_root
+#print axioms Nearmiss.tau_limit_point
+#print axioms Nearmiss.five_sixteenths_sub_tauStar
+#print axioms Nearmiss.ri_stepA
+#print axioms Nearmiss.ri_stepB
+#print axioms Nearmiss.ri_tau
+#print axioms Nearmiss.cycle_exists_below
+#print axioms Nearmiss.GapLadderInputs.tower
+#print axioms Nearmiss.gap_above_tauStar
+#print axioms Nearmiss.lock_sum_corrected
+#print axioms Nearmiss.lock_pair_eq_corrected
+#print axioms Nearmiss.capT_admissible
+#print axioms CloseCert.isSolution_of_check
+#print axioms CloseCert.half_solution

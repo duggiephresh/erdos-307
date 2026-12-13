@@ -31,7 +31,7 @@ run() {  # run <label> <project dir> <imports> <theorem>...
   if echo "$out" | grep -q -E "sorryAx|ofReduceBool|error"; then status=1; fi
 }
 
-run this-repo "$HERE/lean" $'import Erdos307\nimport K1' \
+run this-repo "$HERE/lean" $'import Erdos307\nimport K1\nimport Nearmiss\nimport CloseCert' \
   Erdos307.forcing Erdos307.disjoint_of_solution \
   Erdos307.no_unbounded_family_coprime307 Erdos307.MinSize.allOdd_card_ge_1414 \
   Erdos307.TwoCycleWindow.theorem2 Erdos307.TwoCycleWindow.theorem2_sig \
@@ -43,7 +43,13 @@ run this-repo "$HERE/lean" $'import Erdos307\nimport K1' \
   Erdos307.PrimeReciprocalGraph.turan_chromatic_mass Erdos307.PrimeReciprocalGraph.prime_reciprocal_sum_ge_two \
   Erdos307.two_solutions Erdos307.sq_dvd_det Erdos307.sq_inter_dvd \
   Erdos307.TwoInP.two_mem_reciprocity Erdos307.TwoInP.t6_coprime_pure_2adic \
-  Erdos307.TwoInP.t6_coprime_all Erdos307.TwoInP.t6_prime_all
+  Erdos307.TwoInP.t6_coprime_all Erdos307.TwoInP.t6_prime_all \
+  Nearmiss.lemmaC_det_identity Nearmiss.partnerMap_dd2 Nearmiss.lemmaC_i Nearmiss.lemmaC_ii \
+  Nearmiss.tauStar_quadratic Nearmiss.tauStar_smaller_root Nearmiss.tau_limit_point Nearmiss.five_sixteenths_sub_tauStar \
+  Nearmiss.ri_stepA Nearmiss.ri_stepB Nearmiss.ri_tau Nearmiss.cycle_exists_below \
+  Nearmiss.GapLadderInputs.tower Nearmiss.gap_above_tauStar Nearmiss.lock_sum_corrected Nearmiss.lock_pair_eq_corrected \
+  Nearmiss.capT_admissible \
+  CloseCert.isSolution_of_check CloseCert.half_solution
 
 run unit-fraction-solutions "$SIBLINGS/unit-fraction-solutions/lean" 'import Erdos307' \
   Erdos307.coprime_one_notMem_solved \

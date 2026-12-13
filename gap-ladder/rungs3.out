@@ -1,0 +1,184 @@
+================================================================================================================
+PART 1. Theorem 6 (assumes RH): the limit point of the clustered period-2 cycle, exact in Q(sqrt 801)
+================================================================================================================
+
+  x* = (31 - sqrt801)/8 = 0.3372570754787735707547524
+    4x*^2 - 31x* + 10                                        = 0 exactly
+    x* - 1/3                                                 +3.923742e-03   (> 0: ok)
+    11/25 - x*  (x* < 1/2 as well)                           +1.027429e-01   (> 0: ok)
+  e  = 3x* - 1            = 0.011771226436321
+  r_A = 4x* - 1           = 0.349028301915094   (cluster exponent r_c = r_A - e = x*)
+  r_B = 2x*/(2 - x*)      = 0.405663522009434
+  y* = (1 - r_B)/2        = 0.297168238995283   = (2 - 3x*)/(2(2 - x*)): ok
+  s_A = 1/(2 - y*)        = 0.587257075478774
+
+  Exact identities at the limit point:
+    closure  r_A - 2y*/(2 - y*)                              = 0 exactly
+    tau(x*, y*) - (2 - x*)/(2(3 - x*))                       = 0 exactly
+    tau(x*, y*) - (87 - sqrt801)/188                         = 0 exactly
+    s_A - x* - 1/4                                           = 0 exactly
+    94 tau*^2 - 87 tau* + 18                                 = 0 exactly
+
+  tau* = (87 - sqrt801)/188 = 0.3122237053395222796065852
+  5/16 - tau*             = 2.762947e-4
+
+  The five active constraints (each = 0 exactly at the limit point):
+    step A, diagonal = K^2:      (r_c + x) - 2 r_c           = 0 exactly
+    step A, Lemma C  = K^2:      x - (1 + e)/3               = 0 exactly
+    step A output = 2x/(2 - x):  (2r_c + 2x - 2r_c)/(2 - x) - r_B = 0 exactly
+    step B, Lemma A:             r_B - (1 - 2y)              = 0 exactly
+    step B output = 2y/(2 - y):  closure r_A                 = 0 exactly
+
+  beta_A interval (closed forms; s_B = beta_A/(2 - x*)):
+    lower end: T3 at B = 2 r_B  <=>  beta_A = (2 - x)(3y - r_B) = 0 exactly
+    upper end: T4 at A = 2 r_c (l = 1 - e)  <=>  beta_A = 1/2 + x = 0 exactly
+    upper end with l = 1: beta_A = 3/2 - 2x                  = 0 exactly
+    (6 - 13x*)/2 = 0.8078290094 <= beta_A <= 1/2 + x* = 0.8372570755   (<= 3/2 - 2x* = 0.8254858490 if L_max = V)
+    interval nonempty: (3/2 - 2x*) - (6 - 13x*)/2            +1.765684e-02   (> 0: ok)
+
+  Slack of every other constraint at the limit point, beta_A = 41/50, beta_B = 1:
+    A: 2 r_c - [diagonal]                                    +0.000000e+00   (>= 0: ok)
+    A: 2 r_c - [K^2]                                         +0.000000e+00   (>= 0: ok)
+    A: 2 r_c - [Lemma C]                                     +0.000000e+00   (>= 0: ok)
+    A: 2 r_c - [T3]                                          +9.274292e-02   (>= 0: ok)
+    A: 2 r_c - [T4]                                          +8.628538e-03   (>= 0: ok)
+    A: T4 with l = 1 instead (L_max = V)                     +2.742925e-03   (> 0: ok)
+    A: Lemma A  r_A - (1 - 2x)   (= 2e)                      +2.354245e-02   (> 0: ok)
+    A: separation  s_A - x       (= 1/4)                     +2.500000e-01   (> 0: ok)
+    A: Prop. C2 / Lemma C  2 - beta_A - 3x                   +1.682288e-01   (> 0: ok)
+    A: far classes  l - beta_A = 1 - e - beta_A              +1.682288e-01   (> 0: ok)
+    A: cluster holds r_c + s_A <= l:  1 - e - r_c - s_A      +6.371462e-02   (> 0: ok)
+    A: packing  (2 - x - beta_A)/(2 - x) - r_B               +1.011755e-01   (> 0: ok)
+    B: 2 r_B - [diagonal]                                    +1.084953e-01   (>= 0: ok)
+    B: 2 r_B - [K^2]                                         +0.000000e+00   (>= 0: ok)
+    B: 2 r_B - [T3]                                          +7.319827e-03   (>= 0: ok)
+    B: separation  s_B - y                                   +1.959928e-01   (> 0: ok)
+    B: beta_B + 2y < 2:  1 - 2y                              +4.056635e-01   (> 0: ok)
+    B: packing  (1 - y)/(2 - y) - r_A                        +6.371462e-02   (> 0: ok)
+    B: Lemma A  r_B - (1 - 2y)   (= 0: the perturbation)     +0.000000e+00   (>= 0: ok)
+
+================================================================================================================
+PART 2. Theorem 6 (assumes RH): a rational cycle just above tau*, exact rationals
+================================================================================================================
+
+  step A (clustered): h = x = 843/2500, e = 29/2500, beta_A = 41/50;   step B (ordinary): h = y = 148613/500000, beta_B = 1
+  state at A: (r_A, s_A) = (349097/1000000, 23491/40000);   state at B: (r_B, s_B) = (40557/100000, 493143/1000000)
+
+  Step A:
+    term diagonal  r_c + h                                0.674697000
+    term K^2       2 r_c                                  0.674994000   <- C
+    term Lemma C   2 r_c + h - (1 + e)/3                  0.674994000   <- C
+    term T3        r_c + (1 - s) + beta + 3h - 2          0.581822000
+    term T4        r_c + (1 - s) + 3h + beta/2 + l/2 - 2  0.666022000
+    C_A = 0.674994000;  Caro-Wei output (2 r_c + 2x - C_A)/(2 - x) = 0.405580948;  s' = beta_A/(2 - x) = 0.493144094
+    A: Lemma A (global, before clustering)  r_A - (1 - 2x)   +2.349700e-02   (> 0: ok)
+    A: Lemma A range  1/2 - x                                +1.628000e-01   (> 0: ok)
+    A: separation  s_A - x                                   +2.500750e-01   (> 0: ok)
+    A: diagonal below K^2:  r_c - x                          +2.970000e-04   (> 0: ok)
+    A: Lemma 4.1 range  2 - 2x - beta_A                      +5.056000e-01   (> 0: ok)
+    A: Prop. C2 / Lemma C  2 - 3x - beta_A                   +1.684000e-01   (> 0: ok)
+    A: cluster exponent  e > 0                               +1.160000e-02   (> 0: ok)
+    A: L_max >= Delta:  (1 - e) - beta_A                     +1.684000e-01   (>= 0: ok)
+    A: Delta_par <= V:  1 - s_A                              +4.127250e-01   (>= 0: ok)
+    A: cluster holds K_c points:  (1 - e) - r_c - s_A        +6.362800e-02   (>= 0: ok)
+    A: closure  output - r_B                                 +1.094780e-05   (> 0: ok)
+    A: closure  beta_A/(2 - x) - s_B                         +1.094299e-06   (> 0: ok)
+    A: packing  (2 - x - beta_A)/(2 - x) - r_B   (consequence) +1.012859e-01   (> 0: ok)
+    A: closure with T4 at l = 1 (L_max = V; not needed)      +1.094780e-05   (> 0: ok)
+
+  Step B:
+    term diagonal  r + h                                  0.702796000
+    term K^2       2 r                                    0.811140000   <- C
+    term T3        r + (1 - s) + beta + 3h - 2            0.804105000
+    C_B = 0.811140000;  Caro-Wei output (2 r_B + 2y - C_B)/(2 - y) = 0.349107985;  s' = beta_B/(2 - y) = 0.587276996
+    B: Lemma A  r_B - (1 - 2y)                               +2.200000e-05   (> 0: ok)
+    B: Lemma A range  1/2 - y                                +2.027740e-01   (> 0: ok)
+    B: separation  s_B - y                                   +1.959170e-01   (> 0: ok)
+    B: Lemma 4.1 range  2 - 2y - beta_B                      +4.055480e-01   (> 0: ok)
+    B: Lemma 4.1 without the G/U term  beta_B - 1            +0.000000e+00   (>= 0: ok)
+    B: closure  output - r_A                                 +1.098497e-05   (> 0: ok)
+    B: closure  beta_B/(2 - y) - s_A                         +1.996243e-06   (> 0: ok)
+    B: packing  (2 - y - beta_B)/(2 - y) - r_A   (consequence) +6.362600e-02   (> 0: ok)
+
+  tau = (x + (2 - x) y)/(3 - x) = 1039284241/3328500000 = 0.312238017425
+  tau - tau*  = +1.4312e-05
+  5/16 - tau  = +2.6198e-04
+    5/16 - tau                                               +2.619826e-04   (> 0: ok)
+
+  Explicit size conditions at step A (Lemma C, Prop. C2):
+    5 Delta G^3/U^2 <= 1/2  <=>  U^(0.1684) >= 10  <=>  U >= 10^5.938
+    G <= U/30               <=>  U^(0.6628) >= 30
+  Lemma C(ii) is vacuous at step A: a curved triple needs d1 d2 (d1 + d2) |Phi''|/2 >= 1 - eta0 G >= 1/2,
+  while d1 d2 (d1 + d2) < G^3/32 and |Phi''| <= 9 L_max/U^2 give at most (9/64) U^(3x + l - 2), exponent:
+      -(3x + (1 - e) - 2)  (exponent <= 0, so the bound is 9/64 < 1/2) +0.000000e+00   (>= 0: ok)
+
+  Seed (NOTE-3 §6.5): one clean state, window G0 = u0^(3/5) (von Koch), children at scale V1 = u0^(7/5):
+    h0 - 1/2  (von Koch needs h0 > 1/2)                      +1.000000e-01   (> 0: ok)
+    cells: (7/5) s_A - 4/5                                   +2.218500e-02   (> 0: ok)
+    count: (1 - s_A) - r_A                                   +6.362800e-02   (> 0: ok)
+
+================================================================================================================
+PART 3. Theorem 7: the pairing inequality, exact rationals
+================================================================================================================
+
+  The cap c(h) = min(2h, (1 + h)/2) of (L2), on x = k/2400, 0 < k < 2400:
+    c(h) = max(h, min(2h, (1 + h)/2)) at every scan point: ok
+    c(x) <= (13x + 1)/8 at every scan point: ok;  equality at [Fraction(1, 3)]
+    c >= Cor. 5.3 cap max(h, min(2h, 1 - h)) at every scan point: ok
+
+  NOTE-2 (6.3) (min(2r, .) of (5.1), floor E_spac) at r + s = 1, s = h + 1/1000, beta = 1/100:
+  certified 2r + 2h - C against c(h); r' = (2r + 2h - C)/(2 - h); output packing r' + beta/(2 - h) <= 1
+    h = 1/3   certified 2/3         c(h) = 2/3       Cor. 5.3 cap 2/3    attained
+    h = 2/5   certified 7/10        c(h) = 7/10      Cor. 5.3 cap 3/5    attained
+    h = 9/20  certified 29/40       c(h) = 29/40     Cor. 5.3 cap 11/20  attained
+    h = 1/2   certified 3/4         c(h) = 3/4       Cor. 5.3 cap 1/2    attained
+    h = 3/5   certified 4/5         c(h) = 4/5       Cor. 5.3 cap 3/5    attained
+    h = 3/4   certified 7/8         c(h) = 7/8       Cor. 5.3 cap 3/4    attained
+    h = 9/10  certified 19/20       c(h) = 19/20     Cor. 5.3 cap 9/10   attained
+  example (r, s, h, beta) = (2/5, 3/5, 2/5, 3/10): r' = 7/16, Cor. 5.3 cap 3/8, c(h)/(2 - h) = 7/16
+      r' - Cor. 5.3 cap  (> 0: (L2) with the Cor. 5.3 cap fails here) +6.250000e-02   (> 0: ok)
+      c(h)/(2 - h) - r'                                      +0.000000e+00   (>= 0: ok)
+
+  (6.3) on a rational grid: r, s in (0, 1) step 1/24 with s > h, r + s <= 1, r > 1 - 2h if h <= 1/2;
+  beta in {1/20, 1/5, 2/5, 3/5, 4/5, 1, 6/5} with beta < 2 - 2h; h in {k/24 : 1 <= k <= 23}:
+    2894 points; least c(h) - (2r + 2h - C) = 0 at (h, r, s, beta) = (Fraction(1, 12), Fraction(7, 8), Fraction(1, 8), Fraction(1, 20))
+      least c(h) - (2r + 2h - C) on the grid                 +0.000000e+00   (>= 0: ok)
+
+  Linear pieces of the bracket (y < 1/2 case), (1 + 13x - 8c(x))/16, against their closed forms:
+    x <= 1/3:  (1 - 3x)/16     at x = 1/5: 1/40 ok
+    x >= 1/3:  (9x - 3)/16     at x = 2/5: 3/80 ok
+    x >= 1/3:  (9x - 3)/16     at x = 3/4: 15/64 ok
+    y >= 1/2 case: 1/16 + 13x/16 > 0 (at x = 1/5: 9/40)
+
+  scan x = k/2400, 0 < k < 2400: minimum bracket 0 at x = 1/3
+  zeros of the bracket on the scan: [Fraction(1, 3)]
+  at x = 1/3: cap = 2/3, r' <= 2/5, y >= 3/10  (the 5/16 cycle (1/3, 3/10))
+    tau(1/3, 3/10) = 5/16:  5/16 - tau                       +0.000000e+00   (>= 0: ok)
+
+  The steps of the cycle of Part 2 against the cap of Theorem 7, r' <= min(2h, (1 + h)/2)/(2 - h):
+    step A: output used r_B = 0.405570;  cap 3343/8314 = 0.402093;  r_B - cap = 1445449/415700000 = +3.477145e-03  (> 0: step A is outside the class of Theorem 7)
+    step B: output used r_A = 0.349097;  cap 0.349108;  r_A - cap = -1.098497e-05  (<= 0: step B is inside the class)
+
+================================================================================================================
+PART 4. Remarks (not claims)
+================================================================================================================
+
+  Remark 8.1: A* = 13789/709, m_A* <= 4335/1418, a = 2(m - 1)/A = 2917/13789, b = 2/A = 1418/13789
+    (8.2) of NOTE-2: 98115/13789 h^2 + (-232490/13789) h + 80625/13789 = 0; times 13789/5: 19623 h^2 + (-46498) h + 16125
+    = 19623 h^2 - 46498 h + 16125: ok
+    discriminant 896380504 = 4 * 224095126
+    smaller root (23249 - sqrt224095126)/19623 = 0.4219126970194997960992593
+    in (5/12, 11/25): True;  sigma* = (3/2)(1 - h) = 0.867131 in [4/5, 7/8): True
+    below C95's (3225 - sqrt4313265)/2720 = 0.422117592678 by 2.0490e-04
+
+  Remark 8.2 (floor-free model): tau values of two schedules
+    period 4, windows (1/3, 3/10, 6/17, 2/7): sum W h / sum W = 19/61 = 0.311475410
+      phase starting at 3/10: 33/103 = 0.320388350
+      phase starting at 6/17: 54/173 = 0.312138728
+      phase starting at 2/7: 24/73 = 0.328767123
+    period 2, tau = (h1 + (2 - h1) h2)/(3 - h1): (h1, h2) = (2(sqrt2 - 1)^2, 1 - 1/sqrt2): 0.311807516315; (10 - 2 sqrt2)/23 = 0.311807516315
+      other phase (h1, h2) = (1 - 1/sqrt2, 2(sqrt2 - 1)^2): 0.324582562663
+
+================================================================================================================
+ALL CHECKS PASSED
+================================================================================================================

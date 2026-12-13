@@ -2,25 +2,47 @@
 
 Versions follow `VERSION`. Every change of a claim's status is listed here with its date.
 
-## Unreleased (2026-12-11, Bado credit)
+## 0.2.0 (2026-12-12)
+
+Rolls up every change since 0.1.0: the dated entries under this heading (listed before as "Unreleased") and the
+following.
+
+### 2026-12-12, near-misses C96–C97 and the ratio-1/2 solution C98
+
+- `CLAIMS.md` section L: added C96 (REFEREED, two independent passes on each of Lemma C with Corollary C1, Proposition C2 and the clustered cycle, and a whole-note pass; repairs applied; conditional on RH; elementary core LEAN): G(τ*), τ* = (87 − √801)/188 = 0.3122237…, the smaller root of 94τ² − 87τ + 18 = 0, from a period-2 cycle that alternates a clustered step (parents certified by Lemma A, then restricted by pigeonhole to an interval of length V^{1−e}; threshold Δ = V^β with β < 1; collision count by Proposition C2, which rests on the three-collision curvature Lemma C) with an ordinary step of C94. Added C97 (REFEREED, two independent passes and the whole-note pass; repairs applied; assumes nothing; the pairing LEAN): the lock, Σ_{j<n} W_j(h_j − 5/16) ≥ 0 under (L1) and (L2) with the cap c(h) = min(2h, (1 + h)/2), so no tree of the method of C94–C95 gets below 5/16. C94 marked superseded as to the exponent by C96. The section L preamble now names C96 and C97. Repairs applied in the note: the cap of the lock (the draft's min(2h, 1 − h) failed for h > 1/2, and for 1/3 < h < 1/2 under NOTE-2's (5.1) with its min(K², ·)); the draft's claim that Lemma C gives no gain withdrawn (C96 is the cycle that breaks it); in Lemma C the integrality of the differences, partner uniqueness, the explicit size condition (3.1) and tighter constants; Proposition C2 stated with L_max and the L_max^{1/2} form of its last term, the far tolerance 3LG/U², an unused hypothesis dropped; the seed form min(τ₀, 5/16) and the error bookkeeping of the lock; the interval for β_A; grid values of the dynamic programmes labelled as such. Not claimed: the unconditional value 0.4219127 with the moment exponent optimised (`gap-ladder/NOTE-3.md` §8.1; one independent check), the floor-free model (§8.2), any optimality statement.
+- `CLAIMS.md` section A: added C98 (LEAN): a prime solution at ratio 1/2, P = {2, 5, 13, 37691, 627920955477149}, Q = {3, 7, 11, 23, 43, 103, 101585879582567}. Not claimed: the closing identities, the anatomy, the results on denominators and the heuristics of `ratio-1-2/HALF-NOTE.md` §§2–5 (proved or computed there, not refereed).
+- Evidence added: `gap-ladder/NOTE-3.md`, `gap-ladder/rungs3.py` (output `rungs3.out`; Python 3, standard library); `ratio-1-2/HALF-NOTE.md`, `ratio-1-2/half_check.py` (output `half_check.out`; standard library, sympy optional; reads `ratio-1-2/solutions.csv`, 101 prime solutions at 68 ratios; the one 32-digit prime in the table is proved prime by PARI/GP's isprime when `gp` is present).
+- Reviews: `reviews/gap-ladder-0312/` (lock Referees A and B, C2 Referees A and B, Lemma C Referees A and B, and a whole-note referee); the referees' scripts are not kept.
+- Lean: `lean/Nearmiss/` (C96's elementary core, C97's pairing) and `lean/CloseCert/` (`Basic.lean`, `Tactic.lean`, `Half.lean`; `CloseCert.half_solution`, C98), registered as the libraries `Nearmiss` and `CloseCert` in `lean/lakefile.toml`, with PrimeCert (b-mehta/PrimeCert@d84a15c) as a dependency (`lake-manifest.json` updated); `lean/Axioms.lean` and `scripts/axioms.sh` print the added theorems; axioms propext, Classical.choice, Quot.sound.
+- `README.md` (version, the near-miss bullet, a ratio-1/2 bullet, View in Lean, the layout; `*.csv` under CC BY 4.0), `LEAN_COVERAGE.md` (count 17 of 98; rows for C96–C98), `reviews/INDEX.md`, `PRIOR_ART.md` (the inputs of C96–C97, Bonfioli's version 1.78.1, C98), `VERSION` (0.2.0), `CITATION.cff` (version 0.2.0, date 2026-12-12): updated.
+- `scripts/coverage.py`: reads only the "Other repositories" table of `LEAN_COVERAGE.md` (it read every later table too and printed 22); it now agrees with the stated count, 17 of 98.
+
+### 2026-12-11, Bado credit
 
 - `PRIOR_ART.md`, `CLAIMS.md` (C40, C56, C57, C82): Bado's first two preprints are now read at first hand. Proposition numbers corrected to the version read (per-prime congruence Prop 7.4, parity Prop 9.2; Bonfioli cites them as 8.1 and 8.2); the parity rule is credited to Bado as well as Bonfioli; the Legendre condition and the mod-8 / mod-16 laws confirmed absent from Bado's paper; the d = 42 sector result stated from the source. No claim's status changes.
 
-## Unreleased (2026-12-06)
+### 2026-12-06, near-misses C94–C95
+
+- `CLAIMS.md` section L: added C94 (REFEREED, two independent passes; repairs applied; conditional on RH): G(5/16), from the tree of C92–C93 with a collision threshold Δ = V^β allowed above the parent scale (Lemma 4.1: no separate G/U term when β ≥ 1) and window exponents alternating between (1/3, 1) and (3/10, 11/10), perturbed by η because Lemma A at step 2 and packing hold with equality at the exact cycle; β₁ = 1 is kept. Added C95 (REFEREED, two independent passes; repairs applied; unconditional): G((3225 − √4313265)/2720) = G(0.4221175…), with Lemma A from Gafni–Tao (arXiv:2505.24017) Thm 1.2 and the zero-density bounds of Ingham, Guth–Maynard (needed on [7/10, 4/5)) and Ivić, via a tiling by intervals of length x^{h−η}, and the collision count from Trudgian–Yang's m_14 ≤ 259/114 (Thm 2.2); fallbacks (95 − √3745)/80 = 0.4225449… (Heath-Brown's twelfth moment) and (405 − √68145)/340 = 0.4233941… (Bourgain's exponent pair). C93 marked superseded as to the exponent by C94. The section L preamble now says that C95 is unconditional. Repairs applied in the note: Lemma A's constants (both claims); prime powers O(log²Y); the bound for the smooth sum near |t| ≍ D; no same-parent collision and the injective partner map; β₁ = 1 with recomputed margins (C94); β strictly below tight packing (C95); the seeds by a Brun–Titchmarsh cell count; the borderline equalities flagged; Guth–Maynard listed as an input; citations of Trudgian–Yang Thm 2.2 at A = 14 and A = 178/13; μ(h) ≤ (3/2)(1 − h) as an inequality. Not claimed: any optimisation over A in Trudgian–Yang Thm 2.2; the period-2 scan below 5/16 (a remark).
+- Evidence added: `gap-ladder/NOTE-2.md`, `gap-ladder/rungs2.py` (output `rungs2.out`; Python 3, standard library).
+- Reviews: `reviews/gap-ladder-516/` (Referee A, Referee B), `reviews/gap-ladder-0421/` (Referee A, Referee B); the referees' scripts are not kept.
+- `reviews/INDEX.md`, `PRIOR_ART.md` (Bado's approximation theorem and deviation parameter, next to Bonfioli; the inputs of C94–C95 credited), `README.md` (the near-miss bullet and the layout line), `LEAN_COVERAGE.md` (count 14 of 95): updated.
+
+### 2026-12-06
 
 - `CLAIMS.md`: added section L (near-misses, the gap ladder), after section K. All three rows assume the Riemann Hypothesis and concern small non-zero gaps D = MN − AB only, not solutions. Added C91 (REFEREED, two independent passes; repairs applied; conditional on RH): for every ε > 0, infinitely many disjoint (P, Q) with 0 < D ≤ S^{2−φ+ε}, and with −S^{2−φ+ε} ≤ D < 0 (2 − φ = 0.381966…), from a single chain whose nodes are certified against the RH mean square for primes in short intervals (Saffari–Vaughan, Ann. Inst. Fourier 27 (1977); statement as quoted by Goldston–Yıldırım, the 1977 paper not consulted). Only Referee A's report is kept; the second pass has no report file. Added C92 (REFEREED, two independent passes; repairs applied; conditional on RH): G((5 − √13)/4) = G(0.348612…), from a pruned tree with a deterministic collision count (Lemma B) and a Caro–Wei extraction. Added C93 (REFEREED, two independent passes; repairs applied; conditional on RH): G((7 − √33)/4) = G(0.313859…), with Lemma B″ (dyadic blocks, Plancherel, Lindelöf, the Montgomery–Vaughan large sieve) bringing every multi-collision term down to the diagonal; the remaining binding term is the trivial K² count of single collisions, which is attained for arbitrary well-spaced parents (stated as a remark, not a claim). C91 and C92 marked superseded as to the exponent by C93. Repairs applied in the note: the loss arguments for all three recursions (eigenvalues φ and −1/φ; (3 ± √13)/4 and 0; 1.686 and −1.186 with the early transient); the start size; generation 1 without Lemma B; the short-sum bound by Kusmin–Landau and Perron in place of Euler–Maclaurin; Lemma A at the shifted point; the exponential sum Σu^{2it}.
 - Evidence added: `gap-ladder/NOTE.md`, `gap-ladder/rungs.py`, `gap-ladder/chain_rh.py` (outputs `*.out`; Python 3, standard library).
 - Reviews: `reviews/gap-ladder-0382/` (Referee A, Referee B), `reviews/gap-ladder-lemma-b/` (Referee A, Referee B), `reviews/gap-ladder-dyadic/` (Referee A, Referee B).
 - `reviews/INDEX.md`, `PRIOR_ART.md`: C91–C93 added. `README.md`: a near-miss bullet (conditional on RH); layout lists `gap-ladder/`.
 
-## Unreleased (2026-12-06, later)
+### 2026-12-06, later
 
 - Lean anchors: every Lean file that carries a claim now names it in a `-- Claims: Cnn` line after its imports (for the vendored C2 and C4 files the line is in `lean/Erdos307.lean`, so those files stay unchanged). Comments only; `lake build` re-run, successful.
 - `scripts/coverage.py` (standard library): counts the claims with a Lean component from those anchors and the "Other repositories" table, and fails if a row that mentions LEAN has neither. Current count: 14 of 93 claims.
 - `LEAN_COVERAGE.md`: new section "Coverage audit", with the count, how to re-run it, and a table of what is not formalised and what blocks it.
 - `CITATION.cff` added. `README.md` layout lists it.
 
-## Unreleased (2026-12-05)
+### 2026-12-05
 
 - `CLAIMS.md`: new section J (small multipliers, a neighbour of Erdős #313). Added C83 (PROOF-UNREFEREED): T(2999/5001), from Merikoski's square divisors of shifted primes applied to one CRT class, with the uniformity in the class read from his proofs; and C84 (PROOF-UNREFEREED): the line at 1/3; and C85 (PROOF-UNREFEREED): T(1/(2^j − 1)) for every j under Schinzel's Hypothesis H, from a Sylvester-type tower of primes, and Lemma W (m ≤ (j(a(m) + 1))^{2^j − 1}), which is sharp; and C86 (PROOF-UNREFEREED, sieve count numerical): T(1049/1751), from R. Li's θ = 1/2 + 1/700. Li's printed partial sieve losses do not reproduce; the recomputed total is 0.99636 < 1 under the subset reading of his Type II condition, argued valid, and 1.0632 under the literal reading.
 - New evidence: `twist-ladder/li-sieve/` (sieve recomputation, numpy/scipy).
@@ -32,7 +54,7 @@ Versions follow `VERSION`. Every change of a claim's status is listed here with 
 - Evidence added: `square-moduli/NOTE.md`, `local_check.py`, `local_check2.py`, `global_check.py`, `arith.py`, `typeII.py` (outputs `*.out`; standard library); `square-moduli/sieve/` (the C86 recomputation with σ, ϖ as parameters and an adaptive sampling box for region B; scans; numpy/scipy). Reviews: `reviews/square-moduli-exponent-pair/` (Referee A and Referee B, with their scripts and outputs).
 - `reviews/INDEX.md`: C87 added. `README.md`: the small-multiplier bullet now reads c < m^{0.5987} (C88); layout lists `square-moduli/`. `twist-ladder/NOTE.md`: context bullet for C87 and C88.
 
-## Unreleased (2026-11-30)
+### 2026-11-30
 
 - `CLAIMS.md`: added C80 (REFEREED; two independent passes on the first version, both REPAIRABLE with no fatal error; repairs applied; then a final independent pass on the repaired version, VERIFIED given the cited inputs): N(x) ≤ x·exp(−(c + o(1))√(log x·log₂x)) for every fixed c < 2. Asymptotic only; no x₀ is computed. Method: shells of top primes whose width δ = (log x)^{−c′} shrinks with x (c′ < 1/2), so each member carries k ≍ 1/δ top primes; Lemma Q, a q-van der Corput count modulo d² uniform as δ → 0 and k → ∞ (proved in full); and the near-miss, pin and two-count credit of C77 in the thin row, which saves (1/2 + c′)/κ + κ ≥ √(2 + 4c′). Inputs: the Weil–Bombieri bound for rational functions (Bombieri 1966, Thm. 5, P¹ case; primary text not consulted, checked against a verbatim secondary quotation), for type-1 primes only; no Kloosterman or Estermann bound. The remark in C77 that its case organisation is capped at √2 concerns that organisation only. C77 marked superseded by C80 as to the constant.
 - New evidence: `two-cycles/density-below-2/` (note, `checks.py` and output); new reviews: `reviews/two-cycles-density-below-2/` (Referee A and Referee B on the first version, the final referee on the repaired version, the source check of the Weil–Bombieri citation; the referees' scripts and outputs).
@@ -44,7 +66,7 @@ Versions follow `VERSION`. Every change of a claim's status is listed here with 
 - `reciprocity/REPORT.md`: T6 is now Lean. Correction: the earlier formalisations it mentions are not in unit-fraction-solutions; they are unpublished.
 - `reviews/INDEX.md`, `PRIOR_ART.md`: C81 added.
 
-## Unreleased (2026-11-29)
+### 2026-11-29
 
 - `CLAIMS.md`: added C79 (EXACT): sets of distinct odd squarefree semiprimes with reciprocal sum 1 with 827 terms, and with every prime ≤ 283; every such set uses a prime ≥ 257. Credits Problem 76 of The Prime Puzzles & Problems Connection (E. Vantieghem; 2587 terms). New evidence: `prime-reciprocal-graphs/check_odd.py`, `check_odd.out`, `witnesses/odd_*.json`, NOTES section C79.
 

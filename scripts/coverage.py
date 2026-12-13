@@ -37,7 +37,7 @@ for path in sorted(glob.glob("lean/**/*.lean", recursive=True)):
 external = set()
 text = open("LEAN_COVERAGE.md", encoding="utf-8").read()
 if "## Other repositories" in text:
-    section = text.split("## Other repositories", 1)[1]
+    section = text.split("## Other repositories", 1)[1].split("\n## ", 1)[0]
     for line in section.splitlines():
         m = re.match(r"^\| ([^|]*)\|", line)
         if m:

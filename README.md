@@ -2,7 +2,7 @@
 
 **Erdős Problem #307 for primes: barriers, variants, tools.**
 
-Version 0.1.0 (2026-11-28) · see `VERSION` and `CHANGELOG.md`.
+Version 0.2.0 (2026-12-12) · see `VERSION` and `CHANGELOG.md`.
 
 > **Read this first.** **This repository does not solve Erdős #307**, and no human mathematician has reviewed it.
 > The mathematics, code and proofs were produced with AI assistance (Claude); D. Phillips directed and checked
@@ -24,12 +24,16 @@ derivative (Ufnarovski–Åhlander's Conjecture 4).
 
 - **A solved variant.** If the primes are replaced by pairwise-coprime integers > 1 (1 excluded), a solution exists:
   973 integers, kernel-checked in Lean (C1, PALOMAR-2026-11-26-000045).
+- **Ratio 1/2.** A prime solution of (Σ_P 1/p)(Σ_Q 1/q) = 1/2 with 12 primes, kernel-checked in Lean (C98,
+  `ratio-1-2/HALF-NOTE.md`). It says nothing about ratio 1.
 - **Barriers for primes.** Why sieves and the circle method do not reach the problem (C7, C8), a local limit theorem
   for random prime-reciprocal sums and the "three scales" that separate any distributional method from an exact
   solution (C9–C13), and a heuristic count (C6).
-- **Near-misses, conditional on the Riemann Hypothesis.** Assuming RH, there are infinitely many disjoint (P, Q) with
-  0 < MN − AB ≤ (MN)^{τ+ε} for τ = 2 − φ, (5 − √13)/4 and (7 − √33)/4 ≈ 0.3139, the last being the best (C91–C93,
-  `gap-ladder/NOTE.md`). These concern small non-zero gaps only and do not bring a solution closer.
+- **Near-misses.** Assuming RH, there are infinitely many disjoint (P, Q) with 0 < MN − AB ≤ (MN)^{τ+ε} for
+  τ = 2 − φ, (5 − √13)/4, (7 − √33)/4 ≈ 0.3139, 5/16 = 0.3125 and (87 − √801)/188 ≈ 0.31222, the last being the best
+  (C91–C94, C96); unconditionally, for τ = (3225 − √4313265)/2720 ≈ 0.4221 (C95). No tree of the method behind 5/16
+  gets below 5/16 (C97, a lock); C96 leaves that method. See `gap-ladder/NOTE.md`, `NOTE-2.md` and `NOTE-3.md`. These
+  concern small non-zero gaps only and do not bring a solution closer.
 - **Variants.** #307 over imaginary quadratic rings: an extension theorem, rigidity, new examples, a mass table and
   an exhaustive search over O₋₁₉ (C15–C26); a tiling version (C27–C29).
 - **A neighbouring problem.** Small multipliers c with c·Σ_{q|m} 1/q + 1/m an integer (Erdős #313 is c = 1): infinitely many m with c < m^{0.5987} (C83, C86, C88; C88 uses the square-divisor exponent θ = 1/2 + 1/475 of C87, `square-moduli/NOTE.md`), an elementary line at exponent 1/3 (C84), and a conditional route below it (C85); upper bounds for how often c is small, for τ > 0, and for weak Giuga numbers (C89, C90), with Yi Yu's Erdős #313 count credited (`twist-ladder/RARITY.md`). `twist-ladder/NOTE.md`.
@@ -71,6 +75,8 @@ Anything not in `CLAIMS.md` is working material, not a claim. Corrections and st
   [palomar-odd-length](https://github.com/duggiephresh/palomar-odd-length/tree/a7a4bec0924c120a54da1fe7c419ebaa39e09caf)
 - Reciprocity rule and all-odd coprime #307 laws: [`lean/K1/`](lean/K1/)
 - Antichain theorem for the coprime variant: [`lean/Erdos307/Antichain.lean`](lean/Erdos307/Antichain.lean)
+- Near-misses, the elementary core of C96 and the lock C97: [`lean/Nearmiss/`](lean/Nearmiss/)
+- Ratio-1/2 solution (C98): [`lean/CloseCert/Half.lean`](lean/CloseCert/Half.lean)
 - Bonfioli's barrier: [ElVec1o/erdos307 `lean/`](https://github.com/ElVec1o/erdos307/tree/36c3b7979a77e003fcf47016e41f2f7133495415/lean)
 
 ## Layout
@@ -82,7 +88,7 @@ PRIOR_ART.md         whose work is whose
 ACKNOWLEDGMENTS.md   credits; AI-use statement
 CHANGELOG.md, VERSION
 CITATION.cff         how to cite (each tagged release is archived with a DOI)
-lean/                Lean 4 sources for C2, C4, C38-C41
+lean/                Lean 4 sources (claims in LEAN_COVERAGE.md; C96-C97 in Nearmiss/, C98 in CloseCert/)
 scripts/axioms.sh    rebuild + #print axioms
 reproduce/           run_cheap.sh, expected outputs, per-claim commands
 reviews/             reviews of claims (INDEX.md)
@@ -96,7 +102,10 @@ kloosterman/         C71 (short Kloosterman sums to cube-free moduli; used by C7
 square-moduli/       C87 (exponent pair (2/7, 4/7) for Merikoski's square-moduli sums; Li's sieve rerun in sieve/)
 heuristic-constant/  C6
 sieve-barrier/       C7, C8 (NOTE.md)
-gap-ladder/          C91-C93 (near-misses for #307 under RH; NOTE.md, rungs.py, chain_rh.py)
+gap-ladder/          C91-C97 (near-misses for #307: NOTE.md, rungs.py, chain_rh.py for C91-C93 under RH;
+                     NOTE-2.md, rungs2.py for C94 under RH and C95 unconditionally;
+                     NOTE-3.md, rungs3.py for C96 under RH and the lock C97)
+ratio-1-2/           C98 (HALF-NOTE.md, half_check.py, solutions.csv: a solution at ratio 1/2 and other ratios)
 prime-reciprocal-graphs/  C78 (graphs on primes with reciprocal edge sum 1)
 explore307/          structured prime sets and near-miss data (not a claim)
 ```
@@ -112,4 +121,4 @@ REFEREED or PROOF-UNREFEREED row.
 ## License
 
 Code (`*.py`, `*.c`, `*.sh`, `*.lean`) is under the Apache License 2.0 (`LICENSE`). Data and documentation (`*.txt`,
-`*.md`, `*.json`, `*.jsonl`, `*.log`) are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+`*.md`, `*.csv`, `*.json`, `*.jsonl`, `*.log`) are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

@@ -1,0 +1,158 @@
+====================================================================================================
+PART 1. C94 (assumes RH): the period-2 cycle
+====================================================================================================
+
+Exact fixed point: (h1, b1) = (1/3, 1), (h2, b2) = (3/10, 11/10), (r0, d0) = (6/17, 11/17)
+  step 1 terms r+h, 2r, spacing = 35/51, 12/17, 12/17;  C = 12/17
+         Caro-Wei output 2/5, packing 2/5, spacing d1 = 3/5
+  step 2 terms r+h, 2r, spacing = 7/10, 4/5, 4/5;  C = 4/5
+         Caro-Wei output 6/17, packing 6/17, spacing d = 11/17
+  tau = (h1 + (2 - h1) h2)/(3 - h1) = 5/16
+
+  Borderline equalities at the exact fixed point (the perturbation below makes each strict):
+    Lemma A at step 2:   r1 - (1 - 2 h2) = 0   (equality)
+    tight packing:       1 - d0 - r0 = 0,  1 - d1 - r1 = 0   (equality)
+    Lemma 4.1 boundary:  b1 - 1 = 0   (beta >= 1 allowed with equality)
+    step 1:              packing - Caro-Wei = 0   (equality)
+    spacing term = K^2:  b + 3h - 2 = 0, 0   (equality)
+    Lemma A at step 1:   r0 - (1 - 2 h1) = 1/51 = +1/51 (strict)
+
+  eta = 0.0001: h1 = 1/3 + eta, b1 = 1, h2 = 3/10 + 2 eta, b2 = 11/10 - 2 eta, r0 = 6/17 - 2 eta, d0 = 11/17 - 2 eta
+    step 1: C = 0.7061824, r1 = min(0.3997240, 0.3999640) = 0.3997240, d1 = 0.6000360
+    step 2: C = 0.8000880, r0' = min(0.3528415, 0.3529827) = 0.3528415, d0' = 0.6470173
+    LemA_1  r0 - (1 - 2h1)     +1.9608e-02
+    LemA_2  r1 - (1 - 2h2)     +1.2398e-04
+    r0-close  r0' - r0         +1.0033e-04
+    d0-close  d0' - d0         +1.5847e-04
+    Disj_1  d0 - h1            +3.1343e-01
+    Disj_2  d1 - h2            +2.9984e-01
+    pack_1  1 - d0 - r0        +4.0000e-04
+    pack_2  1 - d1 - r1        +2.4001e-04
+    b1 + 2h1 < 2               +3.3313e-01
+    b2 + 2h2 < 2               +2.9980e-01
+    b2 - 1 (b1 = 1 exactly)    +9.9800e-02
+    h2 < h1 < 1/2              +3.3233e-02
+    tau(eta) = 0.3126630  (5/16 + 1.6297 eta)
+    general bookkeeping vs closed form: 0.7063491 vs 0.7061824 (grid bound 1.7e-04)
+    general bookkeeping vs closed form: 0.8002381 vs 0.8000880 (grid bound 1.5e-04)
+
+  eta = 1e-06: all margins > 0; binding margins / eta: LemA_2 1.2400, r0-close 1.0035, d0-close 1.5848
+
+  eta = 1e-08: all margins > 0; binding margins / eta: LemA_2 1.2400, r0-close 1.0035, d0-close 1.5848
+
+  Seed (one step from a clean state, window exponent 0.6 > 1/2, von Koch): children at V1 = u0^(7/5),
+    cell length V1^d0 <-> g-interval of exponent (7/5)d0 - 4/5 = 0.10560 > 0 (Brun-Titchmarsh applies)
+    occupied cells >> V1^(1 - d0) = V1^0.353141 >= V1^r0 = V1^0.352741
+
+====================================================================================================
+PART 2. C95 (unconditional): the stationary tree
+====================================================================================================
+
+Quadratics (1 + 2a)((2 - h)r - h) <= (1 - b) r at r = (3 - 5h)/2, a = 2(M - 1)/A, b = 2/A (pair (k, k + 1/2): a = 2k, b = 0)
+  Trudgian-Yang M(14) <= 259/114     a = 145/798  b = 1/7    1360h^2 -3225h +1119 = 0, disc 4313265
+                                     smaller root 0.422117592677565248258025252864  = (3225 - sqrt(4313265))/2720: True
+  Ivic M(178/13) <= 29/13            a = 16/89    b = 13/89  605h^2 -1435h +498 = 0, disc 854065
+                                     smaller root 0.422184816487879645017221272530  = (1435 - sqrt(854065))/1210: True
+  Heath-Brown M(12) <= 2             a = 1/6      b = 1/6    40h^2 -95h +33 = 0, disc 3745
+                                     smaller root 0.422544935960287926142532895769  = (95 - sqrt(3745))/80: True
+  Bourgain pair (13/84, 55/84)       a = 13/42    b = 0      170h^2 -405h +141 = 0, disc 68145
+                                     smaller root 0.423394197168769956591005376552  = (405 - sqrt(68145))/340: True
+  van der Corput pair (1/6, 2/3)     a = 1/3      b = 0      25h^2 -60h +21 = 0, disc 1500
+                                     smaller root 0.425403330758516622964146920044  = (6 - sqrt(15))/5: True
+
+  h* = 0.4221175926775652482580253
+
+Lemma 3.2 (mu(h) <= (3/2)(1 - h)) at h* - 1e-3, h*, h* + 1e-3: margin of each piece; lower bound for f'
+  h = 0.421118 (i)   Ingham, sigma <= 7/10            margin +6.756e-02  f' >= 0.972
+  h = 0.421118 (ii)  Guth-Maynard, [7/10, 4/5)        margin +2.023e-02  f' >= 0.356
+  h = 0.421118 (iii) Ivic, [4/5, 7/8): s* in range    margin +6.676e-03  f' >= 0.643
+  h = 0.421118 (iv)  sigma >= 7/8 excluded            margin +1.318e-02
+  h = 0.422118 (i)   Ingham, sigma <= 7/10            margin +6.675e-02  f' >= 0.974
+  h = 0.422118 (ii)  Guth-Maynard, [7/10, 4/5)        margin +1.916e-02  f' >= 0.359
+  h = 0.422118 (iii) Ivic, [4/5, 7/8): s* in range    margin +8.176e-03  f' >= 0.646
+  h = 0.422118 (iv)  sigma >= 7/8 excluded            margin +1.617e-02
+  h = 0.423118 (i)   Ingham, sigma <= 7/10            margin +6.594e-02  f' >= 0.976
+  h = 0.423118 (ii)  Guth-Maynard, [7/10, 4/5)        margin +1.809e-02  f' >= 0.362
+  h = 0.423118 (iii) Ivic, [4/5, 7/8): s* in range    margin +9.676e-03  f' >= 0.648
+  h = 0.423118 (iv)  sigma >= 7/8 excluded            margin +1.917e-02
+  sigma* = (3/2)(1 - h*) = 0.866824
+
+Full bookkeeping at h = (root of each rung) h* + 1e-3, (r, beta) searched strictly below tight packing
+(search in floating point; the chosen point re-checked in exact rationals, sup over D on 20001
+points plus the grid bound)
+  Trudgian-Yang M(14) <= 259/114: h = 0.423117593, r = 0.443756, beta = 0.873231, d = 0.553771
+    Cexp <= 1.0326117 < Cmax = 1.0339962
+    LemA   r - (3 - 5h)/2          +1.550e-03
+    Pack   (2-h-beta)/(2-h) - r    +2.473e-03
+    CS     Cmax - Cexp             +1.384e-03
+    Disj   beta - h(2-h)           +2.060e-01
+    beta + 2h < 2 (same parent)    +2.805e-01
+    h < 1/2                        +7.688e-02
+    kink - X  (D* region)          +1.972e-02
+    T(X) - (1 - d)                 +1.070e-01
+    1 - d - h (range 1 <= |t| < J) +2.311e-02
+    seed: d - 6/13 (h0 = 7/10)     +9.223e-02
+    seed: 1 - d - r                +2.473e-03
+  Ivic M(178/13) <= 29/13: h = 0.423184817, r = 0.443538, beta = 0.873538, d = 0.553989
+    Cexp <= 1.0326838 < Cmax = 1.0340682
+    LemA   r - (3 - 5h)/2          +1.500e-03
+    Pack   (2-h-beta)/(2-h) - r    +2.473e-03
+    CS     Cmax - Cexp             +1.384e-03
+    Disj   beta - h(2-h)           +2.063e-01
+    beta + 2h < 2 (same parent)    +2.801e-01
+    h < 1/2                        +7.682e-02
+    kink - X  (D* region)          +2.053e-02
+    T(X) - (1 - d)                 +1.064e-01
+    1 - d - h (range 1 <= |t| < J) +2.283e-02
+    seed: d - 6/13 (h0 = 7/10)     +9.245e-02
+    seed: 1 - d - r                +2.473e-03
+  Heath-Brown M(12) <= 2: h = 0.423544936, r = 0.442738, beta = 0.874599, d = 0.554788
+    Cexp <= 1.0332254 < Cmax = 1.0346092
+    LemA   r - (3 - 5h)/2          +1.600e-03
+    Pack   (2-h-beta)/(2-h) - r    +2.474e-03
+    CS     Cmax - Cexp             +1.384e-03
+    Disj   beta - h(2-h)           +2.069e-01
+    beta + 2h < 2 (same parent)    +2.783e-01
+    h < 1/2                        +7.646e-02
+    kink - X  (D* region)          +2.373e-02
+    T(X) - (1 - d)                 +1.036e-01
+    1 - d - h (range 1 <= |t| < J) +2.167e-02
+    seed: d - 6/13 (h0 = 7/10)     +9.325e-02
+    seed: 1 - d - r                +2.474e-03
+  Bourgain pair (13/84, 55/84): h = 0.424394198, r = 0.440815, beta = 0.877156, d = 0.556710
+    Cexp <= 1.0344852 < Cmax = 1.0358675
+    LemA   r - (3 - 5h)/2          +1.800e-03
+    Pack   (2-h-beta)/(2-h) - r    +2.475e-03
+    CS     Cmax - Cexp             +1.382e-03
+    Disj   beta - h(2-h)           +2.085e-01
+    beta + 2h < 2 (same parent)    +2.741e-01
+    h < 1/2                        +7.561e-02
+    kink - X  (D* region)          +3.139e-02
+    T(X) - (1 - d)                 +9.702e-02
+    1 - d - h (range 1 <= |t| < J) +1.890e-02
+    seed: d - 6/13 (h0 = 7/10)     +9.517e-02
+    seed: 1 - d - r                +2.475e-03
+  van der Corput pair (1/6, 2/3): h = 0.426403331, r = 0.435442, beta = 0.884487, d = 0.562080
+    Cexp <= 1.0371015 < Cmax = 1.0384804
+    LemA   r - (3 - 5h)/2          +1.450e-03
+    Pack   (2-h-beta)/(2-h) - r    +2.478e-03
+    CS     Cmax - Cexp             +1.379e-03
+    Disj   beta - h(2-h)           +2.135e-01
+    beta + 2h < 2 (same parent)    +2.627e-01
+    h < 1/2                        +7.360e-02
+    kink - X  (D* region)          +5.208e-02
+    T(X) - (1 - d)                 +7.969e-02
+    1 - d - h (range 1 <= |t| < J) +1.152e-02
+    seed: d - 6/13 (h0 = 7/10)     +1.005e-01
+    seed: 1 - d - r                +2.478e-03
+
+Full bookkeeping at h = (root of each rung) h* - 1e-3, (r, beta) searched strictly below tight packing
+  Trudgian-Yang M(14) <= 259/114: h = 0.421117593: best min(LemA, Pack, CS) found = -4.477e-03 (< 0)
+  Ivic M(178/13) <= 29/13: h = 0.421184817: best min(LemA, Pack, CS) found = -4.452e-03 (< 0)
+  Heath-Brown M(12) <= 2: h = 0.421544936: best min(LemA, Pack, CS) found = -4.430e-03 (< 0)
+  Bourgain pair (13/84, 55/84): h = 0.422394198: best min(LemA, Pack, CS) found = -4.721e-03 (< 0)
+  van der Corput pair (1/6, 2/3): h = 0.424403331: best min(LemA, Pack, CS) found = -4.814e-03 (< 0)
+  (At h* - 1e-3 this is a sanity check only: every (r, beta) searched fails. The threshold of the
+  bookkeeping is given by the quadratic above, derived in NOTE-2 §8.)
+
+All assertions passed.

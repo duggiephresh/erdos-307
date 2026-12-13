@@ -15,6 +15,18 @@
    "configFile": "lakefile.lean"
   },
   {
+   "url": "https://github.com/b-mehta/PrimeCert",
+   "type": "git",
+   "subDir": null,
+   "scope": "",
+   "rev": "d84a15cacfdc45ae1e96e56dd58158f871787870",
+   "name": "PrimeCert",
+   "manifestFile": "lake-manifest.json",
+   "inputRev": "d84a15cacfdc45ae1e96e56dd58158f871787870",
+   "inherited": false,
+   "configFile": "lakefile.toml"
+  },
+  {
    "url": "https://github.com/leanprover-community/plausible",
    "type": "git",
    "subDir": null,
